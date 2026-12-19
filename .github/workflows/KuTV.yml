@@ -127,7 +127,7 @@ jobs:
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
 
-        git pull --rebase --autostash origin main || git rebase --abort
+        git pull --rebase --autostash origin master || git rebase --abort
 
         git add KuTV.m3u KuTV.txt KuTV-README.md
 
@@ -141,4 +141,4 @@ jobs:
     - name: Push Update
       continue-on-error: true
       run: |
-        git push origin HEAD:main || git push --set-upstream origin main
+        git push origin HEAD:master || git push --set-upstream origin master

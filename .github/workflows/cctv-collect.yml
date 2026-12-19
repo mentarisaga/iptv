@@ -1,0 +1,45 @@
+name: CCTV 6h Collect
+
+# 每 6 小时采集央卫/地方频道，做可用性探测后生成 M3U，并提交到本仓库。
+# 安全边界：只用公共源；候选或可用数量低于阈值时整轮不写文件、不提交，仓库保持上一次的完整内容；
+# 只新增/更新 4 个产物文件，不删除任何已有文件。
+
+on:
+  schedule:
+    - cron: "45 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cctv-collect
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 采集并过滤
+        run: python3 scripts/cctv-collect.py
+
+      - name: 提交产物
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CCTV.m3u Weishi.m3u Local.m3u CCTV-Local.m3u cctv-stats.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "没有变更，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(cctv): 央卫/地方频道采集更新 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"

@@ -1,0 +1,59 @@
+name: Sync upstream iptv
+
+# 每 6 小时把上游 iptv-org/iptv 的 master 合并进本仓库。
+# 用 GitHub 官方 merge-upstream 接口在服务端完成合并，不克隆 1.4 GB 仓库，单次运行通常几秒。
+# 上游不可访问、合并冲突或接口报错时一律跳过，本仓库内容不做任何删除或回滚。
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream-iptv
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 探测上游是否可访问
+        id: probe
+        run: |
+          code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 25 \
+            -H 'Accept: application/vnd.github+json' \
+            -H 'User-Agent: iptv-sync' \
+            "https://api.github.com/repos/iptv-org/iptv" || echo 000)
+          echo "upstream_http=${code}"
+          if [ "${code}" = "200" ]; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            echo "::warning::上游不可访问（HTTP ${code}），本次跳过，本仓库内容保持不变"
+          fi
+
+      - name: 服务端合并上游 master
+        if: steps.probe.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          resp=$(curl -sS -X POST --max-time 600 \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H 'Accept: application/vnd.github+json' \
+            -H 'X-GitHub-Api-Version: 2022-11-28' \
+            -w '\nHTTP:%{http_code}' \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/merge-upstream" \
+            -d '{"branch":"master"}' || true)
+          body=$(printf '%s' "$resp" | sed '$d')
+          code=$(printf '%s' "$resp" | tail -n1 | sed 's/HTTP://')
+          echo "http=${code}"
+          echo "body=${body}"
+          case "${code}" in
+            200) echo "已合并上游更新";;
+            409) echo "::warning::上游与本仓库存在冲突，本次跳过（本仓库内容不受影响）";;
+            *)   echo "::warning::合并请求失败（http=${code}），本次跳过";;
+          esac

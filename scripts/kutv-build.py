@@ -19,6 +19,7 @@ MIN_CHANNELS = 800
 MIN_RATIO = 0.75
 MAX_URLS_PER_CHANNEL = 4
 
+TIP_GROUP = "温馨提示"
 PLATFORM_GROUPS = ("抖音", "快手", "虎牙", "斗鱼", "埋堆堆")
 SPORTS = ("英超", "西甲", "意甲", "德甲", "法甲", "比甲", "荷甲", "葡超", "苏超", "瑞士超", "法国杯",
           "欧冠", "欧联", "亚冠", "世界杯", "欧洲杯", "亚洲杯", "NCAA", "NBA", "CBA", "西篮甲", "意篮",
@@ -38,6 +39,12 @@ PROVINCES = {
 TIP_CANDIDATES = [
     "https://cloudflare.tv/hls/live.m3u8",
     "https://icloud.ifanr.pp.ua/温馨提示.mp4",
+]
+
+TIP_LINES = [
+    "本源为收集全网公开源，所有免费。遇到收费请退款并差评！",
+    "更新时间：{stamp}",
+    "提示和文字幕：不可播时挂梯可用。",
 ]
 
 
@@ -61,7 +68,6 @@ def fetch(urls, timeout=40, tries=3):
 
 
 def parse_blocks(text):
-    """解析 m3u：一条 EXTINF 后可能跟多条 URL（多源合并格式）。"""
     items, lines = [], [l.strip() for l in text.splitlines() if l.strip()]
     i = 0
     while i < len(lines):
@@ -108,6 +114,11 @@ def is_platform(group, name):
     return any(p in group or p in name for p in PLATFORM_GROUPS)
 
 
+def natkey(text):
+    """频道名自然序：CCTV-1 < CCTV-2 < CCTV-10。"""
+    return re.sub(r"\d+", lambda m: m.group().zfill(5), text)
+
+
 def probe_once(url):
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
@@ -121,7 +132,6 @@ def probe_once(url):
 
 
 def probe(url):
-    """连续两次独立取流都成功才判定可用，规避一次性令牌/瞬时抖动。"""
     if not probe_once(url):
         if not probe_once(url):
             return False
@@ -135,9 +145,7 @@ def collect():
 
     def add(item):
         group, name = item["group"], cn_name(item["name"])
-        if not name or is_sports(group, name):
-            return
-        if group.startswith("🦧温馨提示"):
+        if not name or is_sports(group, name) or TIP_GROUP in group:
             return
         key = (group, name)
         entry = channels.setdefault(key, {"inf": item["inf"], "name": name, "group": group,
@@ -145,9 +153,8 @@ def collect():
         if item["url"] not in entry["urls"]:
             entry["urls"].append(item["url"])
 
-    for text in (fetch(BASE),):
-        for it in parse_blocks(text):
-            add(it)
+    for it in parse_blocks(fetch(BASE)):
+        add(it)
     for f in SELF_FILES:
         p = pathlib.Path(f)
         if p.exists():
@@ -163,9 +170,9 @@ def collect():
     prev_count = 0
     if prev.exists():
         prev_text = prev.read_text(encoding="utf-8", errors="replace")
-        prev_count = sum(1 for l in prev_text.splitlines() if l.startswith("#EXTINF"))
+        prev_count = sum(1 for l in prev_text.splitlines() if l.startswith("#EXTINF") and TIP_GROUP not in l)
         for it in parse_blocks(prev_text):
-            add(it)  # 上游停更/删条目时，作为后备候选补回
+            add(it)
     log(f"上游频道 {upstream_channels} 个；并入上轮 {prev_count} 个候选，去重后 {len(channels)} 个")
     return channels, prev_count
 
@@ -183,8 +190,7 @@ def main():
 
     ok_by_key, plat_stat = {}, {}
     for key, url, ok in results:
-        plat = channels[key]["plat"]
-        if plat:
+        if channels[key]["plat"]:
             s = plat_stat.setdefault(channels[key]["group"], [0, 0])
             s[1] += 1
             s[0] += int(ok)
@@ -195,7 +201,7 @@ def main():
     for key, ch in channels.items():
         good = ok_by_key.get(key, [])
         if ch["plat"] and not good and plat_stat.get(ch["group"], [0, 1])[0] == 0:
-            kept[key] = ch["urls"][:MAX_URLS_PER_CHANNEL]  # 机房探活对平台流整体无效，按上游存在保留
+            kept[key] = ch["urls"][:MAX_URLS_PER_CHANNEL]
         elif good:
             kept[key] = good[:MAX_URLS_PER_CHANNEL]
     for group, (ok, total) in plat_stat.items():
@@ -208,48 +214,47 @@ def main():
         log(f"::warning::低于闸门（{len(kept)} < {floor} 或线路 {total_urls} < 400），保留上一版，不覆盖")
         return 0
 
-    order, seen = [], set()
-    for key in channels:
-        if key in kept and key not in seen:
-            seen.add(key)
-            order.append(key)
+    buckets = {}
+    for key, ch in channels.items():
+        if key in kept:
+            buckets.setdefault(ch["group"] or "其他", []).append((ch["name"], key))
 
-    tips_pool = [u for u in TIP_CANDIDATES if probe(u)] or TIP_CANDIDATES[:1]
+    tip_url = next((u for u in TIP_CANDIDATES if probe(u)), None)
+    if not tip_url:
+        tip_url = next((kept[k][0] for k in kept), TIP_CANDIDATES[0])
     now = time.localtime()
-    stamp = time.strftime("%Y-%m-%d %H:%M", now)
-    day = time.strftime("%m-%d", now)
-    tip_group = f"🦧温馨提示 {day}"
+    stamp = time.strftime("%y/%m/%d/%H:%M", now)
 
-    out = ['#EXTM3U x-tvg-url="https://itv.sspai.dedyn.io/epg.xml.gz" catchup="append" '
-           'catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"\n']
-    out.append(f'#EXTINF:-1 tvg-id="更新时间" tvg-name="更新时间" group-title="{tip_group}",更新时间 {stamp}\n{tips_pool[0]}\n')
-    for i, url in enumerate(tips_pool[1:], 1):
-        out.append(f'#EXTINF:-1 tvg-id="温馨提示{i}" tvg-name="温馨提示{i}" group-title="{tip_group}",温馨提示{i}\n{url}\n')
+    parts = ['#EXTM3U x-tvg-url="https://itv.sspai.dedyn.io/epg.xml.gz" catchup="append" '
+             'catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"\n']
+    for tip in TIP_LINES:
+        text = tip.format(stamp=stamp)
+        parts.append(f'#EXTINF:-1 tvg-id="{text}" tvg-name="{text}" group-title="{TIP_GROUP}",{text}\n{tip_url}\n')
 
-    txt, groups = [], {}
-    for key in order:
-        ch = channels[key]
-        group, name = ch["group"] or "其他", ch["name"]
-        inf = re.sub(r",[^,]*$", f",{name}", ch["inf"])
-        out.append(inf + "\n")
-        for url in kept[key]:
-            out.append(url + "\n")
-        groups.setdefault(group, []).append((name, kept[key][0]))
-    for g in sorted(groups):
-        for name, url in sorted(groups[g]):
-            txt.append(f"{g},{name},{url}")
+    txt, multi = [], 0
+    for group in sorted(buckets, key=natkey):
+        for name, key in sorted(buckets[group], key=lambda kv: natkey(kv[0])):
+            ch = channels[key]
+            inf = re.sub(r",[^,]*$", f",{name}", ch["inf"])
+            parts.append(inf + "\n")
+            for url in kept[key]:
+                parts.append(url + "\n")
+            if len(kept[key]) > 1:
+                multi += 1
+            txt.append(f"{group},{name},{kept[key][0]}")
 
-    pathlib.Path("KuTV.m3u").write_text("".join(out), encoding="utf-8")
+    n = sum(len(v) for v in buckets.values())
+    pathlib.Path("KuTV.m3u").write_text("".join(parts), encoding="utf-8")
     pathlib.Path("KuTV.txt").write_text("\n".join(txt) + "\n", encoding="utf-8")
-    multi = sum(1 for key in order if len(kept[key]) > 1)
     pathlib.Path("KuTV-README.md").write_text(
-        f"# KuTV 自动更新（每 6 小时）\n\n### 最后更新 {stamp} CST\n\n"
-        f"- 频道 {len(order)} 个，可用线路 {total_urls} 条（同频道多源合并 {multi} 个，壳内切换）\n"
-        f"- 每条线路发布前实测可用；本轮不可用的自动剔除，上游停更但实测仍可用的继续保留\n"
-        f"- 埋堆堆等无可用频道信息的分组不生成\n"
+        f"# KuTV 自动更新（每 6 小时）\n\n### 最后更新 {stamp}\n\n"
+        f"- 频道 {n} 个，可用线路 {total_urls} 条（多源合并 {multi} 个，壳内切换）\n"
+        f"- 分组与组内频道按名称序号升序排列（CCTV-1 → CCTV-2 → …）\n"
+        f"- 每条线路发布前连续两次取流成功才写入；不可用即剔除，上游停更但实测可用则保留\n"
+        f"- 温馨提示分组：免费声明、更新时间、不可播时挂梯提示\n"
         f"- [M3U 播放列表](KuTV.m3u)\n- [TXT 播放列表](KuTV.txt)\n",
         encoding="utf-8")
-    log(f"已更新：频道 {len(order)}，线路 {total_urls}，多源频道 {multi}，提示分组「{tip_group}」")
+    log(f"已更新：频道 {n}，线路 {total_urls}，多源频道 {multi}，分组 {len(buckets)}")
     return 0
 
 

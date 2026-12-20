@@ -16,7 +16,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 12; Pixel 5) AppleWebKit/537.36
                     "Chrome/122.0 Mobile Safari/537.36",
       "Accept": "*/*"}
 MIN_CHANNELS = 800
-MIN_RATIO = 0.90
+MIN_RATIO = 0.75
 MAX_URLS_PER_CHANNEL = 4
 
 PLATFORM_GROUPS = ("抖音", "快手", "虎牙", "斗鱼", "埋堆堆")
@@ -108,19 +108,26 @@ def is_platform(group, name):
     return any(p in group or p in name for p in PLATFORM_GROUPS)
 
 
+def probe_once(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
+            if getattr(r, "status", 200) != 200:
+                return False
+            body = r.read(3000)
+            low = body.lower()
+            return b"#extm3u" in low or b"#extinf" in low or body[:1] == b"\x47"
+    except Exception:
+        return False
+
+
 def probe(url):
-    for _ in range(2):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
-                if getattr(r, "status", 200) != 200:
-                    continue
-                body = r.read(3000)
-                low = body.lower()
-                if b"#extm3u" in low or b"#extinf" in low or body[:1] == b"\x47":
-                    return True
-        except Exception:
-            pass
-    return False
+    """连续两次独立取流都成功才判定可用，规避一次性令牌/瞬时抖动。"""
+    if not probe_once(url):
+        if not probe_once(url):
+            return False
+        return probe_once(url)
+    time.sleep(1.2)
+    return probe_once(url)
 
 
 def collect():

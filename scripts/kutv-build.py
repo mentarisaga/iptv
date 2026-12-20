@@ -114,7 +114,9 @@ def collect():
         if is_sports(group, name):
             return
         key = (group, name)
-        entry = channels.setdefault(key, {"inf": it["inf"], "name": name, "group": group, "urls": []})
+        plat = any(p in group or p in name for p in PLATFORM_GROUPS)
+        entry = channels.setdefault(key, {"inf": it["inf"], "name": name, "group": group, "urls": [], "plat": plat})
+        entry["plat"] = entry["plat"] or plat
         if it["url"] not in entry["urls"]:
             entry["urls"].append(it["url"])
 
@@ -146,12 +148,13 @@ def main():
         print("::warning::未采到任何频道，本次不写文件")
         return 0
 
-    urls = [(key, u) for key, ch in channels.items() for u in ch["urls"][:MAX_URLS_PER_CHANNEL]]
-    print(f"待探活 URL {len(urls)} 条")
+    # 五大平台（抖音/快手/虎牙/斗鱼/埋堆堆）的流需要 App 端 UA/签名，机房探活必然误杀，按上游存在与否决定去留
+    urls = [(key, u) for key, ch in channels.items() for u in ch["urls"][:MAX_URLS_PER_CHANNEL] if not ch.get("plat")]
+    print(f"待探活 URL {len(urls)} 条（另 {sum(1 for v in channels.values() if v.get('plat'))} 个平台频道按上游存在保留）")
     with cf.ThreadPoolExecutor(max_workers=32) as ex:
         alive = list(ex.map(lambda kv: (kv[0], kv[1], probe(kv[1])), urls))
 
-    kept = {}
+    kept = {k: v["urls"][:MAX_URLS_PER_CHANNEL] for k, v in channels.items() if v.get("plat")}
     for key, url, ok in alive:
         if ok:
             kept.setdefault(key, []).append(url)
@@ -201,6 +204,7 @@ def main():
     pathlib.Path("KuTV-README.md").write_text(
         f"# KuTV 自动更新（每 6 小时）\n\n### 更新于 {stamp}\n\n"
         f"- 频道 {len(order)} 个，可用线路 {total_urls} 条（同频道多源已合并）\n"
+        f"- 五大平台（抖音/快手/虎牙/斗鱼/埋堆堆）随上游存在而保留、上游无该分组即自动消失\n"
         f"- [M3U 播放列表](KuTV.m3u)\n- [TXT 播放列表](KuTV.txt)\n",
         encoding="utf-8")
     print(f"已生成 KuTV.m3u / KuTV.txt / KuTV-README.md：频道 {len(order)} 个，线路 {total_urls} 条")

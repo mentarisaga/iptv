@@ -246,14 +246,22 @@ def main():
     n = sum(len(v) for v in buckets.values())
     pathlib.Path("KuTV.m3u").write_text("".join(parts), encoding="utf-8")
     pathlib.Path("KuTV.txt").write_text("\n".join(txt) + "\n", encoding="utf-8")
-    pathlib.Path("KuTV-README.md").write_text(
+    readme = (
         f"# KuTV 自动更新（每 6 小时）\n\n### 最后更新 {stamp}\n\n"
         f"- 频道 {n} 个，可用线路 {total_urls} 条（多源合并 {multi} 个，壳内切换）\n"
         f"- 分组与组内频道按名称序号升序排列（CCTV-1 → CCTV-2 → …）\n"
         f"- 每条线路发布前连续两次取流成功才写入；不可用即剔除，上游停更但实测可用则保留\n"
-        f"- 温馨提示分组：免费声明、更新时间、不可播时挂梯提示\n"
-        f"- [M3U 播放列表](KuTV.m3u)\n- [TXT 播放列表](KuTV.txt)\n",
-        encoding="utf-8")
+        f"- 温馨提示分组：免费声明、更新时间、不可播时挂梯提示\n\n"
+        f"## 订阅地址（主用 + 备用）\n\n"
+        f"- raw 主用（缓存约 5 分钟）\n"
+        f"  - M3U：`https://raw.githubusercontent.com/mentarisaga/iptv/master/KuTV.m3u`\n"
+        f"  - TXT：`https://raw.githubusercontent.com/mentarisaga/iptv/master/KuTV.txt`\n"
+        f"- jsDelivr 备用（全球 CDN，缓存约 12 小时，必要时手动刷新）\n"
+        f"  - M3U：`https://cdn.jsdelivr.net/gh/mentarisaga/iptv@master/KuTV.m3u`\n"
+        f"  - TXT：`https://cdn.jsdelivr.net/gh/mentarisaga/iptv@master/KuTV.txt`\n"
+        f"- 刷新 jsDelivr 缓存：`https://purge.jsdelivr.net/gh/mentarisaga/iptv@master/KuTV.m3u`\n"
+    )
+    pathlib.Path("KuTV-README.md").write_text(readme, encoding="utf-8")
     log(f"已更新：频道 {n}，线路 {total_urls}，多源频道 {multi}，分组 {len(buckets)}")
     return 0
 

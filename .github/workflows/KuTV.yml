@@ -1,167 +1,55 @@
 name: KuTV 6h Update
 
+# 每 6 小时重建 KuTV 播放列表：
+#   1. 多源采集（基础源 + 本仓库自采央卫/地方 + Collect-IPTV 备用源）
+#   2. 五大平台（抖音/快手/虎牙/斗鱼/埋堆堆）取自 iTCoffe/Collect-iTV，上游没有该分组则不生成
+#   3. 每条 URL 探活，失效即剔除；同频道多源合并为一条 EXTINF + 多条 URL（壳内切换）
+#   4. 剔除全部球赛/赛事类频道与分组；英文台名转中文
+#   5. 闸门：频道 <200 或可用 URL <250 时不写文件、不提交，仓库保持上一次完整列表
+
 on:
   workflow_dispatch:
   watch:
     types: [started]
   schedule:
-    - cron: '30 */6 * * *'
-
-env:
-  TZ: Asia/Shanghai
+    - cron: "30 */6 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: kutv-build
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+
 jobs:
   Update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-    - name: Checkout
-      uses: actions/checkout@v6
-      with:
-        fetch-depth: 0
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
-    - name: GetTime
-      id: date
-      run: echo "date=$(date +'%Y-%m-%d %H:%M:%S CST')" >> $GITHUB_OUTPUT
+      - name: Build KuTV
+        run: python3 scripts/kutv-build.py
 
-    - name: Update Files
-      run: |
-        # 设置字符编码，避免中文乱码
-        export LC_ALL=C.UTF-8
-
-        # 下载基础源文件并清理换行符（保留所有行，不做去重）
-        # 自采源先备份成 self-* 副本，避免与下面的临时文件重名
-        for f in CCTV Weishi Local; do
-          [ -s "$f.m3u" ] && cp -f "$f.m3u" "self-$f.m3u" || true
-        done
-
-        # 基础源失败不中断：仅用自采源继续生成
-        wget -q --timeout=30 --tries=2 https://iptv.445569.xyz/live.m3u -O Base1.m3u || echo "::warning::基础源不可用，仅使用自采源"
-        [ -s Base1.m3u ] || : > Base1.m3u
-        tr -d '\r' < Base1.m3u > Base_clean.m3u
-
-        # 将基础源中的 tvg-logo 域名从 epg.112114.xyz/logo/ 替换为新域名
-        sed -i 's|https://epg.112114.xyz/logo/|https://logo.ifanr.dedyn.io/tv/|g' Base_clean.m3u
-
-        # 生成央视源（过滤包含“央视”且不包含TG频道的条目，保留原始顺序，不去重）
-        tail -n +2 Base_clean.m3u | awk '
-          /^#EXTINF:/ { inf=$0; getline url; if (inf ~ /央视/ && inf !~ /TG频道/) print inf "\n" url }
-        ' > CCTV.m3u
-
-        # 生成非央视源（过滤不包含“央视”且不包含TG频道的条目，保留原始顺序，不去重）
-        tail -n +2 Base_clean.m3u | awk '
-          /^#EXTINF:/ { inf=$0; getline url; if (inf !~ /央视/ && inf !~ /TG频道/) print inf "\n" url }
-        ' > CNTV.m3u
-
-        # 生成最终M3U：写入自定义头部
-        echo '#EXTM3U x-tvg-url="https://itv.sspai.dedyn.io/epg.xml.gz" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"' > KuTV.m3u
-
-        # 添加自定义提示（与之前一致）
-        echo '#EXTINF:-1 tvg-id="温馨提示" tvg-name="温馨提示" tvg-logo="https://logo.ifanr.dedyn.io/tv/温馨提示.png" group-title="🦧温馨提示",温馨提示' >> KuTV.m3u
-        echo 'https://icloud.ifanr.pp.ua/温馨提示.mp4' >> KuTV.m3u
-
-        echo '#EXTINF:-1 tvg-id="谨防诈骗" tvg-name="谨防诈骗" tvg-logo="https://logo.ifanr.dedyn.io/tv/谨防诈骗.png" group-title="🦧温馨提示",谨防诈骗' >> KuTV.m3u
-        echo 'https://icloud.ifanr.pp.ua/温馨提示.mp4' >> KuTV.m3u
-
-        echo '#EXTINF:-1 tvg-id="禁止蕉绿" tvg-name="禁止蕉绿" tvg-logo="https://logo.ifanr.dedyn.io/tv/禁止蕉绿.png" group-title="🦧温馨提示",禁止蕉绿' >> KuTV.m3u
-        echo 'https://icloud.ifanr.pp.ua/温馨提示.mp4' >> KuTV.m3u
-
-        echo '#EXTINF:-1 tvg-id="Cloudflare TV" tvg-name="Cloudflare TV" tvg-logo="https://logo.ifanr.dedyn.io/tv/CloudflareTV.png" group-title="🦧温馨提示",Cloudflare TV' >> KuTV.m3u
-        echo 'https://cloudflare.tv/hls/live.m3u8' >> KuTV.m3u
-
-        # 合并央视和非央视源（保持先央视后非央视的顺序）
-        cat CCTV.m3u CNTV.m3u >> KuTV.m3u
-
-        # 追加自采的央卫/地方源（按 URL 去重），保证上游停更时仍有新鲜频道
-        for f in self-cctv self-weishi self-local; do
-          [ -s "$f.m3u" ] || continue
-          awk 'NR%2==1 {inf=$0; next} {print inf "\t" $0}' "$f.m3u" | while IFS=$'\t' read -r inf url; do
-            [ -n "$url" ] || continue
-            grep -Fqx -- "$url" KuTV.m3u && continue
-            printf '%s\n%s\n' "$inf" "$url" >> KuTV.m3u
-          done
-        done
-
-        # 生成按 M3U 分组顺序的 TXT 播放列表（组内频道按名称排序，去重）
-        awk '
-          BEGIN { OFS=","; order_idx=0 }
-          /^#EXTINF:/ {
-              # 提取 group-title（如果有）
-              gtitle = "";
-              if (match($0, /group-title="([^"]+)"/)) {
-                  gtitle = substr($0, RSTART+13, RLENGTH-14);
-              }
-              # 提取频道名（最后一个逗号后面）
-              last_comma = index($0, ",")
-              while (index(substr($0, last_comma+1), ",") > 0) {
-                  last_comma = last_comma + index(substr($0, last_comma+1), ",")
-              }
-              name = substr($0, last_comma+1)
-              gsub(/^[ \t]+|[ \t]+$/, "", name)
-              getline url
-              gsub(/\r/, "", url)
-              if (name != "" && url != "") {
-                  if (gtitle == "") gtitle = "其他"
-                  # 记录分组首次出现的顺序
-                  if (!(gtitle in groups)) {
-                      groups[gtitle] = 1
-                      order[++order_idx] = gtitle
-                  }
-                  # 去重 key
-                  key = gtitle "\x1F" name "\x1F" url
-                  if (!seen[key]) {
-                      seen[key] = 1
-                      data[gtitle][name] = url
-                  }
-              }
-          }
-          END {
-              # 按照 M3U 中出现的顺序输出分组
-              for (i = 1; i <= order_idx; i++) {
-                  g = order[i]
-                  print "# " g > "KuTV.txt"
-                  # 组内频道按名称排序
-                  m = asorti(data[g], sorted_names)
-                  for (j = 1; j <= m; j++) {
-                      name = sorted_names[j]
-                      print name "," data[g][name] >> "KuTV.txt"
-                  }
-                  print "" >> "KuTV.txt"
-              }
-          }
-        ' KuTV.m3u
-
-        # 清理临时文件
-        rm -f Base1.m3u Base_clean.m3u CCTV.m3u CNTV.m3u self-cctv.m3u self-weishi.m3u self-local.m3u
-
-        # 更新README
-        echo -e "# KuTV 自动更新（每 6 小时）\n\n### 更新于 ${{ steps.date.outputs.date }}\n\n### 包含格式:\n- [M3U播放列表](KuTV.m3u)（KuTV.M3U）\n- [TXT播放列表](KuTV.txt)（KuTV.M3U）" > KuTV-README.md
-
-    - name: Commit Changes
-      run: |
-        git config --local user.email "github-actions[bot]@users.noreply.github.com"
-        git config --local user.name "github-actions[bot]"
-
-        git pull --rebase --autostash origin master || git rebase --abort
-
-        total=$(grep -c '^#EXTINF' KuTV.m3u || true)
-        if [ "${total}" -lt 200 ]; then
-          echo "::warning::频道数 ${total} < 200，本次不提交，仓库保持上一次的完整列表"
-          exit 0
-        fi
-
-        git add KuTV.m3u KuTV.txt KuTV-README.md
-
-        if git diff --cached --quiet; then
-          echo "没有文件变更，跳过提交"
-          exit 0
-        fi
-
-        git commit -m "IPTV更新: ${{ steps.date.outputs.date }}"
-
-    - name: Push Update
-      continue-on-error: true
-      run: |
-        git push origin HEAD:master || git push --set-upstream origin master
+      - name: Commit Changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          total=$(grep -c '^#EXTINF' KuTV.m3u || true)
+          if [ "${total}" -lt 200 ]; then
+            echo "::warning::频道数 ${total} < 200，本次不提交"
+            exit 0
+          fi
+          git add KuTV.m3u KuTV.txt KuTV-README.md
+          if git diff --cached --quiet; then
+            echo "没有变更，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(kutv): 重建播放列表 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"

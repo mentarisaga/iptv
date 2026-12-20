@@ -8,12 +8,14 @@ import urllib.error
 import urllib.request
 
 BASE = "https://iptv.445569.xyz/live.m3u"
-PLATFORM_SRC = "https://raw.githubusercontent.com/iTCoffe/Collect-iTV/main/KuTV.m3u"
-EXTRA_SRC = "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u"
+PLATFORM_SRC = ("https://raw.githubusercontent.com/iTCoffe/Collect-iTV/main/KuTV.m3u",
+                "https://cdn.jsdelivr.net/gh/iTCoffe/Collect-iTV@main/KuTV.m3u")
+EXTRA_SRC = ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
+             "https://cdn.jsdelivr.net/gh/zilong7728/Collect-IPTV@main/best_sorted.m3u")
 SELF_FILES = ["CCTV.m3u", "Weishi.m3u", "Local.m3u"]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; kutv-build/2.0)"}
-MIN_CHANNELS = 200
-MIN_URLS = 250
+MIN_CHANNELS = 800
+MIN_URLS = 400
 MAX_URLS_PER_CHANNEL = 4
 
 PLATFORM_GROUPS = ("抖音", "快手", "虎牙", "斗鱼", "埋堆堆")
@@ -33,15 +35,18 @@ PROVINCES = {
 }
 
 
-def fetch(url, timeout=40, tries=2):
+def fetch(urls, timeout=40, tries=3):
+    if isinstance(urls, str):
+        urls = (urls,)
     last = None
-    for i in range(tries):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-                return r.read().decode("utf-8", "replace")
-        except Exception as exc:
-            last = exc
-    print(f"::warning::拉取失败 {url}：{last}")
+    for url in urls:
+        for _ in range(tries):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                    return r.read().decode("utf-8", "replace")
+            except Exception as exc:
+                last = exc
+    print(f"::warning::拉取失败 {urls[0]}：{last}")
     return ""
 
 
@@ -102,14 +107,11 @@ def probe(url):
 def collect():
     channels = {}
 
-    def add(it, allow_platform=False):
+    def add(it):
         group, name = it["group"], cn_name(it["name"])
         if not name:
             return
         if is_sports(group, name):
-            return
-        is_platform = any(p in group or p in name for p in PLATFORM_GROUPS)
-        if is_platform and not allow_platform:
             return
         key = (group, name)
         entry = channels.setdefault(key, {"inf": it["inf"], "name": name, "group": group, "urls": []})
@@ -132,7 +134,7 @@ def collect():
 
     platform = fetch(PLATFORM_SRC)
     for it in parse(platform):
-        add(it, allow_platform=True)
+        add(it)
 
     print(f"合并去重后频道 {len(channels)} 个，URL {sum(len(v['urls']) for v in channels.values())} 条")
     return channels

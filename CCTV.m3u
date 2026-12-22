@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="https://itv.sspai.dedyn.io/epg.xml.gz"
 #EXTINF:-1 tvg-id="CCTV1.cn@SD",CCTV-1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-#EXTINF:-1 tvg-id="CCTV1.cn@HD",CCTV-1 (1080p)
-http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn@SD",CCTV-1 (720p)
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV10.cn@SD",CCTV-10 (720p)

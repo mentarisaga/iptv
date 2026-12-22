@@ -284,7 +284,13 @@ def main():
     for group in sorted(buckets, key=lambda g: (group_rank(g), natkey(g))):
         for name, key in sorted(buckets[group], key=lambda kv: natkey(kv[0])):
             ch = channels[key]
-            inf = re.sub(r'group-title="[^"]*"', f'group-title="{ch["group"]}"', ch["inf"], count=1)
+            src = ch["inf"]
+            grp = ch["group"]
+            if 'group-title="' in src:
+                inf = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', src, count=1)
+            else:
+                head, sep, tail = src.partition(",")
+                inf = f'{head} group-title="{grp}"' + (sep + tail if sep else "")
             inf = re.sub(r",[^,]*$", f",{name}", inf)
             parts.append(inf + "\n")
             for url in kept[key]:

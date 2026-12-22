@@ -111,6 +111,21 @@ def is_sports(group, name):
     return any(k in blob for k in SPORTS)
 
 
+def dedupe_name(name):
+    """同台不同画质/后缀归一：东方卫视4K→东方卫视。"""
+    n = re.sub(r"(高清|超清|蓝光|HD|4K|8K)$", "", name.strip()) or name.strip()
+    return n
+
+
+def canon_group(group, name):
+    """央视统一归「央视」；卫视统一归「卫视频道」；其它保留站点原始分类。"""
+    if name.startswith("CCTV") or name.startswith("CGTN"):
+        return "央视"
+    if name.endswith("卫视"):
+        return "卫视频道"
+    return group or "其他"
+
+
 def is_platform(group, name):
     return any(p in group or p in name for p in PLATFORM_GROUPS)
 
@@ -148,9 +163,11 @@ def collect():
         group, name = item["group"], cn_name(item["name"])
         if not name or is_sports(group, name) or TIP_GROUP in group:
             return
-        key = (group, name)
-        entry = channels.setdefault(key, {"inf": item["inf"], "name": name, "group": group,
-                                          "urls": [], "plat": is_platform(group, name)})
+        cname = dedupe_name(name)
+        cgroup = canon_group(group, name)
+        key = (cgroup, cname)
+        entry = channels.setdefault(key, {"inf": item["inf"], "name": cname, "group": cgroup,
+                                          "urls": [], "plat": is_platform(cgroup, cname)})
         if item["url"] not in entry["urls"]:
             entry["urls"].append(item["url"])
 

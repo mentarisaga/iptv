@@ -74,18 +74,18 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 其他频道,1987年春晚,https://txmov2.a.kwimgs.com/bs3/video-hls/5195746663405928031_hlsb.m3u8
 其他频道,1988年春晚,https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8
 其他频道,1989年春晚,https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8
+其他频道,2024年春晚,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
 其他频道,ABC News Live,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
 其他频道,Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
 其他频道,Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
 其他频道,Beautiful Life TV,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 其他频道,CBC News,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
-其他频道,CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 其他频道,CTi News,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-其他频道,DW,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
-其他频道,Dali TV,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 其他频道,ET Mall 60,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV18.m3u8
 其他频道,Genius Go Go Go,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV26.m3u8
 其他频道,Global News,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
+其他频道,Good,https://live.streamingfast.net/osmflivech1.m3u8
+其他频道,Good 2,https://live.streamingfast.net/osmflivech2.m3u8
 其他频道,JP1,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8
 其他频道,KPop,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8
 其他频道,Momo 1,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV04.m3u8
@@ -93,23 +93,18 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 其他频道,NU,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8
 其他频道,NU2,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV14.m3u8
 其他频道,Newsmax,http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-其他频道,Pet Club TV,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 其他频道,RT Arabic（阿语）,https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
 其他频道,RT Balkan （塞尔维亚语）,https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
 其他频道,RT DE（德语）,https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
 其他频道,RT Español（西语）,https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
 其他频道,RT Français（法语）,https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
-其他频道,RTHK31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
-其他频道,RTHK32,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
 其他频道,Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
 其他频道,TVB News,http://r.jdshipin.com/CkuBd
-其他频道,TVB Plus,http://php.jdshipin.com/TVOD/iptv.php?id=j2
 其他频道,Taiwan Plus TV,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
 其他频道,Trace Sports,https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 其他频道,Wild Earth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 其他频道,WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 其他频道,中华特产,http://120.76.248.139/live/bfgd/4200000158.m3u8
-其他频道,亚洲武侠,http://php.jdshipin.com/TVOD/iptv.php?id=yzwx
 其他频道,使徒行者,https://live.metshop.top/huya/23734256
 其他频道,信大,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
 其他频道,四海钓鱼,http://120.76.248.139/live/bfgd/4200000229.m3u8
@@ -119,19 +114,10 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 其他频道,春晚2024,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
 其他频道,春晚2025,https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
 其他频道,活佛济公3,https://live.metshop.top/huya/23903123
-其他频道,港台电视31,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
-其他频道,港台电视32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-其他频道,澳视卫星,http://php.jdshipin.com:8880/TVOD/iptv.php?id=as
-其他频道,澳视澳门,http://php.jdshipin.com:8880/TVOD/iptv.php?id=asam
 其他频道,爱情公寓（斗鱼）,https://live.metshop.top/douyu/4105989
 其他频道,狂飙,https://live.metshop.top/yy/1355142167
 其他频道,环球旅游,http://120.76.248.139/live/bfgd/4200000147.m3u8
-其他频道,环球电视,http://utv1.hqtvzb.com:9999/hls/world.m3u8
 其他频道,知否知否,https://live.metshop.top/yy/21881901
-其他频道,美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
-其他频道,重温经典,http://8.138.7.223/tv/cwjd.php
-北京频道,BRTV纪实科教,http://120.76.248.139/live/bfgd/4200000113.m3u8
-北京频道,东森财经新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 卫视频道,三沙卫视,https://hainaniptv.pages.dev/play?id=5
 卫视频道,东南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 卫视频道,东方卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
@@ -140,9 +126,9 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 卫视频道,兵团卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
 卫视频道,内蒙古卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 卫视频道,农林卫视,http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.m3u8
-卫视频道,凤凰中文,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+卫视频道,凤凰中文,http://ktpremium.world:2095/live/80996723/20332/492398.ts
 卫视频道,凤凰卫视台,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
-卫视频道,凤凰资讯,http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
+卫视频道,凤凰资讯,http://ktpremium.world:2095/live/80996723/20332/492399.ts
 卫视频道,北京卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 卫视频道,厦门卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
 卫视频道,吉林卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
@@ -174,6 +160,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 卫视频道,贵州卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 卫视频道,辽宁卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 卫视频道,重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+卫视频道,金鹰卡通,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
 卫视频道,陕西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 卫视频道,青海卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 卫视频道,黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
@@ -182,7 +169,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 吉林频道,九台综合,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
 吉林频道,双辽,http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
 吉林频道,延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
-吉林频道,德惠综合,http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
 吉林频道,敦化一套,http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
 吉林频道,柳河,http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
 吉林频道,桦甸,http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
@@ -192,30 +178,20 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 吉林频道,白山公共,http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
 吉林频道,磐石,http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
 吉林频道,舒兰新闻,http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
-吉林频道,舒兰新闻综合,http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 吉林频道,辉南新闻,http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
-吉林频道,辉南新闻综合,http://stream5.jlntv.cn/hn/sd/live.m3u8
 吉林频道,通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 吉林频道,长白山电视台,http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 吉林频道,长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8
 吉林频道,靖宇,http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
 吉林频道,龙井,http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
-四川频道,乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd
 四川频道,井研综合,http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 四川频道,叙州新闻综合,http://pili-live-hls.ybcxjd.com/jdh-live/2108111201035597.m3u8?zsicd
-四川频道,名山综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 四川频道,四川科教,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 四川频道,广安公共,http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
-四川频道,松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8
 四川频道,汶川新闻综合,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01
-四川频道,沐川综合,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
 四川频道,泸县新闻综合,https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
 四川频道,荥经综合,https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
 四川频道,金川乡村,http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-四川频道,金川新闻综合,http://139.203.180.9:90/live/zhxw.m3u8
-四川频道,雅安新闻综合,https://play.yunxya.com/channellive/xinwen.m3u8
-四川频道,青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-天津频道,津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 天津频道,滨海新闻综合,http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 央视,CCTV-1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 央视,CCTV-2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
@@ -238,7 +214,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 央视频道,熊猫直播,https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
 宁夏频道,大立电视台,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 宁夏频道,普陀电视台,https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
-宁夏频道,营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
 安徽频道,RT News（英语国际）,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 安徽频道,亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8
 安徽频道,固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8
@@ -249,19 +224,12 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 安徽频道,浙江经济生活,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
 安徽频道,湖南国际频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDUyJnV1aWQ9NGViMzlkYTI3YTFkNGY4ZTg2ZGMxNmU1MjU2NTNhZWEmcz02NjRlYjdlMDk2YmFkZjdmZTYzZmZhY2M1M2NkZTVkNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
 安徽频道,祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-少儿动漫,七龙珠,https://live.metshop.top/huya/11601966
-少儿动漫,名侦探柯南,https://live.metshop.top/huya/30080236
+安徽频道,邵氏影院,http://www.goodiptv.club/douyu/4246519
 少儿动漫,韩国EBS少儿,http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-山西频道,太谷新闻综合,https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
 山西频道,长子综合,https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
-广东频道,东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 广东频道,南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-广东频道,广东民生,http://183.11.239.36:808/hls/18/index.m3u8
-广东频道,广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广东频道,广州竞赛,http://8.138.7.223/tv/gzjs.m3u8
-广东频道,广州综合,http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
 广东频道,龙门飞甲,http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8
-广西频道,南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 广西频道,南宁都市生活,http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
 广西频道,来宾综合,http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 广西频道,象山综合,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
@@ -279,7 +247,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,COCO姐妹 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/GzaF0pP4sps_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=3d698eb432cf06404c2b4f15aa60475f&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
 快手直播,CY-清屿梦 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/SR4a5sYu6hE_ShowAvcHdL0.flv?hwTime=6b287aa5&hwSecret=f456b5a5b60d62d340db58cbd62b1c7a&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,DB-璀璨钻石 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/i_l1cX5Qqug_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=ecd6a7fc8cc9434e5be24356a2b81d78&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-快手直播,E饱饱 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/iBCoEKFmxo8_ShowAvcHdL0.flv?txSecret=9b37f52fd908704ca66ba3bbed9b7cbe&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+快手直播,E饱饱 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/iBCoEKFmxo8_ShowAvcHdL0.flv?txSecret=982008e97bd8f87590918e174c482a26&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,LV-幸福岛 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/5Opn1DPOA4I_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=d34d2548fcea64d0073de671cf0f271b&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
 快手直播,SH-5918 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/cTPKalnfVcQ_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=0de5e0866651e8cf17eb7f48a915851c&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,SY白月光 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/j83F-JGoTQc_ShowAvcHdL0.flv?txSecret=cfaede0f0d4781fbf2442e4a79489f08&txTime=6b2b213f&stat=94t6jym5VUXc08gRDR9sednk90OJs90t7%2FYHHqJ%2FxrIHHgm3MjtrniG5a%2BuXOlGO&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
@@ -293,10 +261,10 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,ᥫᩣ多米（主动私信你的都是骗子 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/V5uKdilWxQM_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=3a4e4ba81408cbab07def13a746d4eb6&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,ℳ̶̶̶̶♡̶҉傲ᩚ娇小ᩚღ祖宗ℳ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/_duRvzUrkaE_ShowAvcHdL0.flv?txSecret=9b437b885855fa3eba80624234797313&txTime=6b287dd8&stat=iiuZeXNVdVqKfsql1aDSNsduPB1bxXZhXpOVvMcS25jPmv1f53t%2BarK80JW19QFI&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
 快手直播,☀️九儿☀️ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BDgq-XYFW0g_ShowAvcHdL0.flv?txSecret=67e27239a1e11cdbc1529559f44ae1f8&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-快手直播,。M m y˚💃 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/P_3qDN3eYfQ_ShowAvcHdL0.flv?txSecret=6183955c38f8989ac5d08eef7406a4ab&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+快手直播,。M m y˚💃 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/OTl-aDuVk_s_ShowAvcHdL0.flv?txSecret=8e49aa2c2c38538b7a784dc3343e07f6&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,『燕儿』 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/WxKxRrclaH0_ShowAvcHdL0.flv?txSecret=7fd790ae5f5e1e7d8e05783af2e0e153&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,【天下】·1688 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/bCuMTmmVyCo_ShowAvcHdL0.flv?txSecret=7cecb1745e715c11cb255f30ae971136&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-快手直播,ㅤ杨小妖 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/DPydVV_PNu8_ShowAvcHdL0.flv?txSecret=0de014c13d693de9c99ad9b830eff0c4&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+快手直播,ㅤ杨小妖 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/DPydVV_PNu8_ShowAvcHdL0.flv?txSecret=4d9c65eeba925be6cba2bf67ceec39eb&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,䫯䎎㔤 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/WuKUwVGqPKQ_ShowAvcHdL0.flv?txSecret=e2e8d6b7cb503e9a16f3141dc3f164f2&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=watchmen&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
 快手直播,一只奶酪 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/w8YJU9uWV3g_ShowAvcHdL0.flv?txSecret=9e3a69228f7acfdedc04ff7560d6cf44&txTime=6b287dd8&stat=iiuZeXNVdVqKfsql1aDSNsduPB1bxXZhXpOVvMcS25jPmv1f53t%2BarK80JW19QFI&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,一笑倾城 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/n13-YZukm2E_ShowAvcHdL0.flv?hwTime=6b2a4105&hwSecret=5493ee6857042116fc66608407218236&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
@@ -314,21 +282,21 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,九七 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1zmdU_d70rI_ShowAvcHdL0.flv?txSecret=7e8ad1962e37fcbb5c621856a7338ad0&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,二姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/g_9NA6B8QoA_ShowAvcHdL0.flv?txSecret=d035c00fbe51e3cd44fe845a96dfdf92&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,云妹🌈 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/KUPTaEgeTw4_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=399ce0aca39632012d32e960ff72967a&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-快手直播,云朵女神🦋 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/NwtQYTJDDHc_ShowAvcHdL0.flv?txSecret=b2040a70b17955cffc912c1b9afe8a36&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
+快手直播,云朵女神🦋 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/xdlUbadlziQ_ShowAvcHdL0.flv?txSecret=8f4ff21477e1c4378d2ebf0592904b63&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
 快手直播,云汐 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/ejMxfvvvkzc_ShowAvcHdL0.flv?hwTime=6b287aa5&hwSecret=c6de86294bd2a552f2c021c31e426351&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
 快手直播,亚♥林 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BfRpQgEZTk0_ShowAvcHdL0.flv?txSecret=6ffd7d4a034dd63a13ce7ff84bdf5047&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
 快手直播,亦点点 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/3te_y4E1j_s_ShowAvcHdL0.flv?txSecret=fb2013605790bcd74dad293b44ec9c34&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=watchmen&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
 快手直播,何方妖孽 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/mYiVhfSP3W4_ShowAvcHdL0.flv?txSecret=09452ed71bf7a41eed6793eaca63a9a4&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-快手直播,你好啊！温柔的柔 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/07xSZ-U_EMM_ShowAvcHdL0.flv?txSecret=71971186655cad26b2e4e92c963dced1&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
+快手直播,你好啊！温柔的柔 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/07xSZ-U_EMM_ShowAvcHdL0.flv?txSecret=8105893ef08ea07e9583f7c95f1c0b6a&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
 快手直播,佳怡吖～（岁岁 随风好运） - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/YPb5tslmB4I_ShowAvcHdL0.flv?hwTime=6b28800d&hwSecret=e32513ca44626eda0abea438237a6890&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,依姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/bax0sh5Anw4_ShowAvcHdL0.flv?txSecret=eba59ac173f597a407eed8348a4674be&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,倍喽倍喽 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/jJKtVQ9Krt8_ShowAvcHdL0.flv?txSecret=7969c14391d29dc6d3052044fcdb32c0&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,倬大海参沈阳新潮舞推广 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/k3ZSqo5hYvE_ShowAvcHdL0.flv?txSecret=2ca32982d673caec98bd98ca3c3016ea&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-快手直播,允红杏 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/spGwohIiSv0_ShowAvcHdL0.flv?txSecret=a8c0379f9a483eeb1e67942289497f61&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+快手直播,允红杏 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/spGwohIiSv0_ShowAvcHdL0.flv?txSecret=40c61c1c1b5a64008e6785ce9285d264&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,元元 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/WGqipPsZ-b4_ShowAvcHdL0.flv?txSecret=45b001b81fbfe2e697dd3f11a14020bf&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,充电宝 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/2x7PGmizD4w_ShowAvcHdL0.flv?txSecret=645beab204b4c3f8d5e1cf611a8e7e09&txTime=6b288195&stat=it5Ibi2bNyYCg6M5Ez4SzzjRvckKNImdLYOzkL8yZ%2BzjrtswRNzbs5wrlOXDSymH&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,兔兔 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1Kwi8uxyJBs_ShowAvcHdL0.flv?txSecret=7a28048eb4e6cf77d07b38d360b75980&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-快手直播,八分美 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BueuqqT87NI_ShowAvcHdL0.flv?txSecret=e6e5795ac052639439582ed72b448451&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
+快手直播,八分美 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BueuqqT87NI_ShowAvcHdL0.flv?txSecret=f54eaaedfcac8138aee350297fb4557c&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
 快手直播,兮娜 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/n4yArY7y02U_ShowAvcHdL0.flv?hwTime=6b2a4105&hwSecret=e3c773405dd313c9ea59084321fd9dc3&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
 快手直播,兰姐一个人 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/l7_eBz5gHd8_ShowAvcHdL0.flv?txSecret=1d94c76d7d76084faa70d4ea23f164e3&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,再吃一口 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/vOowzoXqUZI_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=a5c1622c2859768474f9c3626eafd1d4&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
@@ -353,7 +321,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,周颜 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/5rJG3erqJBY_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=6271c901ef746ca49596e2954ed6a759&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
 快手直播,呼伦贝尔大丫 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/mMvSH9xOwJU_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=64466d1f8f19d590ab844e48acdece56&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,哇噻姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Bz7gfB0Z3gM_ShowAvcHdL0.flv?txSecret=eb10b2f9fddfc2906b9069b34479e6a1&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-快手直播,啊甜 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/V2JgZdmvweY_ShowAvcHdL0.flv?txSecret=da2107341f90d518f1b97e0c7fc830e9&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
+快手直播,啊甜 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/V2JgZdmvweY_ShowAvcHdL0.flv?txSecret=5c1f800553b7328193b47f05f07d5c19&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
 快手直播,嗯哼 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/DtXafET_rm4_ShowAvcHdL0.flv?txSecret=6382e2a6c2d539adbaf1b715a2207576&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,圆圆 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/I1jPZ1fVJxE_ShowAvcHdL0.flv?hwTime=6b288bb3&hwSecret=9a8edaff71b7dee0d49fd82fa854eea4&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
 快手直播,地利热马 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/UKKe5JwXxMo_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=7de62f67ac387808379c83944be8f40e&tsc=origin&oidc=edgeWm&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
@@ -426,8 +394,8 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,小茶 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/k3_jLIGlg04_ShowAvcHdL0.flv?txSecret=94f47249d62af07b3433f36d225984de&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
 快手直播,小贝贝🎊 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/doltvDj2LSs_ShowAvcHdL0.flv?txSecret=07444a9fc455899e8bbbeb2b77237681&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,小赵🍀 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/U4ElMfbad3U_ShowAvcHdL0.flv?txSecret=0c662b2a92f42d23962d6a92ef8c6426&txTime=6b287dd8&stat=iiuZeXNVdVqKfsql1aDSNsduPB1bxXZhXpOVvMcS25jPmv1f53t%2BarK80JW19QFI&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-快手直播,小野 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JHlfHgRfANQ_ShowAvcHdL0.flv?txSecret=2963de732ff9482123e6d5ba48e5b81c&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-快手直播,小野猫 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JsZrXvR5aTI_ShowAvcHdL0.flv?txSecret=65306cbc406b17351e64755c08d92537&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+快手直播,小野 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JHlfHgRfANQ_ShowAvcHdL0.flv?txSecret=5cdb44d815473c01656f30de32317399&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+快手直播,小野猫 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JsZrXvR5aTI_ShowAvcHdL0.flv?txSecret=d13d1dc55ccce7d9acb994624cfe26bf&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,小雨儿 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/JUHtIKPMTQA_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=80d18ec578cebe168813a31265eb0e75&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,小雪💫 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/NDNOOAJD3wQ_ShowAvcHdL0.flv?txSecret=78ae6307898e1c4eaf8591831ea789a9&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,小馒头. - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/WD1l6I1veGU_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=b167410b291995e22304f47d31315b0f&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
@@ -458,7 +426,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,我是双鱼座👸 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/G5lyFGYWjKk_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=0af1ab2ab8e2cec45ba8ee5d85d79252&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
 快手直播,我是岩岩岩岩 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/6zMbvw3wwr8_ShowAvcHdL0.flv?txSecret=6f1e5661c43374594a89b2dd27a1325f&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,折腾呀姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/eIy2qGPeXqs_ShowAvcHdL0.flv?txSecret=f8a7f686dcab129bc5739db4a721a893&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-快手直播,招财小奶芙ᵕ̈🍰 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/2Npu5TEFoio_ShowAvcHdL0.flv?txSecret=72ced071f012fba14b6ab5d2b02b1b73&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+快手直播,招财小奶芙ᵕ̈🍰 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/2Npu5TEFoio_ShowAvcHdL0.flv?txSecret=3b9ed351f746c5a0d604c9145184757a&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,挽星 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Hql4P3Gs_tY_ShowAvcHdL0.flv?hwTime=6b2a4105&hwSecret=2b0cfb773ca81321853a7ab14b4e51c5&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,摇妹 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/iBdd5wKck6s_ShowAvcHdL0.flv?txSecret=5d066987c736650f8436098f0b6f97d8&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,敏敏妹☘️ - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/OoU2p5tiwdA_ShowAvcHdL0.flv?hwTime=6b288bb3&hwSecret=d9576aa294be69841addcc452e4430da&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
@@ -484,7 +452,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,曼曼（打不赢馨宝） - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Bie4LrA3FNs_ShowAvcHdL0.flv?hwTime=6b2b2cf2&hwSecret=8572db091cb3dc71f6b1ebf1ba63b4bb&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
 快手直播,木子💃 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/oYyyHaf47Y4_ShowAvcHdL0.flv?hwTime=6b2a4105&hwSecret=ee3a64d217546d4ef9c6c6794aed5f43&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,未命名 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/ZJE9gRyirTo_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=826b84e4cdb050d326c810f97db2ad42&tsc=origin&oidc=watchmen&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-快手直播,李九灵好物优选 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/bASYD6kgpVY_ShowAvcHdL0.flv?txSecret=ac82ce7494efa33fcf93ab053615e302&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+快手直播,李九灵好物优选 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/bASYD6kgpVY_ShowAvcHdL0.flv?txSecret=4c3ee0472e02a41e704ba8d1a4e8f37e&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
 快手直播,杨杨杨 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/77Dk8j-Q4Os_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=c9fcf5edfca90aa699d6b145a497ea15&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,果果钢管舞 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/4SvPZ76klBk_ShowAvcHdL0.flv?txSecret=68da5cf96d381641197fce6bd9bee4e2&txTime=6b287dd8&stat=iiuZeXNVdVqKfsql1aDSNsduPB1bxXZhXpOVvMcS25jPmv1f53t%2BarK80JW19QFI&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
 快手直播,柒柒🦋 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/gL7E8JGVak0_ShowAvcHdL0.flv?hwTime=6b288bb3&hwSecret=d969acb719ad98895d910b513dc0483e&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
@@ -523,26 +491,26 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,潇湘 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/7DJuslW29G4_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=3ac026b061c169cf028dd5f4a433c923&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
 快手直播,灵儿 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/WRemJjRLvtI_ShowAvcHdL0.flv?txSecret=29ea16d6311a0a4f241f2ba7535956f6&txTime=6b288195&stat=it5Ibi2bNyYCg6M5Ez4SzzjRvckKNImdLYOzkL8yZ%2BzjrtswRNzbs5wrlOXDSymH&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,灵儿（恩师小椰大王） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Fspx5lWDY5Y_ShowAvcHdL0.flv?txSecret=f2a7b725aeef4321a93a2f0c4d8d74d3&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-快手直播,焦姬春雨 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Y3kI2Wm_k8s_ShowAvcHdL0.flv?txSecret=edaad869f1e263c0f5d792cfe4962323&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+快手直播,焦姬春雨 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Y3kI2Wm_k8s_ShowAvcHdL0.flv?txSecret=6c7d34d4e420c934c5a4ee86f8e2f2d6&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,熙熙（27-30号公会赛） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JJDfKq3wb1g_ShowAvcHdL0.flv?txSecret=3244ea1fdf2363ae88f7ee1a9bbc0b39&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,燕子🍀230🍀 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/zurcYibqZtU_ShowAvcHdL0.flv?txSecret=6e8325cbdc4b401980b89064bd629f59&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,爱吃奶油火鸡面 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/5ypTZwi_8B0_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=db4c7c238beb6b0f206962683b29f7d6&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
 快手直播,爱闹敏敏 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/OF8Or5sxxcM_ShowAvcHdL0.flv?hwTime=6b288bb3&hwSecret=d35edc714d546b0c1fc21128e04ae883&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,牙不齐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/SM9PF5N3NPw_ShowAvcHdL0.flv?txSecret=dcb7bacb26326aa51a1bb8df68df89c4&txTime=6b288195&stat=it5Ibi2bNyYCg6M5Ez4SzzjRvckKNImdLYOzkL8yZ%2BzjrtswRNzbs5wrlOXDSymH&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
 快手直播,牡丹（舞动青春） - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Hxh-iQA8EzI_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=765b52a4c9aa54f0581646f08812b8b2&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-快手直播,玖玉儿✨ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ycr3pOGW9r0_ShowAvcHdL0.flv?txSecret=2a421dc8f3278de748d01050b2fdfad5&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+快手直播,玖玉儿✨ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ycr3pOGW9r0_ShowAvcHdL0.flv?txSecret=5e20dc906ffcd12c3a3568e540ec9dce&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,珂珂 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/c0n4m4fHrBQ_ShowAvcHdL0.flv?txSecret=264d79c42a39e1d3c8fa385f4da3d6ab&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,珂珂❤️ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/EFCxjyTfU8U_ShowAvcHdL0.flv?txSecret=cfe32ae58c195fb3b50f3fc6fcdf9d24&txTime=6b2b213f&stat=94t6jym5VUXc08gRDR9sednk90OJs90t7%2FYHHqJ%2FxrIHHgm3MjtrniG5a%2BuXOlGO&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,珍妮 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/wwxE5S0Yqfk_ShowAvcHdL0.flv?txSecret=76a5c3b2b2a3ab56046a1540a143a472&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,珑亦菲 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/F_weioR5NTg_ShowAvcHdL0.flv?hwTime=6b2a4105&hwSecret=2db7a204da210c51fef1ac5db2cf29e4&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-快手直播,琦琦S🦩 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JfEN3Qr7Umw_ShowAvcHdL0.flv?txSecret=57bc00e2aa537ca021d2f17c16c63ae0&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+快手直播,琦琦S🦩 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ezE_vt6utBc_ShowAvcHdL0.flv?txSecret=3d62517d8d6da879eead2fe1bd1880b9&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,琪琪（大鑫） - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/yQu997I9XcY_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=b158ac4d71712e47fd394451abfcb4dc&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,瑞拉 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/s4cCmkqyR2Q_ShowAvcHdL0.flv?txSecret=b084fe4c833dfb43bfdcdce199e03643&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,瑶 瑶 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/fRJwtyCgGd0_ShowAvcHdL0.flv?txSecret=366bbd9bef8a583a548d450c356c201d&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
 快手直播,用户4555388666786 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/BEJcs72vAM8_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=155da6e7064f3c829bc3cf14aefd6b98&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,画个⭕ - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/rEL0cIVcVVE_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=cad3dbd4cd32ec52e19d56578d99b912&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,白玫瑰168 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/IlZuj8xM-TA_ShowAvcHdL0.flv?txSecret=1f1450a242802ca7bdf6a06c48caf8be&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-快手直播,盐城🌟琳琳🌟 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/hmUEnQWWPPU_ShowAvcHdL0.flv?txSecret=f10a4f6f09bb3ecbd32a1c3529f2eb07&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
+快手直播,盐城🌟琳琳🌟 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/hmUEnQWWPPU_ShowAvcHdL0.flv?txSecret=61aa26b90eb2a5b4c2f997263e27f26d&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
 快手直播,知禧🌻 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/nFADLOJ2Rxk_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=35d47cd15f7cb690677ebe55213063b5&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,私密马赛 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/tRwl7FvL4ds_ShowAvcHdL0.flv?txSecret=9cc035b9299e8c1bc7b0877de501d779&txTime=6b287dd8&stat=iiuZeXNVdVqKfsql1aDSNsduPB1bxXZhXpOVvMcS25jPmv1f53t%2BarK80JW19QFI&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,章鱼 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/s21cC3fb0Jg_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=150212ceec5dbb4fcb8024ff68aef74f&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
@@ -555,7 +523,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,糖果 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Y5C92EL-ppo_ShowAvcHdL0.flv?txSecret=6d76cdb0ac52c4a4e1b7ed23441febb4&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
 快手直播,紫怡 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1hIfwh4VvEE_ShowAvcHdL0.flv?txSecret=c50e3472ecec091f6d185c9223823137&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,红吖🌻166 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Y7Mi91YaG0w_ShowAvcHdL0.flv?hwTime=6b288bb3&hwSecret=86b0566a41afc4ee12cada9b60ecd9c7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-快手直播,红宝🔥428 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/RxfNHd3Cfw0_ShowAvcHdL0.flv?txSecret=a2708f51aa366351847604e0fd98b44a&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+快手直播,红宝🔥428 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/RxfNHd3Cfw0_ShowAvcHdL0.flv?txSecret=c36fc349498f8f70881fef64d5005917&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,美丽坏女人 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/wtUKzzjofzY_ShowAvcHdL0.flv?txSecret=1db6e49f01911c2c72993ed021c5b275&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,美女 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/S_DvExWl6nY_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=264ea2237c851816cdd3fc320dd2e69e&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
 快手直播,美娇妇 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/pvSy8i7mnGU_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=8d0983ed7539b6553e2b65b0f330b46c&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
@@ -574,7 +542,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,臭宝宝 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/5Pv6k5Tu00A_ShowAvcHdL0.flv?txSecret=312cd23dbd56a94a271c06ebafe55a6e&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=watchmen&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
 快手直播,舒心姐姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/VETKN9dKYc0_ShowAvcHdL0.flv?txSecret=bccbe2607c51dd8f89b773c522b04e71&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,舞～壹壹 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/86Mc-NKW8t0_ShowAvcHdL0.flv?txSecret=564a11be6976dc5e73dbb6c085bb84b8&txTime=6b288194&stat=it5Ibi2bNyYCg6M5Ez4SzzjRvckKNImdLYOzkL8yZ%2BzjrtswRNzbs5wrlOXDSymH&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-快手直播,艳姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/j_puysq3Bu8_ShowAvcHdL0.flv?txSecret=a60ca120fe87b70bd6cba113ebbf4d38&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+快手直播,艳姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/j_puysq3Bu8_ShowAvcHdL0.flv?txSecret=f0a2d0e0162b38828ff6b5fd39b76d6c&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 快手直播,艳子·🌻 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Y59dcE2n8nM_ShowAvcHdL0.flv?hwTime=6b287aa5&hwSecret=148db1acf410abee4785320d690f4bc1&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,艺艺呀 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/zoz6cBP9xi4_ShowAvcHdL0.flv?hwTime=6b287aa5&hwSecret=e420e579c255e54eb8022b99a86f5101&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,花花果果：爱好唱歌～跳舞～互动唠嗑 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1Tydk6-aTBY_ShowAvcHdL0.flv?txSecret=1926e6561a94d430941b9f34f79a5176&txTime=6b28cba7&stat=Nq%2BhRStseXXOnANAUVm%2BgI9WUp3mQaoWfzoSmwj6GJRl%2F28t6KZ%2FI%2FBYaS9Mv8ni&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
@@ -596,11 +564,11 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,轩姐🐟 ᶻʸʷ（12.26千万盛典版 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/jSdY6Wg6jb4_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=e64fddf42ad0c8cbdd26215e08ac9b34&tsc=origin&highTraffic=1&oidc=watchmen&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
 快手直播,软软 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ZZF8yKw-igE_ShowAvcHdL0.flv?txSecret=5d4a5bf46669743c96eb6782850669c9&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,软软🍀 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/JTGvxV1kTUk_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=9407b2d8a72c24262d58e86f1abbdda1&tsc=origin&oidc=watchmen&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-快手直播,辉姐（上午7.28直播） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1Fkusd_RwzQ_ShowAvcHdL0.flv?txSecret=e65dc8b93bd3c96154e0353e095ab07c&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+快手直播,辉姐（上午7.28直播） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1Fkusd_RwzQ_ShowAvcHdL0.flv?txSecret=42f298d7a2d66bff48f800a1ccf6ea2e&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,辽宁晴宝 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/W-hwlYonAkk_ShowAvcHdL0.flv?hwTime=6b291f75&hwSecret=257378c49bb854181f6ab830ae5245fc&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,迪迦凹凸曼 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/hUUsZpL4z8Y_ShowAvcHdL0.flv?txSecret=d440dc24b2384a7728868e1ac47b8f74&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
 快手直播,迷人妹儿🌸 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/9ZSoB8Nfeys_ShowAvcHdL0.flv?txSecret=c6d6c8210ede7f503b4930f406d50b31&txTime=6b2b213f&stat=94t6jym5VUXc08gRDR9sednk90OJs90t7%2FYHHqJ%2FxrIHHgm3MjtrniG5a%2BuXOlGO&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-快手直播,遥遥 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/2vVugViDS_E_ShowAvcHdL0.flv?txSecret=6a419fb29921214cba0008ae868b49a2&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
+快手直播,遥遥 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/2vVugViDS_E_ShowAvcHdL0.flv?txSecret=092e5cf83d22ca9b0d7f783c9c83f994&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
 快手直播,酥清柔 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ALDiNeJSy1c_ShowAvcHdL0.flv?txSecret=fb0387ea29c91d446690c4203ecd5398&txTime=6b2b213f&stat=94t6jym5VUXc08gRDR9sednk90OJs90t7%2FYHHqJ%2FxrIHHgm3MjtrniG5a%2BuXOlGO&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,野～ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/-utU8lnK7HQ_ShowAvcHdL0.flv?txSecret=fcbc6b9900eca77adba4cb78e9f5a2b8&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
 快手直播,金丽 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/RdgSrfAuBjg_ShowAvcHdL0.flv?txSecret=d80cd6dd887e6ea788edc52fbfa8fb37&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
@@ -639,7 +607,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,黑黑 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/yhtwo-KTP9w_ShowAvcHdL0.flv?txSecret=c5837634e04e7ae681e92dfbfeb4f2e4&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,龘靐爨 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/KQ2bbb8yPKA_ShowAvcHdL0.flv?txSecret=b5f57eadffc9e9ea7fcb33c913b3e4a5&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
 快手直播,龙江燕子 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/R-kNuR7nDas_ShowAvcHdL0.flv?hwTime=6b2a4105&hwSecret=e3cd0568f973eab52742e889ba81b7fb&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-快手直播,龙舌兰岁月如梭 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/EswgKx8w-tI_ShowAvcHdL0.flv?txSecret=bcd3318f50db864e806d2506f1ee85a6&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+快手直播,龙舌兰岁月如梭 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/EswgKx8w-tI_ShowAvcHdL0.flv?txSecret=6ed7bd50c5b064a6c369e2d9e2c9c035&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 快手直播,꧁༃ༀ青丝伴腰摇ༀ༃꧂ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/vt-SP8s24H0_ShowAvcHdL0.flv?txSecret=8caf38fab5c6f5f5d36dd0cd3b373fab&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
 快手直播,️园园努力中 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/m0zsxhm7n9c_ShowAvcHdL0.flv?txSecret=6765b63cf86699d84bdad6d2a11e6ce4&txTime=6b2accba&stat=rUpcK07jqrp44UWWEf4AhbYWnMUn%2BcAlbds8ILrUOnF3%2B9q6GKUPUl9%2FomLb5k%2FT&tsc=origin&oidc=edgeWm&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
 快手直播,＠¥依一😘姐姐 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/AG2bj0n7HJY_ShowAvcHdL0.flv?hwTime=6b28800d&hwSecret=b392db29c397fb3b3fe57c71767f4a1e&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
@@ -660,53 +628,60 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 快手直播,💕 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/MWZsBAHltDA_ShowAvcHdL0.flv?hwTime=6b2a4106&hwSecret=a383966e3f752094b50ff73d08f357ef&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
 快手直播,💕婉柔💕好运版 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/BmxDKL_vb00_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=7711e415dd428f5a9c33b37347a31fd6&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
 快手直播,💞妙妙💞 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/F_dFV67Mi1M_ShowAvcHdL0.flv?hwTime=6b2a1319&hwSecret=ee5e1a5355fda7ee0f57b57eff523dd9&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-快手直播,💦er计位 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/IrPZP-5YOpY_ShowAvcHdL0.flv?txSecret=5843d588d181aa79ed0fdd329e040264&txTime=6b2b312e&stat=RCcbaBoYNBghksiUQSGv0928RZMYfBXjvOccmKHoSXwInG7YyuI7pwGb4%2BQbbjE4&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
+快手直播,💦er计位 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/IrPZP-5YOpY_ShowAvcHdL0.flv?txSecret=9702312489eb7c53ce8dc9bedc0d6ddf&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
 快手直播,🥥 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Xz4KL7uYP4c_ShowAvcHdL0.flv?txSecret=acd95fb6ac6376342989c42d6dbe514f&txTime=6b2b26f0&stat=nZIziurdcE6%2FQofYq9XDQSx2IkKhZcynoe2LI7XWuRlNzaKrClP4AD%2BrRjOqhxgV&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
 抖音直播,08king（009理由王） - 笼中鸟何时飞u,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120650069860680510_hiquhd5.m3u8?expire=6b31fc1c&sign=e6e89ffce2a9dd6766474f833b014a6b&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261221140515BA1A586DC4A89D477273-igFeIM
-抖音直播,92 - V10上车喽,http://pull-hs-f5.flive.douyincdn.com/game/stream-408885627219870494/index.m3u8?expire=1798511150&sign=14f9c47555396735773870f9ecacab1e&volcSecret=14f9c47555396735773870f9ecacab1e&volcTime=1798511150&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-IySXTs
+抖音直播,92 - V10上车喽,http://pull-hs-f5.flive.douyincdn.com/game/stream-408885627219870494/index.m3u8?expire=1798511684&sign=ad991e167cd221e2e02edb32d4088af6&volcSecret=ad991e167cd221e2e02edb32d4088af6&volcTime=1798511684&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-nyAQcK
 抖音直播,@安安🎙 - 水象🎵,http://pull-hls-l13.douyincdn.com/stage/stream-120654896732570040.m3u8?expire=1798511150&sign=4a468a667419aa6a88b8a9065aaedcd2&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-ot5aqT
 抖音直播,A8. ⁷⁸⁹ - 投大哥,http://pull-hls-e26.douyincdn.com/stage/stream-408883642540229500.m3u8?expire=6b32b5ba&sign=24bbf0ce8d0a5364f485d2d17202af22&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261222031713AD7CF4910715F6F01BEE-GoUbVq
 抖音直播,Angel - 纠缠你的一切,http://pull-hls-q26.douyincdn.com/thirdgame/stream-697104995775939390_hiquhd5.m3u8?expire=6b30a283&sign=4f503db7e33dd4e63f8423ae369883ea&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612201330425A87BAA45D4C0B22D35C-dz2oQx
 抖音直播,CF浩天 - 新灯牌一局不打元始天尊/上号直接问，20H/一张6H，接包分包段十连胜,http://pull-hls-d11.douyincdn.com/thirdgame/stream-408885653122057094.m3u8?expire=1798510067&sign=6e038f5814d82bc6372a61b46ba0bf53&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-2ChtHQ
 抖音直播,DL.阿俊 - 如果情绪有天气,http://pull-hls-l11.douyincdn.com/thirdgame/stream-408885258185605964.m3u8?expire=1798507071&sign=fd184450088037382e56574a20cf763e&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-JTdpc1
 抖音直播,Doleb(云顶之弈） - 云顶最教学之人，进来学阵容,http://pull-e5.douyincdn.com/thirdgame/stream-697115864189895552_uiquhd5/index.m3u8?expire=1798508529&sign=9514825e9cc848169b9be4b1a3019304&volcSecret=9514825e9cc848169b9be4b1a3019304&volcTime=1798508529&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-MJstyD
+抖音直播,GTI保洁部长（三角洲行动） - 极速流威龙一小时500W一天一个亿,http://pull-t3.douyincdn.com/thirdgame/stream-120655432057881403_hiquhd5.m3u8?auth_key=1798509886-0-0-e7dfe4f102536b64cb25baa4cd79fffe&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-ujLDPH
 抖音直播,GY - 玩会,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885732316021609_hiquhd5/index.m3u8?expire=1798511152&sign=b805946e6a1a95aad8648050f4960d14&volcSecret=b805946e6a1a95aad8648050f4960d14&volcTime=1798511152&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261222102551DB061E075FF630B11A09-6c1Ijh
 抖音直播,Gus - 继续合砍挑战耍起，距离果果18越来越近！,http://pull-hls-f26.douyinliving.com/thirdgame/stream-408873779755746113_hiquhd5.m3u8?expire=6b3066d9&sign=0ec6d00646d6e3d5dbc1c00200254671&s_anchor=1&arch_hrchy=s2&exp_hrchy=s1&major_anchor_level=vip&t_id=037-20261220091608B4FB2001102AEEFB5429-VcboQq
+抖音直播,JMA电竞（端游80保708）琳尊考官 - 爆单了，来人来人来人呀,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885316638737257_hiquhd5/index.m3u8?expire=1798511686&sign=a634c325ee33aa6e0ad490e4cce8734c&volcSecret=a634c325ee33aa6e0ad490e4cce8734c&volcTime=1798511686&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-wqOqP6
 抖音直播,LI.（晋级赛/战神） - 关注+灯牌=晋级赛 双系统不排队 全程直播,http://pull-hls-t96.douyincdn.com/thirdgame/stream-408885310332863291_hiquhd5.m3u8?expire=1798510065&sign=23a685165efc01a1b5a76dfc1c0c8175&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-20261222100744A568FD3098A4DA2174A2-v8NLno
-抖音直播,NeNe - NeNe正在直播,http://pull-hls-c11.douyincdn.com/stage/stream-697115103305925079.m3u8?expire=1798511150&sign=25b56b6e231e652f6101c0e37cf25a9d&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-BpFnRk
+抖音直播,NeNe - NeNe正在直播,http://pull-hls-c11.douyincdn.com/stage/stream-697115103305925079.m3u8?expire=1798511684&sign=0c516cce6666d2a734ba5ce4a8bbb54d&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-gfKfaR
 抖音直播,PeRoJ3（三角洲行动） - PeRo魔王/威龙M14单三教学/纯血赛级嘉豪,http://pull-hls-e96.douyincdn.com/thirdgame/stream-120643390249894784_hiquhd5.m3u8?expire=1798333350&sign=d2a452fd8d65aa749e7b5a46d3be56af&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261220090230869D668CE0DAAA2EB125-rLNG75
 抖音直播,Pho - Pho,http://pull-hls-d11.douyincdn.com/thirdgame/stream-120654952365032326.m3u8?expire=1798510067&sign=69c2711749624e3b034c7259c5e1b996&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-tfEhK0
 抖音直播,Ro - 如果猎头有上限我希望是一万发,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885606685868905_hiquhd5/index.m3u8?expire=1798508528&sign=db046efe33d0f510a4d63e9ccf7d0776&volcSecret=db046efe33d0f510a4d63e9ccf7d0776&volcTime=1798508528&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-TWTlzK
-抖音直播,Selly_o - 就因为我是抖音远的？,http://pull-hls-d11.douyincdn.com/third/stream-697115973102338949.m3u8?expire=1798511150&sign=d742546076ba2f388a5e0c6cc175864b&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-20261222102550BFFCEE5F65D88C39F403-QywyFf
-抖音直播,cf祝君好 - CF怀旧AK爆头怪,http://pull-hls-q26.douyincdn.com/thirdgame/stream-697104084969718590_uiquhd5.m3u8?expire=6b3063a8&sign=9c601e6bd0795683c495089ade65369f&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261220090231CD9A237940C1B9D1C9C2-JLPohY
+抖音直播,Selly_o - 就因为我是抖音远的？,http://pull-hls-d11.douyincdn.com/third/stream-697115973102338949.m3u8?expire=1798508527&sign=db3f0c84a660a95634f8e9e997449891&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-Ztbfuc
+抖音直播,_竹墨夏 - 免费上号,http://pull-hls-d11.douyincdn.com/thirdgame/stream-120653048688411526.m3u8?expire=1798511684&sign=93e825fb73fc4b5cd0e38030012aa558&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-pgqyAR
+抖音直播,cf祝君好 - CF怀旧AK爆头怪,http://pull-hls-q95.douyincdn.com/thirdgame/stream-697115760838312766_uiquhd5.m3u8?expire=1798511684&sign=ede979ddc2101659b2dccb97d5ea5f0e&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-2Dz7WO
 抖音直播,⛽️楚歌¹²²⁸ - 中国舞优选直播间,http://pull-hls-q26.douyincdn.com/third/stream-408873851092992829_uhd5.m3u8?expire=6b3074b5&sign=ce0509d93c6faf1719134ff69ec6e4b9&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261220101516D010E117DC4CBDFCC4C4-Et39i2
-抖音直播,万万（浩子1023） - 万万（浩子1023）,http://pull-h3.douyincdn.com/stage/stream-408885182150738777.m3u8?auth_key=1798505271-0-0-bcc641a3903fe78dbdfb4af19811f717&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-dQFMXy
 抖音直播,三角洲跑刀 - 不想被骗了自己开播找板板,http://pull-hls-t96.douyincdn.com/thirdgame/stream-697103080552399675.m3u8?expire=1798337718&sign=2f1bfff39e5e5a93ad2d3009eb4537a3&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-20261220101518C9F40031151F2E017002-hFoy9w
 抖音直播,世一坏（NEXT） - NEXT最猪的,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115746612020073_hiquhd5/index.m3u8?expire=1798508527&sign=e6370127872bb0baf92fb8f5d73bfcbc&volcSecret=e6370127872bb0baf92fb8f5d73bfcbc&volcTime=1798508527&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-OPkK5b
 抖音直播,乱斗小萝卜 - 最爱居家，最听劝之人！进来看五分钟不爽直接喷！！！！,http://pull-hls-q26.douyincdn.com/thirdgame/stream-697104039200949054_hiquhd5.m3u8?expire=6b30690d&sign=4c0bca5c27c773a46d716f9ae3652967&major_anchor_level=common&arch_hrchy=h1&exp_hrchy=h1&t_id=037-20261220092533D603B390E1DF2C57630D-vXHSdh
 抖音直播,付同学（金铲铲教学） - S19版本重大加强（空城速八流5.0编舞卡牌亚飞）把把硬玩,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120643032152277822_uiquhd5.m3u8?expire=6b3066d9&sign=4c8403a367c8956647b8361ec34beda6&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261220091608B4FB2001102AEEFB5429-cnwSWt
 抖音直播,伊端（百段射手） - 觉醒游戏高玩系统/这个射手不太冷/直播间能突破两个人吗,http://pull-hls-d11.douyincdn.com/thirdgame/stream-120655109953160070.m3u8?expire=1798507071&sign=566a7b4c1588ecd0d1a298cca25fc480&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-oZSkKy
-抖音直播,何为小丑(国一丑) - 上热门了吗？直播间这么多人？,http://pull-hls-t26.douyincdn.com/thirdgame/stream-697115910091309883_hiquhd5.m3u8?expire=6b330fef&sign=f462c1ad2594cb4697dad7181f8713c0&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-dQ0YFu
+抖音直播,伴°ꦿృ༊一笙长歌💞 - 听音乐，玩游戏，停留一会唠会嗑,http://pull-hls-t11.douyincdn.com/thirdgame/stream-697115774732731195.m3u8?expire=1798511686&sign=cfc35987747c406fb380a2ed509fe3f3&major_anchor_level=common&exp_hrchy=c1&arch_hrchy=c1&t_id=037-202612221034459453AF47DACEE33FCD01-SZC8wE
+抖音直播,何为小丑(国一丑) - 上热门了吗？直播间这么多人？,http://pull-hls-e13.douyincdn.com/thirdgame/stream-697116116992918400_hiquhd5.m3u8?expire=1798511684&sign=3943b35d076d9ca707b4f3d169232ecb&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-kJ7gbL
 抖音直播,修狗 - az3修脚的王,http://pull-hls-d11.douyincdn.com/thirdgame/stream-120655196575236998.m3u8?expire=1798508527&sign=8bf47d011333f808d98e27f67f1fcad8&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-QdHvzK
+抖音直播,傲娇丶小公举 - 94年老阿姨跑刀,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115902101422953/index.m3u8?expire=1798511686&sign=3158c659a14c304bee82f0c18f41e287&volcSecret=3158c659a14c304bee82f0c18f41e287&volcTime=1798511686&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-rpbGGB
 抖音直播,六影 - VR 沉淀式飞行，带你们穿梭天际,http://pull-hs-f5.flive.douyincdn.com/vrthird2d/stream-697110796463506164_uhd5/index.m3u8?expire=1798485436&sign=afdbcf71db30a671d5bd8b3e35d45461&volcSecret=afdbcf71db30a671d5bd8b3e35d45461&volcTime=1798485436&major_anchor_level=common&t_id=037-20261222031716372ACD19C713CFAB1036-NmCRZO
 抖音直播,刘雨童 - 淡淡的,http://pull-hls-t96.douyincdn.com/thirdgame/stream-408881389833814843_uiquhd5.m3u8?expire=1798449669&sign=b5816674a7807ccc76c645776da8e307&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612211721084A01B0C686BA31D3FFB3-eRJNwr
 抖音直播,前妻y - 02  天蝎,http://pull-hls-t26.douyincdn.com/third/stream-697109362007606074_uhd5.m3u8?expire=6b31c8b5&sign=a9e29077ee0638b877299daec06c9b24&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026122110255768E94D5B4FC166217258-3kkdw4
 抖音直播,勤劳的跑刀崽（三角洲行动） - 90后选手航天苦逼的生活....,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697115493612127110.m3u8?expire=1798508529&sign=f14734bd0211971a2b996de7ae922a6a&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-xdxkgc
-抖音直播,包包子 - 你在就好了,http://pull-hls-l11.douyincdn.com/stage/stream-697115175180304529.m3u8?expire=1798511150&sign=34dc6ee3844c20f28e8cff47bc5a740f&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-ZiNaQN
+抖音直播,十指权势 - 手搓十指火箭.场均40杀.点进来观看,http://pull-hls-l11.douyincdn.com/thirdgame/stream-697115803455587206_hiquhd5.m3u8?expire=1798511686&sign=afe6df0efdba99683a422fd5210d9694&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-aIU35E
 抖音直播,半斤八两（异人之下） - 真正的大师，永远都怀着一颗学徒的心,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885363078071145_uiquhd5/index.m3u8?expire=1798510067&sign=a089833f2da509fd6d8812f53ab6063d&volcSecret=a089833f2da509fd6d8812f53ab6063d&volcTime=1798510067&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-OmYZh9
-抖音直播,南枝 - 至美至善处女座,http://pull-hs-f5.flive.douyincdn.com/stage/stream-120655217857659562/index.m3u8?expire=1798510065&sign=554f3a0b1f3ae2452f97d24243952ac9&volcSecret=554f3a0b1f3ae2452f97d24243952ac9&volcTime=1798510065&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261222100744A568FD3098A4DA2174A2-OqmD5F
+抖音直播,南枝 - 至美至善处女座,http://pull-hs-f5.flive.douyincdn.com/stage/stream-120655217857659562/index.m3u8?expire=1798511684&sign=643a86c3125f88a717c06436b15a99df&volcSecret=643a86c3125f88a717c06436b15a99df&volcTime=1798511684&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-GLbQpU
 抖音直播,叙叙(三角洲行动) - 三角洲新赛季圆梦各种大红！！,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697116144230204294.m3u8?expire=1798511152&sign=e1874ccf35973dc01656394633ff7a67&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261222102551DB061E075FF630B11A09-WoWjF3
 抖音直播,周小毛🧶（唐艺团队 149） - 看你唱歌真开心,http://pull-hls-l26.douyincdn.com/third/stream-408885494145614310_uhd5.m3u8?expire=6b331a2e&sign=3844ff92f9928b29f91712219ae9c3d8&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261222102550BFFCEE5F65D88C39F403-AAfWYn
 抖音直播,啊林（三角洲行动） - 艾云电竞考官,http://pull-hls-t11.douyincdn.com/thirdgame/stream-120655052092736315.m3u8?expire=1798510067&sign=1898895dbd9784378c0de9aebb7e5bc1&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-GhY81p
 抖音直播,喵小莎²³³ - 喵喵喵~,http://pull-hls-t26.douyincdn.com/third/stream-120652035956147002_uhd5.m3u8?expire=6b328720&sign=45443ac7be7cabdd83cc6f4dcc8c7aa4&arch_hrchy=h1&major_anchor_level=common&exp_hrchy=h1&t_id=037-2026122123582363099F120AAC6491CB2F-fMjSKd
 抖音直播,嗯哼大王（金铲铲） - 嗯哼大王（金铲铲之战）正在直播,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120655190670705542_uiquhd5.m3u8?expire=1798508527&sign=53d6d3537bb97a97b4c1019863786902&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-F9zCN2
 抖音直播,夏洛克（云顶之弈） - 新赛季已王者！新版本T0：泽丽95！狐狸猫咪！最强教学！学会把把前二！,http://pull-hls-t26.douyincdn.com/thirdgame/stream-697115900290532155.m3u8?expire=6b331a2e&sign=b0744beaaf8aa978ad842ef322eb9032&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-ikZqBn
-抖音直播,大天天⁹⁰²🎤 - 歌会跑调，哥不会跑掉！,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115973238653801/index.m3u8?expire=1798511150&sign=d0061b1ebdde506ec1ad981dcfee888d&volcSecret=d0061b1ebdde506ec1ad981dcfee888d&volcTime=1798511150&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-DpvHoY
+抖音直播,多多的猫 - 监狱 航天 巴克什 最贪吃的鼠 国服摸红圣手在世,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885811564774249_hiquhd5/index.m3u8?expire=1798511686&sign=d7c508a5842e04437f41c1628feae3c8&volcSecret=d7c508a5842e04437f41c1628feae3c8&volcTime=1798511686&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-sXSGVS
+抖音直播,大天天⁹⁰²🎤 - 歌会跑调，哥不会跑掉！,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115973238653801/index.m3u8?expire=1798511684&sign=61ff1740e38522a44b728568bd8dc33e&volcSecret=61ff1740e38522a44b728568bd8dc33e&volcTime=1798511684&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-202612221034433B6B544298D7AFB14C1D-bjxWdV
 抖音直播,大漠孤狼(三角洲行动) - 08 话少社恐稳重不贪吃,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120643284755809086_hiquhd5.m3u8?expire=6b3063a8&sign=a95f4865f3d55f5973fa91777e53def3&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261220090231CD9A237940C1B9D1C9C2-gXEWgy
 抖音直播,奇迹 - 啊？这游戏还能这么玩,http://pull-hls-q26.douyincdn.com/thirdgame/stream-697104994164015934_hiquhd5.m3u8?expire=6b30a283&sign=1af3d6fcd3c657521da31aece7c5a977&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-202612201330425A87BAA45D4C0B22D35C-tW91q2
-抖音直播,娜娜818（21号晚上21点生日庆） - 进来你就会爱上我,http://pull-hls-l1.douyincdn.com/third/stream-697113013877473318/playlist.m3u8?keeptime=00093a80&wsSecret=1e7afee2f903df1bee56ea80251af5a4&wsTime=6b29dfae&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-hqVxgK
+抖音直播,奥利的呆毛（王者万象棋） - 闹闹大王来咯！排位猛猛冲分,http://pull-t3.douyincdn.com/thirdgame/stream-120655111089029947_uiquhd5.m3u8?auth_key=1798509884-0-0-175590d5336d94da13253219c6f5f47f&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=c2&t_id=037-202612221034433B6B544298D7AFB14C1D-bl3Igh
+抖音直播,娜娜818（21号晚上21点生日庆） - 进来你就会爱上我,http://pull-hls-l1.douyincdn.com/third/stream-697113013877473318/playlist.m3u8?keeptime=00093a80&wsSecret=f7711bf1fa1624810225405c0f130796&wsTime=6b29e1c4&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202612221034433B6B544298D7AFB14C1D-NmTFAW
 抖音直播,孙的 - 单刷不如双采？~来看看香香的黑莲花能出几个？,http://pull-hls-t26.douyincdn.com/thirdgame/stream-697104091611923259.m3u8?expire=6b306a95&sign=977f4e6f4625fa16fc6a766a7f545934&exp_hrchy=h2&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612200932053E3DB41C09B3100540EF-XTWgWL
-抖音直播,小W - 211在读硕士勇闯互联网,http://pull-hls-c11.douyincdn.com/stage/stream-697115775199085015.m3u8?expire=1798511150&sign=f2bc050507219ca7e10d0c9e9d4573b0&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-KDQRSk
+抖音直播,宋禾（三角洲行动） - 绝密航天极致卡战备 兼摸红圣手,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697116159200199558.m3u8?expire=1798511686&sign=26cff71643cd6c4d8cc1f887d2034408&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-qgySWm
+抖音直播,小W - 211在读硕士勇闯互联网,http://pull-hls-c11.douyincdn.com/stage/stream-697115775199085015.m3u8?expire=1798511684&sign=1cfa2c2f1fc7b685c2357e2a07a2d63b&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-d2vahw
 抖音直播,小北金铲铲 - 大橘大利时光河蟹盗宗4-1三星ez约德尔人全员三星,http://pull-hls-t26.douyincdn.com/thirdgame/stream-408885603127788347_uiquhd5.m3u8?expire=6b331a2e&sign=7cf44c236d0e05fd67c81448b1ee4034&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-1MjqlW
 抖音直播,小单老师 - 23000战力国一韩信，直播间能否突破100个人？,http://pull-q3.douyincdn.com/thirdgame/stream-408885493675590462_lsuhd5.m3u8?auth_key=1798508265-0-0-7c7de5bf41a872dd634879867e82f728&exp_hrchy=h2&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261222100744A568FD3098A4DA2174A2-p5Ahvl
 抖音直播,小叔lolm - 联盟手游水友赛灯牌报名，报位置和ID，新人解说请多担待！,http://pull-hls-d11.douyincdn.com/thirdgame/stream-408885545212314502_uiquhd5.m3u8?expire=1798510065&sign=f608d388af4ec3ee047d94efb75b734c&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c2&t_id=037-20261222100744A568FD3098A4DA2174A2-Z7WIUd
@@ -720,7 +695,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,小甜✨🌛 - 来聊聊天，喜欢就关注～,http://pull-hls-c26.douyincdn.com/stage/stream-408873692911633255.m3u8?expire=6b3066d9&sign=4849dfce880530a4f903027184ecb9cf&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261220091608B4FB2001102AEEFB5429-w1cNF3
 抖音直播,小芙v - 顺德第二乖,http://pull-hls-l26.douyincdn.com/stage/stream-120643453396451467.m3u8?expire=6b3074b5&sign=f8f63160ba38cbc54601c460a849c65d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261220101516D010E117DC4CBDFCC4C4-xRpfQI
 抖音直播,小葵（饿霸流甄姬） - 一个温柔细致的恶霸甄姬，进来看看吧~,http://pull-hls-q26.douyincdn.com/thirdgame/stream-697116013977666366_hiquhd5.m3u8?expire=6b331a2e&sign=7e857b829b208d8ab7af9844ca3e8f0b&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-InPWrA
-抖音直播,小贾神（每天8点播） - 早8贾克斯，边打边讲，看完就会,http://pull-hls-q13.douyincdn.com/thirdgame/stream-408885677758612286_hiquhd5.m3u8?expire=1798510065&sign=caf24b0f32f356c321173c2ef647dea0&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222100744A568FD3098A4DA2174A2-eHblrR
+抖音直播,小贾神（每天8点播） - 早8贾克斯，边打边讲，看完就会,http://pull-hls-t26.douyincdn.com/thirdgame/stream-408879890554159931_hiquhd5.m3u8?expire=6b31c8b5&sign=e44695276d363f9a261110b7ef219a96&major_anchor_level=common&exp_hrchy=h1&arch_hrchy=h1&t_id=037-2026122110255768E94D5B4FC166217258-uG1UjA
 抖音直播,屠苏劫 - 劫最好的使用者,http://pull-hls-q26.douyincdn.com/thirdgame/stream-697115873248805694_hiquhd5.m3u8?expire=6b330fef&sign=5a696359c38b97ea5f146e9f73346529&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-8iVEa4
 抖音直播,岁岁呀（和平精英） - 又菜又爱玩的女主播,http://pull-hls-t96.douyincdn.com/thirdgame/stream-408885594267059003.m3u8?expire=1798510067&sign=dd166c954dc909b2ca85b37753ebcaeb&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-pePsoV
 抖音直播,岚一只🦄 - 很高兴认识你,http://pull-x0-q5-hls.douyincdn.com/third/stream-408885121350107965_uhd5/index.m3u8?expire=1798508527&sign=e526eaa2f3eb60735822fb713b7477cd&volcSecret=e526eaa2f3eb60735822fb713b7477cd&volcTime=1798508527&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-ju88ji
@@ -736,6 +711,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,扬航电竞考官-天上谪仙（三角洲行动） - 机密护航考核 3分钟一把，巨爽拒解压！,http://pull-hls-d11.douyincdn.com/thirdgame/stream-408884205047776134.m3u8?expire=1798510065&sign=e9d2d2e0096e72fba9c68a63d990f22f&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222100744A568FD3098A4DA2174A2-0dvdWM
 抖音直播,抉择（偷塔米莱狄） - 对抗路隐身流传送米莱狄单排偷塔冲200星,http://pull-hls-q1.douyincdn.com/thirdgame/stream-697115618368553790_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=8491db21dd8031943bd9c03c7f98d0a1&wsTime=6b29d571&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-1wyJnI
 抖音直播,摸大红（三角洲行动） - 新人开播第一天,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120655121957258089/index.m3u8?expire=1798508529&sign=88dfd9bd415ec114d31f0cdc7cf27059&volcSecret=88dfd9bd415ec114d31f0cdc7cf27059&volcTime=1798508529&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-yX6xCE
+抖音直播,摸鱼的鱼(蛋仔派对) - 2026一起在蛋仔岛上跨年,http://pull-hls-l1.douyincdn.com/game/stream-697115927267246133/playlist.m3u8?keeptime=00093a80&wsSecret=531e5d94de1082c3d5a5f0344a5c993d&wsTime=6b29e1c4&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-202612221034433B6B544298D7AFB14C1D-6kuxnD
 抖音直播,斌果-金牌阿轲讲师(螃蟹账号) - 2.02w战力阿轲挑战一百连胜把把顶级，教学10分钟1W经济思路,http://pull-hls-e96.douyincdn.com/thirdgame/stream-120652652206883712_hiquhd5.m3u8?expire=1798473504&sign=d9ea746cf3b906b40ccfec5bf3013967&major_anchor_level=common&arch_hrchy=h1&exp_hrchy=h2&t_id=037-2026122123582363099F120AAC6491CB2F-G1jkwe
 抖音直播,昊晰🍬新歌《褪色的情诗》 - 12月加油！,http://pull-hls-q26.douyincdn.com/third/stream-697111517617193789_uhd5.m3u8?expire=6b322a05&sign=e5ef3ae5c3c4079053f432f3937fac80&exp_hrchy=s1&major_anchor_level=vip&s_anchor=1&arch_hrchy=s2&t_id=037-202612211721084A01B0C686BA31D3FFB3-Ql2QXJ
 抖音直播,月知瑶（国服少司缘大乔瑶） - 新人女主播小国标少司缘 软辅全局意识操作教学 观看三分钟成为少司缘大王,http://pull-hls-t11.douyincdn.com/thirdgame/stream-697115984181330747_hiquhd5.m3u8?expire=1798508527&sign=79222eb756f01acc5da9a69453d2616d&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-Wg9ysa
@@ -744,15 +720,15 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,李成敏 - 我越收谁钱 谁就越有钱,http://pull-hls-q26.douyincdn.com/stage/stream-120649309181969212.m3u8?expire=6b31c8b5&sign=6398d3424132a6ddfe96fb13471a120d&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-2026122110255768E94D5B4FC166217258-KQKFjs
 抖音直播,李灿（三角洲行动） - 1H2,http://pull-hls-q26.douyincdn.com/thirdgame/stream-408885746071241534_hiquhd5.m3u8?expire=6b331a2e&sign=768c2c90483dc70ad1c37396daa1a230&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-GB0rQm
 抖音直播,林树（三角洲行动） - 年度嘉年华冲冲冲！！,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120640736294863678_hiquhd5.m3u8?expire=6b3074b6&sign=f23d9805d13cbf9565150b2cf53d1f2c&s_anchor=1&arch_hrchy=s2&exp_hrchy=s1&major_anchor_level=vip&t_id=037-20261220101518C9F40031151F2E017002-8zD8xu
-抖音直播,柏林跑刀（三角洲行动） - AZ3顶级速跑/需要跑刀的看主页,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885110277931881/index.m3u8?expire=1798511150&sign=290baae660de091b6183866934dd1583&volcSecret=290baae660de091b6183866934dd1583&volcTime=1798511150&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-A2JxZt
+抖音直播,柏林跑刀（三角洲行动） - AZ3顶级速跑/需要跑刀的看主页,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885110277931881/index.m3u8?expire=1798508529&sign=0f666d28f3820535ac69b0c76b0d8cd0&volcSecret=0f666d28f3820535ac69b0c76b0d8cd0&volcTime=1798508529&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-SzJKmg
 抖音直播,柏（找搭子关注这个号） - 柏正在直播,http://pull-hls-t11.douyincdn.com/thirdgame/stream-120655109130814267.m3u8?expire=1798507071&sign=96acabd876fd83b9c6968e1c4c00332a&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-0oSE0h
 抖音直播,柚柚yoyo - 糕手,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697116094642783110.m3u8?expire=1798511152&sign=d71da179e5cf7173133ff9f494349cc0&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222102551DB061E075FF630B11A09-HQTZnw
 抖音直播,柳木骞（金铲铲） - 稳固道心，冲击千分！,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115868884370281/index.m3u8?expire=1798507071&sign=565bdc0cbab29b9e253fea0fa3905bb8&volcSecret=565bdc0cbab29b9e253fea0fa3905bb8&volcTime=1798507071&major_anchor_level=common&exp_hrchy=c1&arch_hrchy=c1&t_id=037-202612220917506E66D54F785654B8C8CE-ozvgpD
 抖音直播,桁菜 - 有什么钱都冲我来,http://pull-hls-h26.douyincdn.com/third/stream-120650252467569500_uhd5.m3u8?expire=6b31fc1a&sign=aad4d87939cc4fff74c036b1c519bb26&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261221140513FA0A62D970357F698D76-CcFRh2
 抖音直播,梁星星⁰²⁰⁷ - 三十级以上往里进,http://pull-hls-l11.douyincdn.com/third/stream-697115739035009500_uhd5.m3u8?expire=1798507071&sign=4fc3d033370c8a40595141d06c1737d0&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-rVzWjm
 抖音直播,武汉eStar.小晗(国服韩信) - 退役青训/国服野射二带三/必玩榜Top1 情绪稳定不压力，会清线就能赢,http://pull-hls-f1.douyincdn.com/thirdgame/stream-120654867672597258_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=f3f9ea49df6734b539ffc2cdaba4886c&wsTime=6b29dfae&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-d3DhEb
-抖音直播,歹歹 - 虎霸跑刀X拯救大兵40/1000W,http://pull-hls-t1.douyincdn.com/thirdgame/stream-408885517292929851_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=28201949350d7d36bb792e688e6a97e9&wsTime=6b29d56f&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-2026122209420761EB65618DA16430D718-JNVTm8
-抖音直播,毒 - 神域艾尔，神话4区，火热进行,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697115796539704198.m3u8?expire=1798511152&sign=9f2d48363926a599e84b1def35c42cb0&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261222102551DB061E075FF630B11A09-6Tllos
+抖音直播,歹歹 - 虎霸跑刀X拯救大兵40/1000W,http://pull-hls-t1.douyincdn.com/thirdgame/stream-408885517292929851_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=ea3242aae6d8583e655b60d4fab834cd&wsTime=6b29e1c4&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-jDy4Jx
+抖音直播,毒 - 神域艾尔，神话4区，火热进行,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697115796539704198.m3u8?expire=1798508529&sign=683d0cf5a5841f50827ac094807e5ede&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-89ZM1x
 抖音直播,沐莹莹🦭 - 188,http://pull-hls-h96.douyincdn.com/third/stream-697112963204776796_uhd5.m3u8?expire=1798473504&sign=c6c02b4809b48f54a3e259bd2cd7ecc2&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-2026122123582363099F120AAC6491CB2F-t8bWok
 抖音直播,沧海（和平精英） - 纯经典海岛 带粉上分 晋级赛,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115867816133481_hiquhd5/index.m3u8?expire=1798510067&sign=488fe405c35e92ba15033a1f99327a8e&volcSecret=488fe405c35e92ba15033a1f99327a8e&volcTime=1798510067&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-TjyPw8
 抖音直播,洁世一 - 常德第一突,http://pull-hls-t11.douyincdn.com/thirdgame/stream-408885523745080123_hiquhd5.m3u8?expire=1798508529&sign=d6def02589a597c2a0d4eabf24b1ca36&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-JdU5tR
@@ -763,11 +739,13 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,炽不懂 - 【绝航单三好鼠】【避战思路跑刀】把把百万撤离,http://pull-hls-t26.douyincdn.com/thirdgame/stream-120644481576600379_hiquhd5.m3u8?expire=6b30b4a9&sign=7df7f3fe4ad5df84b9f8cbea054aa627&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-20261220144808C8FE5073341B4E7790A3-SlkE2H
 抖音直播,烟花雨 - 菜狗打瓦日记,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115758362100585/index.m3u8?expire=1798507071&sign=090294a95639649898097ca502ebe572&volcSecret=090294a95639649898097ca502ebe572&volcTime=1798507071&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-202612220917506E66D54F785654B8C8CE-4smUE7
 抖音直播,热热（国服桑启） - 新人本月大国标桑启/保姆级全局讲解/极品水牛音,http://pull-hls-t26.douyincdn.com/thirdgame/stream-697104067319300923_hiquhd5.m3u8?expire=6b3063a8&sign=3ffe5a294a3e124608669d1e388e9c03&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261220090231CD9A237940C1B9D1C9C2-gAMevL
+抖音直播,猩猩染 - 国服嘴强貂蝉！,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120652189369893737_hiquhd5/index.m3u8?expire=1798511684&sign=06878feac4a33f3c38b83880b3600b16&volcSecret=06878feac4a33f3c38b83880b3600b16&volcTime=1798511684&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-mUqVdn
 抖音直播,猪猫猫（国服猪妲己） - 你们老公来了,http://pull-hls-t26.douyincdn.com/thirdgame/stream-408875011467117371_hiquhd5.m3u8?expire=6b30b4a8&sign=d5f1e8a80065c390954344292a017afb&major_anchor_level=common&arch_hrchy=h1&exp_hrchy=h2&t_id=037-20261220144807BA99CA9B4CBBEE62837B-EMnZx0
 抖音直播,猫九七🐾 - 给我一首歌的时间吧,http://pull-x0-h5-hls.douyincdn.com/third/stream-120654689770406748_uhd5/index.m3u8?expire=1798511150&sign=07980ca6bae9c8f17fc5c9daf2a079b7&volcSecret=07980ca6bae9c8f17fc5c9daf2a079b7&volcTime=1798511150&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-lFepzz
 抖音直播,玉仔-王者万象棋 - S2赛季了，上分上分，四冠王者来了,http://pull-hls-d11.douyincdn.com/thirdgame/stream-120655004110160774.m3u8?expire=1798507071&sign=5849fea4dbcf0e7aaebce047c90a5d7b&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-2fDrIz
-抖音直播,王思思 - 高质量男性请上麦,http://pull-hls-l26.douyincdn.com/stage/stream-408884811441111179.m3u8?expire=6b330fef&sign=aee9965dfb0d055d33c698eb41cac3b9&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-2026122209420761EB65618DA16430D718-eMD0Xt
-抖音直播,王者荣耀-慧慧 - 用妲己把把MVP的女人，愿我能带给你们欢笑,http://pull-hls-f1.douyincdn.com/thirdgame/stream-697115874119385866/playlist.m3u8?keeptime=00093a80&wsSecret=25b42a4f5ac7fad8acadf1d159086860&wsTime=6b29dfb0&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261222102551DB061E075FF630B11A09-fw1GtH
+抖音直播,王思思 - 高质量男性请上麦,http://pull-hls-l26.douyincdn.com/stage/stream-408884811441111179.m3u8?expire=6b331c44&sign=1a7d47c1ea5a1cd41b46bac7d8448e7c&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-WvsHU8
+抖音直播,王者荣耀-慧慧 - 用妲己把把MVP的女人，愿我能带给你们欢笑,http://pull-hls-f1.douyincdn.com/thirdgame/stream-697115874119385866/playlist.m3u8?keeptime=00093a80&wsSecret=043be7df842ad4ab3e82cb07e8409a08&wsTime=6b29e1c6&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-HYIPMx
+抖音直播,王者荣耀吹雪（国服老虎） - 06青年音国服老虎炸鱼带粉/关注免费上车/95%全网最高胜率！,http://pull-hls-f1.douyincdn.com/thirdgame/stream-120655409251615498_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=c20053698c5ed7e30c10b1e6b58ed72c&wsTime=6b29e1c6&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034459453AF47DACEE33FCD01-MkvFwH
 抖音直播,璟木（地铁逃生） - 新主播多多关照,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885409652409193_hiquhd5/index.m3u8?expire=1798510067&sign=94bb00004f19f7a4ee3381c21dac1c1c&volcSecret=94bb00004f19f7a4ee3381c21dac1c1c&volcTime=1798510067&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-r2MRFs
 抖音直播,眉毛（王者万象棋） - 排位3470开打，强势阵容上分中,http://pull-hls-d11.douyincdn.com/thirdgame/stream-408885281137099654_lsuhd5.m3u8?expire=1798511150&sign=18317133cd259112cce5889cc62de801&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-KeteDO
 抖音直播,砂狼白二桥 - 宿伞红蝶双修/灯牌点播/屠榜的,http://pull-t5.douyincdn.com/thirdgame/stream-408885004115379003/index.m3u8?expire=1798511150&sign=dab24e29e29a30ae1d4a61bcaf79df37&volcSecret=dab24e29e29a30ae1d4a61bcaf79df37&volcTime=1798511150&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-IcQR22
@@ -776,20 +754,24 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,秀一 - 情感连麦 恋爱脑速归！,http://pull-hls-t26.douyincdn.com/stage/stream-408885025854980919.m3u8?expire=6b331a2e&sign=97586a8d57e64ae30e98719f03f40595&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-rKObW1
 抖音直播,秋椰沐（LOLm) - 英雄联盟手男女对抗赛/男生打不过女生？灯牌体验墨镜插队/顶美顶帅聚集地,http://pull-hls-t96.douyincdn.com/thirdgame/stream-697104268186354491.m3u8?expire=1798334170&sign=0a1f851bc14d75d71e42723948fadfc1&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261220091610EF2823BD2ACB8C6EE804-tHDiu4
 抖音直播,秋雨v - 恭喜blg！！艾克洛克卡特大王！极致上分不烧心,http://pull-hls-t96.douyincdn.com/thirdgame/stream-408873574268666683.m3u8?expire=1798335128&sign=2b5e10af481c5ceb67db6953b61b77f2&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612200932071A11CE4D73FD0BB9ABD7-Z7OiLf
+抖音直播,米莯 - 风向百变人生之加页手记,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697116110945518470_hiquhd5.m3u8?expire=1798511684&sign=8643cfc0d7148820ff5781212a89ab32&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-DvoT0N
 抖音直播,红蝶316 - 红蝶（316）每天中午11点开,http://pull-hls-t26.douyincdn.com/third/stream-120643270004441914.m3u8?expire=6b3063a6&sign=d4af791828f79db887376297d63a7dd1&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261220090230869D668CE0DAAA2EB125-ZGZV0L
 抖音直播,织心（三角洲行动） - 稳健欧美,http://pull-hls-t96.douyincdn.com/thirdgame/stream-120655363348103995_hiquhd5.m3u8?expire=1798511152&sign=7f26f79bcdd24156c9b157fcdcfbf3f4&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=c2&t_id=037-20261222102551DB061E075FF630B11A09-GOQu2Y
 抖音直播,罪罪. - 罪罪.正在直播,http://pull-hls-t96.douyincdn.com/thirdgame/stream-120650181531927355.m3u8?expire=1798437916&sign=a74150eecebb30abd99c811cf13e7892&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261221140515BA1A586DC4A89D477273-qrJnzo
-抖音直播,美妍Pubg⁸¹³ - 大哥上麦来领龙,http://pull-x3-q5-hls.douyincdn.com/third/stream-120655118334952253_uhd5/index.m3u8?expire=1798511150&sign=eba6026db74c8b27b4f72d4eed2762fb&volcSecret=eba6026db74c8b27b4f72d4eed2762fb&volcTime=1798511150&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222102550BFFCEE5F65D88C39F403-Fq9VLl
+抖音直播,美妍Pubg⁸¹³ - 大哥上麦来领龙,http://pull-x3-q5-hls.douyincdn.com/third/stream-120655118334952253_uhd5/index.m3u8?expire=1798511684&sign=b325c0b9f50927f2fc515dff7e8cd233&volcSecret=b325c0b9f50927f2fc515dff7e8cd233&volcTime=1798511684&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-YmrbJU
 抖音直播,老白不白（蛋仔派对） - 乐园带粉,http://pull-hls-t26.douyincdn.com/thirdgame/stream-408873679289582395_hiquhd5.m3u8?expire=6b3074b5&sign=c8b878c0d215de3b12e6111c971fb1ed&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-20261220101516D010E117DC4CBDFCC4C4-Ho3T9Z
 抖音直播,耿许儿🦢（京城大师赛） - 年度鹅 冲冲冲,http://pull-hls-t96.douyincdn.com/third/stream-697104769013777210_uhd5.m3u8?expire=1798354088&sign=3f27805646181e5d00bea59a2dc7a2a0&major_anchor_level=common&exp_hrchy=h1&arch_hrchy=h1&t_id=037-20261220144807BA99CA9B4CBBEE62837B-04oSEI
+抖音直播,舍与得 - 炸会小鱼儿~,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697116150404481897/index.m3u8?expire=1798511684&sign=10b8f2d6b316dbe8db772e9cbd7f078a&volcSecret=10b8f2d6b316dbe8db772e9cbd7f078a&volcTime=1798511684&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-2lHzzb
 抖音直播,芒瓜汽修二班-考官焚霜（三角洲行动） - 三角洲端游考核日常,http://pull-cold-f5.douyincdn.com/thirdgame/stream-697115809626456937_hiquhd5/index.m3u8?expire=1798510067&sign=6738cc2bd43514dd61ab4b43eabbb2a0&volcSecret=6738cc2bd43514dd61ab4b43eabbb2a0&volcTime=1798510067&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-qyY2V6
 抖音直播,蒋宝吉✨ - 又是勾心斗角水深火热的一天！,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120643646333911870_hiquhd5.m3u8?expire=6b3074b5&sign=9ba29ec15322d670536ee2ca0fcd0698&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261220101516D010E117DC4CBDFCC4C4-fhlJnI
+抖音直播,蓝欲（异人之下） - 异人之下最狂蛇如花在线冲分！不懂随便问！,http://pull-t5.douyincdn.com/thirdgame/stream-120655361194853179/index.m3u8?expire=1798511684&sign=c3e1c0c7f8b136f7e56828f0ea26dc61&volcSecret=c3e1c0c7f8b136f7e56828f0ea26dc61&volcTime=1798511684&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-N7F8FH
 抖音直播,蛋仔小桃运 - 蛋仔派对第一次直播就上热门了吗？,http://pull-hls-t26.douyincdn.com/thirdgame/stream-697111708539814715.m3u8?expire=6b322a05&sign=2dc93a08cbdfa891060380c0bb307023&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-202612211721084A01B0C686BA31D3FFB3-uljrTU
 抖音直播,装甜妹（辣条） - 窝一点都不伤心,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120654877749937001/index.m3u8?expire=1798508529&sign=39896832cb51e5e10aa9bd734b1d200a&volcSecret=39896832cb51e5e10aa9bd734b1d200a&volcTime=1798508529&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261222094208CAA40597E6F654053A40-xXjlsU
 抖音直播,许凯茵 - 谢谢你一起来打榜哦！你真好！,http://pull-h5.douyincdn.com/stage/stream-120654846534091609/index.m3u8?expire=1798507071&sign=c506d5c8620960b50164d5b8b9f5476b&volcSecret=c506d5c8620960b50164d5b8b9f5476b&volcTime=1798507071&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-C5ni3j
 抖音直播,贾冰冰²⁸⁸ - 进来瞧瞧直播间在干嘛呢～,http://pull-hls-h96.douyincdn.com/third/stream-120643411657360220_uhd5.m3u8?expire=1798337717&sign=1c8ad8d0a31dc4b5471c9a07978dc08c&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261220101516D010E117DC4CBDFCC4C4-u2oXPX
 抖音直播,车轱辘·甄寰²²⁵ - 不卖轮胎！！不许逗我笑,http://pull-hls-h26.douyincdn.com/third/stream-120643270324519772_uhd5.m3u8?expire=6b3066d9&sign=c44c6bea5fe4e75a46cec1af15872fb4&arch_hrchy=h1&major_anchor_level=common&exp_hrchy=h1&t_id=037-20261220091608B4FB2001102AEEFB5429-8IG4aR
 抖音直播,迪士尼在逃公主👸 - 迪士尼在逃公主👸正在直播,http://pull-hls-f26.douyinliving.com/stage/stream-120650213272585010.m3u8?expire=6b31fc1a&sign=4e4493ea765977411687b471a26329d2&s_anchor=1&arch_hrchy=s2&exp_hrchy=s1&major_anchor_level=vip&t_id=037-20261221140513FA0A62D970357F698D76-7RSLRB
+抖音直播,迷途羔羊（峡谷千分卑尔维斯） - 进来感受卑天帝的威压,http://pull-hls-l11.douyincdn.com/thirdgame/stream-408885258327950214_hiquhd5.m3u8?expire=1798511684&sign=7874480d9db4f60dc670f22a54bee392&major_anchor_level=common&arch_hrchy=c2&exp_hrchy=w1&t_id=037-202612221034433B6B544298D7AFB14C1D-R6Mdtq
 抖音直播,遥雾（姐弟组合） - 乐园地图推荐,http://pull-hls-t26.douyincdn.com/thirdgame/stream-697104329317811003_hiquhd5.m3u8?expire=6b3074b6&sign=f88a69d6a80773ddda09ab80a2eea696&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-20261220101518C9F40031151F2E017002-eq7qHO
 抖音直播,都亭夷🔆 - 听琴，静心,http://pull-hls-h26.douyincdn.com/third/stream-120651128576672604_uhd5.m3u8?expire=6b322a05&sign=9b71d424008c2916ec03e6862df7e067&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612211721084A01B0C686BA31D3FFB3-SKmJsS
 抖音直播,金铲铲扶苏（教学版） - 进来学知识,http://pull-hls-t96.douyincdn.com/thirdgame/stream-697103446361244475.m3u8?expire=1798337717&sign=790a74e9b4f80c412086d3023389c667&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261220101516D010E117DC4CBDFCC4C4-uotzMu
@@ -797,6 +779,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,阿星老聪明了🌟³³⁶ - 阿星卖豆腐养你啊～,http://pull-hls-e13.douyincdn.com/stage/stream-120654863249441660.m3u8?expire=1798507071&sign=ad6c6a6eb260da6224f065ee6972129d&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-sUxMlN
 抖音直播,阿荣（国服元射阿离） - 国服射手/阿离/孙尚香/元射,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697115992637309830.m3u8?expire=1798510065&sign=6255f307cbf7017df853ceff7b494ffe&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261222100744A568FD3098A4DA2174A2-Exsg8P
 抖音直播,阿轩pubg - 场均20KD全程钢枪追空头,http://pull-hls-t26.douyincdn.com/thirdgame/stream-120650221795672891_hiquhd5.m3u8?expire=6b31fc1a&sign=9419efeac32457f942078b67f752d55d&major_anchor_level=common&arch_hrchy=h1&exp_hrchy=h1&t_id=037-20261221140513FA0A62D970357F698D76-Kvy200
+抖音直播,阿阳跑刀（三角洲行动） - 大坝AZ3极速流跑刀进来学,http://pull-hls-d11.douyincdn.com/thirdgame/stream-120652165466817414_hiquhd5.m3u8?expire=1798511686&sign=e0f313e58b512c5b8a6068f48763bf2d&arch_hrchy=c1&major_anchor_level=common&exp_hrchy=c1&t_id=037-202612221034459453AF47DACEE33FCD01-76E0yV
 抖音直播,雅君读书 - 想提升自己？来直播间一起读书,http://pull-hls-q26.douyincdn.com/third/stream-697115619373613885_uhd5.m3u8?expire=6b330a3f&sign=ec93959e5c2a565e39ecc316cbec0200&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202612220917506E66D54F785654B8C8CE-n4RbGO
 抖音直播,顺遂u - 下三灯牌领取一百分,http://pull-hls-d11.douyincdn.com/thirdgame/stream-408885585007870854.m3u8?expire=1798510067&sign=e40a7dfe2134c94333f61eba3aaffc73&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221007461EAD277287F373083413-LbDb51
 抖音直播,顾也(三角洲行动) - 机密大坝跑刀教学，超爽超解压,http://pull-q5.douyincdn.com/thirdgame/stream-697115941161665342_hiquhd5/index.m3u8?expire=1798510065&sign=4cebeda06a4cc632b1c1ea393385abe7&volcSecret=4cebeda06a4cc632b1c1ea393385abe7&volcTime=1798510065&exp_hrchy=h1&major_anchor_level=common&arch_hrchy=h1&t_id=037-20261222100744A568FD3098A4DA2174A2-LF53xu
@@ -805,10 +788,10 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 抖音直播,饭饭. - 很高兴认识你,http://pull-hls-l26.douyincdn.com/stage/stream-408880533252079755.m3u8?expire=6b31fc1a&sign=30faac338225b4dd02f08ad6b8e75fe1&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261221140513FA0A62D970357F698D76-H0Alfu
 抖音直播,馒头（暗区突围pc） - 不知道吃什么的，进来看主播吃,http://pull-hls-t96.douyincdn.com/thirdgame/stream-697104506216776507_hiquhd5.m3u8?expire=1798337718&sign=c26ce82e511b63cf86f18f066a668bac&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261220101518C9F40031151F2E017002-HlS3Is
 抖音直播,魂氮（英雄联盟） - lol最强开锁师傅,http://pull-hls-d11.douyincdn.com/thirdgame/stream-408885618434114438_hiquhd5.m3u8?expire=1798511152&sign=00a607d362222e21355bf3e576e4247b&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261222102551DB061E075FF630B11A09-Kppcqg
+抖音直播,麦麦(三角洲行动) - 监狱专业导游，跑图思路清晰！,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408885485424870249/index.m3u8?expire=1798511684&sign=1e982eb41bd3fe3b1a1062f51bb622ac&volcSecret=1e982eb41bd3fe3b1a1062f51bb622ac&volcTime=1798511684&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612221034433B6B544298D7AFB14C1D-EdN344
 抖音直播,麻将妍妍 - 最菜女主播 欢迎大家走进直播间～,http://pull-hls-d11.douyincdn.com/thirdgame/stream-697116102636864390.m3u8?expire=1798511152&sign=d30909d2fd4e1bafaa74af3db8ca2428&major_anchor_level=common&arch_hrchy=c2&exp_hrchy=w1&t_id=037-20261222102551DB061E075FF630B11A09-xrJZAH
 抖音直播,𝑇.鲸の⁰⁵⁰⁷ - 耕耘,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120655198657446718_uiquhd5.m3u8?expire=6b3315f1&sign=d237822a16786c6a6b448c9ae7729038&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261222100744A568FD3098A4DA2174A2-NHFjY7
 抖音直播,🐯虎妮儿 - 新人开播第一天，欢迎指导,http://pull-x4-t5-hls.douyincdn.com/third/stream-697115992365728570/index.m3u8?expire=1798508527&sign=b77a3ccf863149fa6240af7e60b4a9f2&volcSecret=b77a3ccf863149fa6240af7e60b4a9f2&volcTime=1798508527&major_anchor_level=common&exp_hrchy=c1&arch_hrchy=c1&t_id=037-2026122209420761EB65618DA16430D718-KV5PYP
-文旅频道,TVB星河,http://r.jdshipin.com/Voac4
 斗鱼直播,-盖盖吖- - 希望我是你的满心欢喜~~~,https://baheyi.pages.dev/douyu/12825471
 斗鱼直播,14德莱文 - 联盟s2团播,https://baheyi.pages.dev/douyu/2016309
 斗鱼直播,17shou丷 - 【2026PGC】重生之我是17shou,https://baheyi.pages.dev/douyu/2267291
@@ -907,6 +890,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 斗鱼直播,wzy258 - 大家好久不见 10566087,https://baheyi.pages.dev/douyu/10566087
 斗鱼直播,xqc倾城全能对抗路 - 2000分巅峰赛带飞全场,https://baheyi.pages.dev/douyu/5373486
 斗鱼直播,xqc倾城全能对抗路 - 万象棋新赛季强势阵容教学,https://baheyi.pages.dev/douyu/5373486
+斗鱼直播,xqc倾城全能对抗路 - 下一会儿万象棋，12点巅峰赛,https://baheyi.pages.dev/douyu/5373486
 斗鱼直播,yyfyyf - 陪伴每一天！,https://baheyi.pages.dev/douyu/9999
 斗鱼直播,、栗子 - 、栗子的直播间,https://baheyi.pages.dev/douyu/12891859
 斗鱼直播,【奇点】晗晗 - 进来自动扣6块,https://baheyi.pages.dev/douyu/12923592
@@ -949,6 +933,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 斗鱼直播,你的大湿兄zZ - 海斗4.0最强玩法爽局教学！,https://baheyi.pages.dev/douyu/888388
 斗鱼直播,你的布吉岛 - 摘星星请大喊我！！！,https://baheyi.pages.dev/douyu/9095533
 斗鱼直播,你的网友sunny - 今天能来看看我吗,https://baheyi.pages.dev/douyu/7846683
+斗鱼直播,你的网友sunny - 冬至能来看看我吗,https://baheyi.pages.dev/douyu/7846683
 斗鱼直播,你的美兮呀 - 让风把你吹到我身边,https://baheyi.pages.dev/douyu/3518103
 斗鱼直播,你要找哪条小鱼 - 杭州必游景点花港观鱼,https://baheyi.pages.dev/douyu/8188531
 斗鱼直播,光头阿乐本人 - 恭喜潇雨哥荣升星耀至尊~~~,https://baheyi.pages.dev/douyu/9771439
@@ -1323,6 +1308,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 斗鱼直播,莓莓不困er - 我猜你在飞机上见过我,https://baheyi.pages.dev/douyu/12913745
 斗鱼直播,菌子大王 - 我拿到电鳗发电机了 能和你在一起吗,https://baheyi.pages.dev/douyu/12674024
 斗鱼直播,菜刀三国杀 - 周一休一下，明日见,https://baheyi.pages.dev/douyu/160504
+斗鱼直播,菜刀三国杀 - 继续战斗！ 160504,https://baheyi.pages.dev/douyu/160504
 斗鱼直播,菜刀三国杀 - 继续战斗！激昂起来！,https://baheyi.pages.dev/douyu/160504
 斗鱼直播,萌主吖l - 你会不会突然的出现吖,https://baheyi.pages.dev/douyu/8775667
 斗鱼直播,萌萌哒DK李 - DK，打的不烧心,https://baheyi.pages.dev/douyu/12910268
@@ -1429,8 +1415,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 斗鱼直播,龚建ZSMJ - 27号前冲下8000！,https://baheyi.pages.dev/douyu/52876
 新疆频道,玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 新疆频道,玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
-新闻频道,TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
-新闻频道,中视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
 新闻频道,新闻综合,https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
 江苏频道,南京教科,http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 江苏频道,南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
@@ -1443,18 +1427,12 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 江苏频道,武进生活,http://live.wjyanghu.com/live/CH2.m3u8
 江苏频道,浙江钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 江苏频道,苏州,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-江苏频道,苏州文化生活,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-江苏频道,苏州新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-江苏频道,苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-江苏频道,苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 江苏频道,镇江二套社会民生,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
 江苏频道,镇江新闻综合,http://cm-wshls.homecdn.com/live/2aa50.m3u8
-江西频道,辽宁都市,http://120.76.248.139/live/bfgd/4200000610.m3u8
 河北频道,任丘综合,https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
 河北频道,兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 河北频道,平泉综合,https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 河北频道,昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-河北频道,河北,https://event.pull.hebtv.com:443/live/live101.m3u8
 河北频道,河北公共,http://1.94.31.214/php/hebei.php?id=hbgg
 河北频道,河北农民,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 河北频道,河北少儿,http://1.94.31.214/php/hebei.php?id=sekj
@@ -1463,32 +1441,21 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 河北频道,河北都市,http://1.94.31.214/php/hebei.php?id=hbds
 河北频道,清河经济综艺,https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
 河北频道,滦平新闻,http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-河北频道,邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
-河北频道,邢台综合,http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 河北频道,邯郸公共频道,https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 河北频道,邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-河北频道,邯郸科技教育,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 河南频道,梨园,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 河南频道,精灵宝可梦,https://live.metshop.top/huya/23749096
 浙江频道,上虞文化影院,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
-浙江频道,上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-浙江频道,上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 浙江频道,东阳影视生活,http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
 浙江频道,中国蓝新闻,http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 浙江频道,之江纪录,http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-浙江频道,云和新闻综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 浙江频道,余姚姚江文化,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
 浙江频道,余姚新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-浙江频道,余姚综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?
+浙江频道,余姚综合,https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 浙江频道,余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
-浙江频道,余杭未来E频道,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
 浙江频道,余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
-浙江频道,余杭综合频道,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
 浙江频道,兰溪新闻综合,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
-浙江频道,嘉兴新闻综合,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-浙江频道,嵊州新闻综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 浙江频道,嵊泗综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
-浙江频道,平湖新闻综合,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
 浙江频道,平湖民生休闲,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
 浙江频道,庆元新闻综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 浙江频道,庆元综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
@@ -1500,7 +1467,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 浙江频道,新昌新闻综合,https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 浙江频道,新昌生活,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 浙江频道,松阳综合,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
-浙江频道,武义新闻综合,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 浙江频道,永嘉新闻综合,http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
 浙江频道,洞头综合,http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
 浙江频道,浙江休闲台,http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
@@ -1514,72 +1480,41 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 浙江频道,浙江民生,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
 浙江频道,浙江民生休闲,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 浙江频道,浙江留学,http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
-浙江频道,浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 浙江频道,浙江遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 浙江频道,浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
 浙江频道,浙江钱江频道,http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
-浙江频道,海宁新闻综合,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
 浙江频道,湖州公共民生,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
-浙江频道,湖州文化娱乐,http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
-浙江频道,湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
 浙江频道,缙云新闻综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 浙江频道,缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
-浙江频道,萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
+浙江频道,苍南新闻综合,https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
 浙江频道,萧山生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 浙江频道,萧山生活频道,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 浙江频道,萧山综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-浙江频道,衢江新闻综合,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
-浙江频道,诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
-浙江频道,象山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 浙江频道,遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
 浙江频道,青田电视台,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
-浙江频道,龙泉新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
 浙江频道,龙游新闻综合,https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
-浙江频道,龙游生活娱乐,https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
-港澳台频道,HOY TV,http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 港澳台频道,TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-港澳台频道,TVBS新闻台,http://61.221.215.25:8800/hls/9/index.m3u8
 港澳台频道,TVB翡翠台 1080P,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 港澳台频道,VIUTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
-港澳台频道,ViuTV,http://r.jdshipin.com/vSJvl
 港澳台频道,三立戏剧,http://61.221.215.25:8800/hls/41/index.m3u8
 港澳台频道,八大戏剧台,http://61.221.215.25:8800/hls/39/index.m3u8
-港澳台频道,华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
-港澳台频道,华视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
-港澳台频道,台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-港澳台频道,寰宇新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
-港澳台频道,无线新闻,http://r.jdshipin.com/CkuBd
-港澳台频道,无线新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
-港澳台频道,明珠台,http://r.jdshipin.com/ZQ4kN
 港澳台频道,民视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
-港澳台频道,纬来精采,http://61.221.215.25:8800/hls/48/index.m3u8
-港澳台频道,翡翠台,http://r.jdshipin.com/qrfbg
 港澳台频道,翡翠台北美版,http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 湖北频道,朝阳新闻综合,http://120.76.248.139/live/bfgd/4200000282.m3u8
-湖北频道,江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
 湖北频道,浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-湖北频道,荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 湖南频道,凤凰资讯台,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
-湖南频道,凤凰香港,http://r.jdshipin.com/yDoTN
 湖南频道,凤凰香港台,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 湖南频道,湖南娱乐频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDIwJnV1aWQ9YTBhYTdiYjVlOWRjNGJjYjg0NjZiMjQzYjYxOTRkNTQmcz02ZjliMDNiZGI1ZDZjOTFmOWE0ZDdjNWZhMWQzOTE4ZSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
-湖南频道,湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDEyJnV1aWQ9MDIwNWZjZTI2MTBkNDkxM2I0MGZmYjNmMWE4Y2YwNDgmcz04ZWIzYmRlNTY1YjliNjI3MTgyZjY2MzE4MDFiN2ZmYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
 湖南频道,特种兵之火凤凰,https://live.metshop.top/huya/29982636
 湖南频道,长沙新闻频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDY4JnV1aWQ9NzE2MmM5ZWM4MzUxNGE0NDlhMDE3MGU3MjkwYWM2MzImcz05OTliZjQ0MGNmNDAyZWU3ODRkODlhNWI4ZDdkMDFiNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
 湖南频道,韩国电影1,https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
 湖南频道,韩国电影2,https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
-甘肃频道,嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8
 甘肃频道,天祝综合,https://play.kankanlive.com/live/1656487214793905.m3u8
-甘肃频道,张掖新闻综合,https://play.kankanlive.com/live/1720583434627241.m3u8
 甘肃频道,白银综合,http://play.kankanlive.com/live/1720408089419110.m3u8
 甘肃频道,西峰综合,https://play.kankanlive.com/live/1683944827526991.m3u8
-福建频道,云霄综合,https://live.zzyxxw.com:2443/live/xwzh.m3u8
 福建频道,浙江经视,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-福建频道,湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzkxMjA2MCZ1dWlkPWY2MTQwZDFlZTQyODQ3ZmI4ZDEwZjM2YzAzZWFhY2JmJnM9YzI1M2Y0ZWVjZmNjZmE2ZGUwNDgyODNhNDlkYThmMDYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
-福建频道,湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDI4JnV1aWQ9NmI4MDY0ZjQ0MTY3NDc1Zjg2NTJiZGYzZTY3ZmUwYTQmcz02MzI0MzNkOTlkOWY0YzExZDYyZjQ1MmIzZjBiNWRkNiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
 福建频道,福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 福建频道,福州生活,http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
-福建频道,福建综合,http://8.138.7.223/tv/fjtv1.php?id=fjzh
 纪录人文,RT Documentary（英语纪录）,https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
 虎牙直播,-Chris克里斯 - 虎牙直播,https://baheyi.pages.dev/huya/136741
 虎牙直播,4AMCRAZY112代 - 虎牙直播,https://baheyi.pages.dev/huya/7911112
@@ -1894,6 +1829,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 虎牙直播,广州TTG小胖 - 虎牙直播,https://baheyi.pages.dev/huya/126153
 虎牙直播,广州TTG小雪 - 陈伯&广州TTG VS  陈泽&北京WB,https://baheyi.pages.dev/huya/152751
 虎牙直播,弃徒x - 虎牙直播,https://baheyi.pages.dev/huya/825290
+虎牙直播,彡彡九户外 - 做个快乐的自己,https://baheyi.pages.dev/huya/485503
 虎牙直播,彡彡九户外 - 虎牙直播,https://baheyi.pages.dev/huya/485503
 虎牙直播,彤呦呦不温油 - 虎牙直播,https://baheyi.pages.dev/huya/392140
 虎牙直播,忆玖-一晨【狙神】 - 虎牙直播,https://baheyi.pages.dev/huya/607911
@@ -2043,6 +1979,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 虎牙直播,老中医 - 虎牙直播,https://baheyi.pages.dev/huya/599934
 虎牙直播,老实人sask - 虎牙直播,https://baheyi.pages.dev/huya/579236
 虎牙直播,老张历险记 - 虎牙直播,https://baheyi.pages.dev/huya/31438549
+虎牙直播,老王说台球147 - 虎牙直播,https://baheyi.pages.dev/huya/30950161
 虎牙直播,老鬼-MG - 虎牙直播,https://baheyi.pages.dev/huya/705112
 虎牙直播,聚优贝勒【晶徒】 - 虎牙直播,https://baheyi.pages.dev/huya/5288
 虎牙直播,肆及此 - 虎牙直播,https://baheyi.pages.dev/huya/31446745
@@ -2169,16 +2106,12 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 虎牙直播,龙城、木子 - 虎牙直播,https://baheyi.pages.dev/huya/189425
 虎牙直播,龙城、欧雅若 - 虎牙直播,https://baheyi.pages.dev/huya/31342058
 虎牙直播,龙城、锦如 - 虎牙直播,https://baheyi.pages.dev/huya/520220
-辽宁频道,辽宁公共,http://120.76.248.139/live/bfgd/4200000481.m3u8
-辽宁频道,辽宁影视剧,http://120.76.248.139/live/bfgd/4200000070.m3u8
-辽宁频道,辽宁教育青少,http://120.76.248.139/live/bfgd/4200000075.m3u8
-辽宁频道,辽宁生活,http://120.76.248.139/live/bfgd/4200000073.m3u8
-辽宁频道,辽宁经济,http://120.76.248.139/live/bfgd/4200000480.m3u8
 酷狗直播,1亿銤銤 - 1亿銤銤,https://baheyi.pages.dev/kugou/51203145
 酷狗直播,7y彪哥小霸王 - 7y彪哥小霸王,https://baheyi.pages.dev/kugou/1063703
 酷狗直播,An安洋 - An安洋,https://baheyi.pages.dev/kugou/51208679
 酷狗直播,Aura玥亮 - Aura玥亮,https://baheyi.pages.dev/kugou/51086470
 酷狗直播,DS爱笑女孩北北 - DS爱笑女孩北北,https://baheyi.pages.dev/kugou/2450481
+酷狗直播,GK奈1210生日 - GK奈1210生日,https://baheyi.pages.dev/kugou/51095653
 酷狗直播,GK锦怡 - GK锦怡,https://baheyi.pages.dev/kugou/51052870
 酷狗直播,Hello晴宝 - Hello晴宝,https://baheyi.pages.dev/kugou/51026376
 酷狗直播,IS皓晨 - IS皓晨,https://baheyi.pages.dev/kugou/1039754
@@ -2191,9 +2124,11 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 酷狗直播,Oi语岑 - Oi语岑,https://baheyi.pages.dev/kugou/51207486
 酷狗直播,SH涵涵 - SH涵涵,https://baheyi.pages.dev/kugou/51205725
 酷狗直播,Tz小胖朵 - Tz小胖朵,https://baheyi.pages.dev/kugou/51023126
+酷狗直播,Vv子夏 - Vv子夏,https://baheyi.pages.dev/kugou/50930326
 酷狗直播,W乔菲儿 - W乔菲儿,https://baheyi.pages.dev/kugou/51082797
 酷狗直播,XN包子新主播 - XN包子新主播,https://baheyi.pages.dev/kugou/51204942
 酷狗直播,XN小虎牙新主播 - XN小虎牙新主播,https://baheyi.pages.dev/kugou/51084296
+酷狗直播,YH香楚楚呀 - YH香楚楚呀,https://baheyi.pages.dev/kugou/51069275
 酷狗直播,YX锦钰 - YX锦钰,https://baheyi.pages.dev/kugou/51089682
 酷狗直播,Y伊瑶 - Y伊瑶,https://baheyi.pages.dev/kugou/1318191
 酷狗直播,a比个耶 - a比个耶,https://baheyi.pages.dev/kugou/51091843
@@ -2216,6 +2151,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 酷狗直播,妙纱886 - 妙纱886,https://baheyi.pages.dev/kugou/51209765
 酷狗直播,婷宝oil - 婷宝oil,https://baheyi.pages.dev/kugou/50901710
 酷狗直播,小丹宝23 - 小丹宝23,https://baheyi.pages.dev/kugou/51209578
+酷狗直播,小布Virgo - 小布Virgo,https://baheyi.pages.dev/kugou/2582329
 酷狗直播,小狐狸超哇塞吖 - 小狐狸超哇塞吖,https://baheyi.pages.dev/kugou/6850326
 酷狗直播,小羊欣欣7 - 小羊欣欣7,https://baheyi.pages.dev/kugou/51202830
 酷狗直播,小美nn - 小美nn,https://baheyi.pages.dev/kugou/51049159
@@ -2229,13 +2165,18 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 酷狗直播,情感妍椿 - 情感妍椿,https://baheyi.pages.dev/kugou/5723897
 酷狗直播,扶摇ss - 扶摇ss,https://baheyi.pages.dev/kugou/51093056
 酷狗直播,新人一贝贝 - 新人一贝贝,https://baheyi.pages.dev/kugou/51092368
+酷狗直播,新人可艾i - 新人可艾i,https://baheyi.pages.dev/kugou/51091845
 酷狗直播,新人宥琳Lin - 新人宥琳Lin,https://baheyi.pages.dev/kugou/51060561
+酷狗直播,新人沫漓 - 新人沫漓,https://baheyi.pages.dev/kugou/51203195
 酷狗直播,新人洛洛哟 - 新人洛洛哟,https://baheyi.pages.dev/kugou/51206716
 酷狗直播,新人米哆哆CC - 新人米哆哆CC,https://baheyi.pages.dev/kugou/51203068
 酷狗直播,新人舒萍萍y - 新人舒萍萍y,https://baheyi.pages.dev/kugou/51209083
 酷狗直播,新人苏汐玥 - 新人苏汐玥,https://baheyi.pages.dev/kugou/51207929
+酷狗直播,新人西米 - 新人西米,https://baheyi.pages.dev/kugou/51208695
 酷狗直播,新人重庆欢欢 - 新人重庆欢欢,https://baheyi.pages.dev/kugou/51210756
+酷狗直播,方亦可Umi - 方亦可Umi,https://baheyi.pages.dev/kugou/51074645
 酷狗直播,晚安安h - 晚安安h,https://baheyi.pages.dev/kugou/50757279
+酷狗直播,林焱iis - 林焱iis,https://baheyi.pages.dev/kugou/50952153
 酷狗直播,桃子wow - 桃子wow,https://baheyi.pages.dev/kugou/51208023
 酷狗直播,步悠然Byr - 步悠然Byr,https://baheyi.pages.dev/kugou/51207348
 酷狗直播,江图南 - 江图南,https://baheyi.pages.dev/kugou/6946492
@@ -2259,12 +2200,14 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 酷狗直播,蓓蓓yo - 蓓蓓yo,https://baheyi.pages.dev/kugou/51027945
 酷狗直播,蘑菇zzZ - 蘑菇zzZ,https://baheyi.pages.dev/kugou/50842956
 酷狗直播,西西西柚101 - 西西西柚101,https://baheyi.pages.dev/kugou/51210343
+酷狗直播,赵飘飘没人疼 - 赵飘飘没人疼,https://baheyi.pages.dev/kugou/1352920
 酷狗直播,软棠棠 - 软棠棠,https://baheyi.pages.dev/kugou/51094782
 酷狗直播,迅猛龙o - 迅猛龙o,https://baheyi.pages.dev/kugou/50795302
 酷狗直播,郭温柔i恋心U - 郭温柔i恋心U,https://baheyi.pages.dev/kugou/5171815
 酷狗直播,鑫840782 - 鑫840782,https://baheyi.pages.dev/kugou/51209856
 酷狗直播,钱响响 - 钱响响,https://baheyi.pages.dev/kugou/3197156
 酷狗直播,阿龙爱健身 - 阿龙爱健身,https://baheyi.pages.dev/kugou/1529748
+酷狗直播,雪团团呀 - 雪团团呀,https://baheyi.pages.dev/kugou/51204982
 酷狗直播,雪盈y - 雪盈y,https://baheyi.pages.dev/kugou/51207019
 酷狗直播,静静不安静555 - 静静不安静555,https://baheyi.pages.dev/kugou/51205643
 酷狗直播,麦穗穗1 - 麦穗穗1,https://baheyi.pages.dev/kugou/51210479
@@ -2299,6 +2242,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳内蒙古频道,阿拉善新闻综合,http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
 🇨🇳北京频道,北京卡酷少儿,http://125.93.74.27:9002/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 🇨🇳北京频道,北京纪实科教,http://120.198.86.186:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
+🇨🇳北京频道,延庆电视台,https://videoplaynew.yanqingrmzx.com/yq/ds.m3u8
 🇨🇳吉林频道,YBTV-1,https://srs.iybtv.cn/video/YBTV11/index.m3u8
 🇨🇳吉林频道,YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 🇨🇳吉林频道,东丰综合,http://stream5.jlntv.cn/df/sd/live.m3u8
@@ -2344,13 +2288,13 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳四川频道,三台电视一套,http://125.65.94.91:12351/live
 🇨🇳四川频道,乐至综合,http://175.155.106.72:89/live1/live1.m3u8
 🇨🇳四川频道,井研综合频道,http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
-🇨🇳四川频道,仪陇新闻综合,https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
 🇨🇳四川频道,会东综合,http://exfile.schdxww.com/nmip-media/channellive/channel100055/playlist.m3u8
 🇨🇳四川频道,内江科教生活,https://www.scnj.tv/hls_njtv_direct/9.m3u8
 🇨🇳四川频道,内江综合频道,https://www.scnj.tv/hls_njtv_direct/1.m3u8
 🇨🇳四川频道,双流综合频道,https://p2hs.vzan.com/slowlive/371673471833525863/live.m3u8
 🇨🇳四川频道,叙州综合,http://miku-hls.xzcmw.net/jdh-live-miku/112703-374.m3u8
 🇨🇳四川频道,名山综合,https://m3u8channel-ms.yunxya.com/nmip-media/channellive/channel100249/playlist.m3u8
+🇨🇳四川频道,四川科教频道,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 🇨🇳四川频道,大竹新闻综合,https://lmt.dazhutv.cn/live1/live1.m3u8
 🇨🇳四川频道,大英综合频道,http://zb.dyxrmt.cn:10086/hls/P6nlSMxSg/playlist.m3u8
 🇨🇳四川频道,夹江新闻综合,http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8
@@ -2372,6 +2316,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳四川频道,洪雅综合,https://dg1sy-livehls.migucloud.com/live/TIMV9AKA_C0/playlist.m3u8
 🇨🇳四川频道,犍为综合,https://p8.vzan.com/8376/040469647975556195/live.m3u8?zbid=8376&tpid=172902065
 🇨🇳四川频道,珙县新闻频道,http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
+🇨🇳四川频道,筠连综合频道,https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
 🇨🇳四川频道,自贡文化生活,https://stream.zgm.cn:8088/zgm/6496c2034e887.m3u8?hash=a10c5fbce2d5f6c839e7d1ea14e13cff
 🇨🇳四川频道,自贡综合频道,https://stream.zgm.cn:8088/zgm/6496c1e950aed.m3u8?hash=c5c10942e0b8bd4e50216fc96961cb93
 🇨🇳四川频道,苍溪综合,http://118.121.231.225:8081/live/hdmi054.m3u8
@@ -2388,8 +2333,10 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳四川频道,青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 🇨🇳四川频道,青神综合,http://lmt.scqstv.cn/live1/live1.m3u8
 🇨🇳四川频道,黑水新闻综合,http://live.schstv.com:90/live/xwzh.m3u8
+🇨🇳天津频道,津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 🇨🇳央卫视频道,BRTV i生活,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s7.m3u8
 🇨🇳央卫视频道,BRTV影视,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s4.m3u8
+🇨🇳央卫视频道,BRTV文艺,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s2.m3u8
 🇨🇳央卫视频道,BRTV新闻,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s9.m3u8
 🇨🇳央卫视频道,BRTV纪实科教,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s3.m3u8
 🇨🇳央卫视频道,BRTV财经,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s5.m3u8
@@ -2398,7 +2345,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳央卫视频道,中国教育4台,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8
 🇨🇳央卫视频道,卡酷少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8
 🇨🇳央卫视频道,哈哈炫动,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
-🇨🇳央卫视频道,金鹰卡通,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
 🇨🇳安徽频道,亳州农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
 🇨🇳安徽频道,亳州综合频道,http://zbbf2.ahbztv.com/live/416.m3u8
 🇨🇳安徽频道,固镇综合,http://www.guzhenm.com:7001/hls/hd-live.m3u8
@@ -2410,7 +2356,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳安徽频道,淮北矿业新闻综合,http://xcblive.hbcoal.com/3/sd/live.m3u8
 🇨🇳安徽频道,祁门综合频道,http://file.qmxrmt.com/nmip-media/channellive/channel108622/playlist.m3u8
 🇨🇳安徽频道,铜陵新闻综合,https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
-🇨🇳安徽频道,阜阳生活频道,http://41007.hlsplay.aodianyun.com/tv_radio_41007/tv_channel_2853.m3u8?auth_key=4835990486-0-0-dcdb6cc0aee871a664044ee7a3e83308&extra_key=jiEx28IYtuWJ1_w9kBTIOKIb4qAj8AdUpC907-3A-1heP_ZkcC9shKy2LFM4R9AiQLgQILrQJL1arILWCMAAizwLLRfZ5JckaokxNmuSv2KZs6SyYxsEki45eCNOFysmPiq_XKQRYYjgnOQiBte9knM20QVSjr7_kfGY0ZMQJoKWXhwFqOC7MaahYRl6X9Bv
 🇨🇳安徽频道,马鞍山新闻综合,https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
 🇨🇳安徽频道,马鞍山科教生活,https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
 🇨🇳山东频道,山东少儿,http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2423,11 +2368,8 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳山西频道,吕梁公共频道,https://live.llxw.cn:8088/rftlive/58f7e2682964437f96163ffc73f2d941/58f7e2682964437f96163ffc73f2d941.m3u8
 🇨🇳山西频道,吕梁新闻频道,https://live.llxw.cn:8088/rftlive/b8786a5cba024cd0938dbd3268b058f5/b8786a5cba024cd0938dbd3268b058f5.m3u8
 🇨🇳山西频道,垣曲综合频道,https://media.yqrmt.com/hls/hd-live.m3u8
-🇨🇳山西频道,壶关电视台,http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
 🇨🇳山西频道,太谷新闻综合,https://p2.vzan.com/slowlive/596867413819827251/live.m3u8
 🇨🇳山西频道,屯留综合频道,https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
-🇨🇳山西频道,平顺综合,http://player4.juyun.tv/tv/149466149.m3u8
-🇨🇳山西频道,平鲁综合频道,http://player4.juyun.tv/tv/167019161.m3u8
 🇨🇳山西频道,晋城文化生活,http://live.jinnews.com.cn/ggpd/sd/live.m3u8
 🇨🇳山西频道,晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 🇨🇳广东频道,东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
@@ -2439,6 +2381,8 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳广东频道,广东民生,http://112.92.129.96:9898/hls/3/index.m3u8
 🇨🇳广东频道,广东珠江,http://218.13.138.139:59901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 🇨🇳广东频道,广东经济科教,http://120.198.86.186:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+🇨🇳广东频道,广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
+🇨🇳广东频道,广州综合,http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
 🇨🇳广东频道,廉江综合,http://183.239.248.218:8181/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 🇨🇳广东频道,汕尾综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
 🇨🇳广东频道,红星,http://120.198.86.186:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2460,9 +2404,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳新疆频道,塔城一套,http://218.84.35.38:3000/m3u8/live/tctv-1/index.m3u8
 🇨🇳新疆频道,塔城二套,http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 🇨🇳新疆频道,奇台综合频道,http://117.146.76.46:9090/stream1/m2e2000.m3u8
-🇨🇳新疆频道,巴音郭楞州教育,https://tvout.loulannews.com/bztv/4.m3u8?auth_key=1776679213-0-0-555047a122363c702a7fadbe494fdb0a
-🇨🇳新疆频道,巴音郭楞州维吾尔语,https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
-🇨🇳新疆频道,巴音郭楞州蒙语,https://tvout.loulannews.com/bztv/2.m3u8?auth_key=1776679180-0-0-dd777b72a7ed5965e073fb59db4d40fb
 🇨🇳新疆频道,布尔津哈语综合,https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
 🇨🇳新疆频道,布尔津汉语综合,https://st-video.xjmty.com/fs/livedit/6fc961a3e0f06313/c9338510613c6394.m3u8
 🇨🇳新疆频道,玛纳斯综合频道,http://218.84.127.245:1026/hls/main1/playlist.m3u8
@@ -2526,10 +2467,9 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳浙江频道,宁波新闻综合,https://ali-xwl.cztv.com/live/ningbods.m3u8
 🇨🇳浙江频道,嵊州新闻综合,https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 🇨🇳浙江频道,平湖新闻综合,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
-🇨🇳浙江频道,新昌新闻频道,http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV
+🇨🇳浙江频道,杭州综合,https://play.htv-1.com/tv/htv1.m3u8
 🇨🇳浙江频道,松阳综合频道,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
 🇨🇳浙江频道,柯桥新闻综合,https://play-a2.quklive.com/live/1640945211435051.m3u8
-🇨🇳浙江频道,桐庐综合频道,https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw
 🇨🇳浙江频道,武义新闻综合,http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
 🇨🇳浙江频道,江山电视台,http://play-sh13.quklive.com/live/1623117710666335.m3u8?auth_key=2027320874-f4ab7bf26c7f450398f90acd51fbe541-0-b9952255f66849bc8e7afaa8e6865488
 🇨🇳浙江频道,洞头综合频道,https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_key=2076143235-cf7ae587445f46709dd7d598fb94b9d3-0-64f257e587fc4d964d6041ce4811ae14
@@ -2560,11 +2500,13 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳海南频道,海口新闻综合,https://live2.hkbtv.cn/live/tv2501.m3u8
 🇨🇳海南频道,海口生活娱乐,https://live2.hkbtv.cn/live/tv2503.m3u8
 🇨🇳湖北频道,咸丰新闻综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3567.m3u8?auth_key=4867549325-0-0-cc7ce201270f1bfda8bd5c54e0e5739c&extra_key=hKfYhS2z6614oV0yCs-AFVt7IpvlJJgoGCHOij1q2onFz-Yr5Us2Cd41rIlv4l1XjWrMXCVgYMdOmrNAgjF2W_2a6vxf1HxtHHoYEC6BCIqSeo4VGtaHFxadD2xtzAtmsjFPKB3DP_Ev_ci_KC8TQllAks-AnwmJWoohc4XLA6Q
-🇨🇳湖北频道,嘉鱼新闻综合,https://jiayu-live21.cjyun.org/10131/s10131-jyzh.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90997969c48171e39b738519231accac
+🇨🇳湖北频道,宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+🇨🇳湖北频道,宜昌综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 🇨🇳湖北频道,恩施文旅,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
 🇨🇳湖北频道,恩施综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3343948639-0-0-2013033e7387b223462cf589f42165be&extra_key=4dFR5nbE7e2wlPVt9fGW3I9dMs_6vOMmMulksfXRVMRZ3McWXFl1B_KcjKTbOtI9v7tGfC2nyigdP5WWERhRbM_nvplj2wnihrjeodS3JaBXawhq5XkOojpCQYLTbZhvBqhEhsWBDE8UyWGd-NcD3diruTU0EWem6iYqOFvYAhE
 🇨🇳湖北频道,武汉新闻综合,https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
 🇨🇳湖北频道,江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
+🇨🇳湖北频道,荆门新闻综合,https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0
 🇨🇳湖北频道,襄阳经济生活,https://34911-live.hlsplay.aodianyun.com/tv_radio_34911/tv_channel_2675.m3u8?auth_key=3341354196-0-0-4f57d23b9b993662753a7fcc254d244d&extra_key=DvfpyLJ32Vv8klXZFfP-IuLn8RqvXLeY1cyJjgBe8SL4ayNpI7gvFlgroM_-85oAJpNCVJbKFDvFkEhrbok3c1x_3s0yqt_jYRqUczWbiRGefRfLwgZaPDbUv0FS0c4Li6h03g-xAkuRHmAGMLa2n144WBXri9f7s2VqOvjmPjU
 🇨🇳湖北频道,随州综合,https://34766-live.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_304.m3u8?auth_key=3333682892-0-0-497cb2bef0028f8b82ffbe5fc1e09208&extra_key=MYIzMzDNkkO34SvKX01HRqWNLlIlMiozsgdPDjQWovHuYHXmqNSxD7au9VtsJAjGivdXyQSnPkh_td3o8B3b9m6609TBdzlyh1LeaB2sz--cF3LdahdXzPicDKFxyqgn5BhCKL15L61x3kKS8FWLkmo7KBjSHXicYd6lxhTiDes
 🇨🇳湖北频道,麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
@@ -2577,11 +2519,12 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳湖南频道,湖南电视剧,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDSJMPP360.m3u8
 🇨🇳湖南频道,湖南经视,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNJSMPP360.m3u8
 🇨🇳湖南频道,湖南都市,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDSMPP360.m3u8
-🇨🇳湖南频道,金鹰卡通,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/JYKTMPP360.m3u8
 🇨🇳湖南频道,金鹰纪实,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/JYJSMPP360.m3u8
 🇨🇳湖南频道,长沙政法,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSZFMPP360.m3u8
 🇨🇳湖南频道,长沙新闻,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSXWMPP360.m3u8
 🇨🇳甘肃频道,临夏市电视台,http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8
+🇨🇳甘肃频道,嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8
+🇨🇳甘肃频道,张掖新闻综合,https://play.kankanlive.com/live/1720583434627241.m3u8
 🇨🇳甘肃频道,玉门综合频道,http://live.yumentv.cn:30600/hls/_PfBKgfNR/playlist.m3u8
 🇨🇳甘肃频道,甘肃移动电视,https://live.gstv.com.cn/live/j6od116.m3u8
 🇨🇳甘肃频道,靖远综合频道,https://play.kankanlive.com/live/1756882864967208.m3u8
@@ -2603,7 +2546,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳辽宁频道,锦州教育频道,https://srs.beijihainews.com.cn/video/jinzhou2/index.m3u8
 🇨🇳辽宁频道,锦州新闻综合,https://srs.beijihainews.com.cn/video/jinzhou1/index.m3u8
 🇨🇳重庆频道,万盛综合,https://yypull.cbg.cn/applive/wslive01/playlist.m3u8
-🇨🇳重庆频道,合川综合频道,https://yypull.cbg.cn/applive/hechuantv1/playlist.m3u8
 🇨🇳重庆频道,巴南综合频道,http://live.cqbntv.com/bnmc/tv0709.m3u8
 🇨🇳重庆频道,开州综合,https://yypull.cbg.cn/applive/kzpd02/playlist.m3u8
 🇨🇳重庆频道,忠县综合频道,https://yypull.cbg.cn/applive/zxtv2/playlist.m3u8
@@ -2613,7 +2555,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇨🇳重庆频道,荣昌综合频道,http://183.64.181.25:40023/rongchang01.m3u8
 🇨🇳重庆频道,酉阳综合,https://yypull.cbg.cn/applive/youytv01/playlist.m3u8
 🇨🇳重庆频道,黔江综合频道,https://yypull.cbg.cn/applive/qjpd1/playlist.m3u8
-🇨🇳陕西频道,咸阳综合频道,https://player24.juyun.tv/camera/157309154.m3u8?auth_key=1733564583784-0-0-92f976b779ce12608d89bd13b72cfe9d
 🇨🇳陕西频道,宝鸡新闻综合,http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8
 🇨🇳黑龙江频道,富裕综合,http://221.209.44.174:1980/hls/1001.m3u8
 🇨🇳黑龙江频道,绥化综合,https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8
@@ -2621,32 +2562,18 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇭🇰香港频道[挂梯],CH5,https://cdn.qd.je/163189/ch5
 🇭🇰香港频道[挂梯],CH8,https://cdn.qd.je/163189/ch8
 🇭🇰香港频道[挂梯],CHU,https://cdn.qd.je/163189/chu
+🇭🇰香港频道[挂梯],DW,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
 🇭🇰香港频道[挂梯],HOY TV,https://cdn.qd.je/163189/hoy
 🇭🇰香港频道[挂梯],HOY资讯台,https://cdn.qd.je/163189/hoy78
 🇭🇰香港频道[挂梯],NOW新闻台,https://cdn.qd.je/163189/now
-🇭🇰香港频道[挂梯],RTHK31,https://cdn.qd.je/163189/rthk31
-🇭🇰香港频道[挂梯],RTHK32,https://cdn.qd.je/163189/rthk32
+🇭🇰香港频道[挂梯],Nickelodeon,https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 🇭🇰香港频道[挂梯],TVB1,https://cdn.qd.je/163189/tvb1
 🇭🇰香港频道[挂梯],TVBj1,https://cdn.qd.je/163189/j1
-🇭🇰香港频道[挂梯],ViuTV,https://cdn.qd.je/163189/viu
 🇭🇰香港频道[挂梯],ViuTVsix,https://cdn.qd.je/163189/viu6
+🇭🇰香港频道[挂梯],tvN,https://backup.760515.xyz/playlist/tvN-playlist.m3u8
 🇭🇰香港频道[挂梯],亚洲武侠,https://cdn.qd.je/163189/yzwx
-🇭🇰香港频道[挂梯],八度空间,https://cdn.qd.je/163189/8tv
-🇭🇰香港频道[挂梯],凤凰中文,https://cdn.qd.je/163189/fhzw
-🇭🇰香港频道[挂梯],凤凰资讯,https://cdn.qd.je/163189/fhzx
-🇭🇰香港频道[挂梯],凤凰香港,https://cdn.qd.je/163189/fhhk
 🇭🇰香港频道[挂梯],华丽翡翠台,https://cdn.qd.je/163189/jade
-🇭🇰香港频道[挂梯],无线新闻台,https://cdn.qd.je/163189/wxxw
 🇭🇰香港频道[挂梯],翡翠剧集台,https://cdn.qd.je/163189/tvbd
-🇭🇰香港频道[挂梯],翡翠台,https://cdn.qd.je/163189/fct
-🇭🇰香港频道[挂梯],重温经典,https://cdn.qd.je/163189/cwjd
-🇭🇰香港频道[挂梯],龙华偶像,https://cdn.qd.je/163189/lhox
-🇭🇰香港频道[挂梯],龙华卡通,https://cdn.qd.je/163189/lhkt
-🇭🇰香港频道[挂梯],龙华戏剧,https://cdn.qd.je/163189/lhxj
-🇭🇰香港频道[挂梯],龙华日韩,https://cdn.qd.je/163189/lhrh
-🇭🇰香港频道[挂梯],龙华洋片,https://cdn.qd.je/163189/lhyp
-🇭🇰香港频道[挂梯],龙华电影,https://cdn.qd.je/163189/lhdy
-🇭🇰香港频道[挂梯],龙华经典,https://cdn.qd.je/163189/lhjd
 🇯🇵日本频道,AT-X（アニメシアターX）,http://167.88.62.43:64001/0.ts
 🇯🇵日本频道,FNNプライムオンライン (ニュース／報道),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
 🇯🇵日本频道,FUEL TV (スポーツ),https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8
@@ -2704,7 +2631,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🇰🇷韩国频道,YTN,https://backup.760515.xyz/playlist/YTN-playlist.m3u8
 🇰🇷韩国频道,YTN2,https://backup.760515.xyz/playlist/YTN2-playlist.m3u8
 🇰🇷韩国频道,YTN사이언스,https://backup.760515.xyz/playlist/YTN%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4-playlist.m3u8
-🇰🇷韩国频道,tvN,https://backup.760515.xyz/playlist/tvN-playlist.m3u8
 🇰🇷韩国频道,tvN DRAMA,https://backup.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8
 🇰🇷韩国频道,tvN SHOW,https://backup.760515.xyz/playlist/tvN%20SHOW-playlist.m3u8
 🇰🇷韩国频道,tvN STORY,https://backup.760515.xyz/playlist/tvN%20STORY-playlist.m3u8
@@ -2748,8 +2674,8 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🍟ITV[移动],CEC国际教育,http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
 🍟ITV[移动],CEC国际旅游,http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
 🍟ITV[移动],CEC汉语文化,http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
-🍟ITV[移动],浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-🍟ITV[移动],湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+🍿动漫频道,七龙珠,https://live.metshop.top/huya/11601966
+🍿动漫频道,名侦探柯南,https://live.metshop.top/huya/30080236
 🎞️影视频道,Asianet,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 🎞️影视频道,Asianet Movies,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 🎞️影视频道,Bollywood Classic Romania,https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
@@ -2768,6 +2694,7 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🎞️影视频道,SL 1,https://slonehls.wns.live/hls/stream.m3u8
 🎞️影视频道,STUDIO,https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8
 🎞️影视频道,Sony Max,https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+🎞️影视频道,Star Maa Movies,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 🎞️影视频道,Star Maa Movies ,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 🎞️影视频道,The Movie Club +2,https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 🎞️影视频道,华数动作影院,http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2786,7 +2713,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 👧🏻少儿频道,Mr. Bean Anime Spain,https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
 👧🏻少儿频道,Nick Jr,https://stream8.cinerama.uz/1501/playlist.m3u8
 👧🏻少儿频道,NickToons Brasil,https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-👧🏻少儿频道,Nickelodeon,https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 👧🏻少儿频道,Nickelodeon CIS,https://stream8.cinerama.uz/1500/playlist.m3u8
 👧🏻少儿频道,Nicktoons CIS,https://stream8.cinerama.uz/1502/playlist.m3u8
 👧🏻少儿频道,PBS Kids,https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
@@ -2864,8 +2790,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🔥港澳台频道❶,八大综合台,http://ktpremium.world:2095/live/80996723/20332/995281.ts
 🔥港澳台频道❶,八度空间,http://ktpremium.world:2095/live/80996723/20332/25812.ts
 🔥港澳台频道❶,公视戏剧,http://ktpremium.world:2095/live/80996723/20332/515023.ts
-🔥港澳台频道❶,凤凰中文,http://ktpremium.world:2095/live/80996723/20332/492398.ts
-🔥港澳台频道❶,凤凰资讯,http://ktpremium.world:2095/live/80996723/20332/492399.ts
 🔥港澳台频道❶,凤凰香港,http://ktpremium.world:2095/live/80996723/20332/492400.ts
 🔥港澳台频道❶,千禧经典台,http://ktpremium.world:2095/live/80996723/20332/25979.ts
 🔥港澳台频道❶,华视,http://ktpremium.world:2095/live/80996723/20332/515017.ts
@@ -2903,17 +2827,20 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🔥港澳台频道❶,猪哥亮歌厅秀,http://ktpremium.world:2095/live/80996723/20332/918599.ts
 🔥港澳台频道❶,纬来电影,http://ktpremium.world:2095/live/80996723/20332/515159.ts
 🔥港澳台频道❶,纬来精采,http://ktpremium.world:2095/live/80996723/20332/900848.ts
+🔥港澳台频道❶,美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 🔥港澳台频道❶,美亚电影台粤,http://ktpremium.world:2095/live/80996723/20332/930001.ts
 🔥港澳台频道❶,翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts
 🔥港澳台频道❶,采昌影剧,http://ktpremium.world:2095/live/80996723/20332/870545.ts
 🔥港澳台频道❶,镜新闻,http://ktpremium.world:2095/live/80996723/20332/903164.ts
 🔥港澳台频道❶,靖天国际,http://ktpremium.world:2095/live/80996723/20332/515025.ts
+🔥港澳台频道❶,靖天戏剧,http://ktpremium.world:2095/live/80996723/20332/918600.ts
 🔥港澳台频道❶,靖天日本,http://ktpremium.world:2095/live/80996723/20332/918597.ts
 🔥港澳台频道❶,靖天映画,http://ktpremium.world:2095/live/80996723/20332/900862.ts
 🔥港澳台频道❶,靖天欢乐,http://ktpremium.world:2095/live/80996723/20332/995286.ts
 🔥港澳台频道❶,靖天综合,http://ktpremium.world:2095/live/80996723/20332/918598.ts
 🔥港澳台频道❶,靖天育乐,http://ktpremium.world:2095/live/80996723/20332/918595.ts
 🔥港澳台频道❶,靖天资讯,http://ktpremium.world:2095/live/80996723/20332/918596.ts
+🔥港澳台频道❶,靖洋戏剧,http://ktpremium.world:2095/live/80996723/20332/900861.ts
 🔥港澳台频道❶,非凡新闻,http://ktpremium.world:2095/live/80996723/20332/515205.ts
 🔥港澳台频道❶,韩国娱乐台,http://ktpremium.world:2095/live/80996723/20332/948090.ts
 🔥港澳台频道❶,黄金翡翠台,http://ktpremium.world:2095/live/80996723/20332/910935.ts
@@ -2922,8 +2849,6 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🔥港澳台频道❶,龙华日韩,http://ktpremium.world:2095/live/80996723/20332/948087.ts
 🔥港澳台频道❶,龙华电影,http://ktpremium.world:2095/live/80996723/20332/918602.ts
 🔥港澳台频道❶,龙华经典,http://ktpremium.world:2095/live/80996723/20332/1029148.ts
-🔥港澳台频道❷,Astro AEC,https://cdn3.indevs.in/stream/live/aec/
-🔥港澳台频道❷,Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 🔥港澳台频道❷,CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 🔥港澳台频道❷,CGN中文,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 🔥港澳台频道❷,Dali TV,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
@@ -2933,24 +2858,10 @@ Twitch直播,xQc247 - xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/16
 🔥港澳台频道❷,RTHK31,https://fast.hidns.vip/163189/rthk31
 🔥港澳台频道❷,RTHK32,https://fast.hidns.vip/163189/rthk32
 🔥港澳台频道❷,TITV,https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-🔥港澳台频道❷,TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
-🔥港澳台频道❷,TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 🔥港澳台频道❷,iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
-🔥港澳台频道❷,中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 🔥港澳台频道❷,中视箐采,http://167.88.62.43:64009/0.ts
-🔥港澳台频道❷,中视经典,http://167.88.62.43:64008/0.ts
 🔥港澳台频道❷,唯心电视,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-🔥港澳台频道❷,天映经典,https://cdn3.indevs.in/stream/live/ccm/
-🔥港澳台频道❷,天映频道,https://cdn3.indevs.in/stream/live/typd/
-🔥港澳台频道❷,好消息综合,https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-🔥港澳台频道❷,美食星球,http://167.88.62.43:64017/0.ts
-🔥港澳台频道❷,翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+🔥港澳台频道❷,无线新闻,http://r.jdshipin.com/CkuBd
 🔥港澳台频道❷,重温经典,https://168.sryze.cc/163189/cwjd
-🔥港澳台频道❷,非凡新闻,http://167.88.62.43:64018/0.ts
-🔥港澳台频道❷,龙华偶像,https://8.fast.hidns.vip/163189/lhox
 🔥港澳台频道❷,龙华卡通,https://8.fast.hidns.vip/163189/lhkt
-🔥港澳台频道❷,龙华戏剧,https://8.fast.hidns.vip/163189/lhxj
-🔥港澳台频道❷,龙华日韩,https://8.fast.hidns.vip/163189/lhrh
 🔥港澳台频道❷,龙华洋片,https://8.fast.hidns.vip/163189/lhyp
-🔥港澳台频道❷,龙华电影,https://8.fast.hidns.vip/163189/lhdy
-🔥港澳台频道❷,龙华经典,https://8.fast.hidns.vip/163189/lhjd

@@ -20,6 +20,8 @@ MIN_RATIO = 0.75
 MAX_URLS_PER_CHANNEL = 4
 
 TIP_GROUP = "温馨提示"
+# 这类通用名在不同城市/站点含义不同，不跨分组合并
+GENERIC_NAMES = {"新闻综合", "综合频道", "都市频道", "公共频道", "影视", "生活", "经济", "公共", "新闻", "综合"}
 PLATFORM_GROUPS = ("抖音", "快手", "虎牙", "斗鱼", "埋堆堆")
 SPORTS = ("英超", "西甲", "意甲", "德甲", "法甲", "比甲", "荷甲", "葡超", "苏超", "瑞士超", "法国杯",
           "欧冠", "欧联", "亚冠", "世界杯", "欧洲杯", "亚洲杯", "NCAA", "NBA", "CBA", "西篮甲", "意篮",
@@ -165,9 +167,11 @@ def collect():
             return
         cname = dedupe_name(name)
         cgroup = canon_group(group, name)
-        key = (cgroup, cname)
+        key = (group, cname) if cname in GENERIC_NAMES else cname
         entry = channels.setdefault(key, {"inf": item["inf"], "name": cname, "group": cgroup,
                                           "urls": [], "plat": is_platform(cgroup, cname)})
+        if cgroup != entry["group"] and cgroup in ("央视", "卫视频道"):
+            entry["group"] = cgroup
         if item["url"] not in entry["urls"]:
             entry["urls"].append(item["url"])
 
@@ -266,7 +270,8 @@ def main():
     for group in sorted(buckets, key=natkey):
         for name, key in sorted(buckets[group], key=lambda kv: natkey(kv[0])):
             ch = channels[key]
-            inf = re.sub(r",[^,]*$", f",{name}", ch["inf"])
+            inf = re.sub(r'group-title="[^"]*"', f'group-title="{ch["group"]}"', ch["inf"], count=1)
+            inf = re.sub(r",[^,]*$", f",{name}", inf)
             parts.append(inf + "\n")
             for url in kept[key]:
                 parts.append(url + "\n")

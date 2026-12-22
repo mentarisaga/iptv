@@ -46,8 +46,8 @@ TIP_CANDIDATES = [
 # 每条提示必须绑定不同线路：壳端按 URL 去重，同 URL 的多条会被吞掉
 TIP_LINES = [
     "更新时间：{stamp}",
-    "本源为收集全网公开源，所有免费。遇到收费请退款并差评！",
-    "提示和文字幕：不可播时挂梯可用。",
+    "本源为收集全网公开源，所有免费，遇收费请退款并差评（更新 {stamp}）",
+    "提示和文字幕：不可播时挂梯可用",
 ]
 
 
@@ -122,7 +122,7 @@ def dedupe_name(name):
 def canon_group(group, name):
     """央视统一归「央视」；卫视统一归「卫视频道」；其它保留站点原始分类。"""
     if name.startswith("CCTV") or name.startswith("CGTN"):
-        return "央视"
+        return "央视频道"
     if name.endswith("卫视"):
         return "卫视频道"
     return group or "其他"
@@ -170,7 +170,7 @@ def collect():
         key = (group, cname) if cname in GENERIC_NAMES else cname
         entry = channels.setdefault(key, {"inf": item["inf"], "name": cname, "group": cgroup,
                                           "urls": [], "plat": is_platform(cgroup, cname)})
-        if cgroup != entry["group"] and cgroup in ("央视", "卫视频道"):
+        if cgroup != entry["group"] and cgroup in ("央视频道", "卫视频道"):
             entry["group"] = cgroup
         if item["url"] not in entry["urls"]:
             entry["urls"].append(item["url"])
@@ -267,7 +267,18 @@ def main():
         parts.append(f'#EXTINF:-1 tvg-id="{text}" tvg-name="{text}" group-title="{TIP_GROUP}",{text}\n{url}\n')
 
     txt, multi = [], 0
-    for group in sorted(buckets, key=natkey):
+    def group_rank(g):
+        if TIP_GROUP in g:
+            return 0
+        if g == "央视频道":
+            return 1
+        if g == "卫视频道":
+            return 2
+        if any(p in g for p in PLATFORM_GROUPS) or g.endswith("直播"):
+            return 4
+        return 3
+
+    for group in sorted(buckets, key=lambda g: (group_rank(g), natkey(g))):
         for name, key in sorted(buckets[group], key=lambda kv: natkey(kv[0])):
             ch = channels[key]
             inf = re.sub(r'group-title="[^"]*"', f'group-title="{ch["group"]}"', ch["inf"], count=1)

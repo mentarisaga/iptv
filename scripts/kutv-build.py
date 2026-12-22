@@ -41,9 +41,10 @@ TIP_CANDIDATES = [
     "https://icloud.ifanr.pp.ua/温馨提示.mp4",
 ]
 
+# 每条提示必须绑定不同线路：壳端按 URL 去重，同 URL 的多条会被吞掉
 TIP_LINES = [
-    "本源为收集全网公开源，所有免费。遇到收费请退款并差评！",
     "更新时间：{stamp}",
+    "本源为收集全网公开源，所有免费。遇到收费请退款并差评！",
     "提示和文字幕：不可播时挂梯可用。",
 ]
 
@@ -219,17 +220,30 @@ def main():
         if key in kept:
             buckets.setdefault(ch["group"] or "其他", []).append((ch["name"], key))
 
-    tip_url = next((u for u in TIP_CANDIDATES if probe(u)), None)
-    if not tip_url:
-        tip_url = next((kept[k][0] for k in kept), TIP_CANDIDATES[0])
+    tip_urls = []
+    for u in TIP_CANDIDATES:
+        if u not in tip_urls and probe(u):
+            tip_urls.append(u)
+    if len(tip_urls) < len(TIP_LINES):
+        for k in kept:
+            for u in kept[k]:
+                if u not in tip_urls:
+                    tip_urls.append(u)
+                if len(tip_urls) >= len(TIP_LINES):
+                    break
+            if len(tip_urls) >= len(TIP_LINES):
+                break
+    if not tip_urls:
+        tip_urls = [TIP_CANDIDATES[0]]
     now = time.localtime()
     stamp = time.strftime("%y/%m/%d/%H:%M", now)
 
     parts = ['#EXTM3U x-tvg-url="https://itv.sspai.dedyn.io/epg.xml.gz" catchup="append" '
              'catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"\n']
-    for tip in TIP_LINES:
+    for i, tip in enumerate(TIP_LINES):
         text = tip.format(stamp=stamp)
-        parts.append(f'#EXTINF:-1 tvg-id="{text}" tvg-name="{text}" group-title="{TIP_GROUP}",{text}\n{tip_url}\n')
+        url = tip_urls[i] if i < len(tip_urls) else tip_urls[0]
+        parts.append(f'#EXTINF:-1 tvg-id="{text}" tvg-name="{text}" group-title="{TIP_GROUP}",{text}\n{url}\n')
 
     txt, multi = [], 0
     for group in sorted(buckets, key=natkey):

@@ -1,11 +1,12 @@
 name: KuTV 6h Update
 
 # 每 6 小时重建 KuTV 播放列表：
-#   1. 多源采集（基础源 + 本仓库自采央卫/地方 + Collect-IPTV 备用源）
-#   2. 五大平台（抖音/快手/虎牙/斗鱼/埋堆堆）取自 iTCoffe/Collect-iTV，上游没有该分组则不生成
-#   3. 每条 URL 探活，失效即剔除；同频道多源合并为一条 EXTINF + 多条 URL（壳内切换）
-#   4. 剔除全部球赛/赛事类频道与分组；英文台名转中文
-#   5. 闸门：频道 <200 或可用 URL <250 时不写文件、不提交，仓库保持上一次完整列表
+#   1. 多源采集（基础源 + 本仓库自采央卫/地方 + Collect-iTV + Collect-IPTV）
+#   2. 五大平台（抖音/快手/虎牙/斗鱼/埋堆堆）随上游存在，无该分组即不生成
+#   3. 每条 URL 连续两次取流成功才发布，失效剔除；上游停更但实测可用则保留
+#   4. 剔除全部球赛/赛事类频道与分组；英文台名转中文；组内按频道序号升序
+#   5. 闸门：频道 <max(800, 上轮75%) 或线路 <400 时不写文件
+#   6. 推送前 rebase 对齐远端，失败退避重试，避免被其他工作流插队导致整轮失败
 
 on:
   workflow_dispatch:
@@ -52,4 +53,15 @@ jobs:
             exit 0
           fi
           git commit -m "chore(kutv): 重建播放列表 $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          branch="${{ github.event.repository.default_branch }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin "$branch" || true
+            if git push origin "HEAD:${branch}"; then
+              echo "推送成功（第 ${i} 次尝试）"
+              exit 0
+            fi
+            echo "::warning::推送被拒（远端已前移），第 ${i} 次重试"
+            sleep $((i * 5))
+          done
+          echo "::error::连续 5 次推送失败"
+          exit 1

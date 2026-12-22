@@ -167,6 +167,8 @@ def collect():
             return
         cname = dedupe_name(name)
         cgroup = canon_group(group, name)
+        if not cgroup.strip():
+            cgroup = "其他频道"
         key = (group, cname) if cname in GENERIC_NAMES else cname
         entry = channels.setdefault(key, {"inf": item["inf"], "name": cname, "group": cgroup,
                                           "urls": [], "plat": is_platform(cgroup, cname)})

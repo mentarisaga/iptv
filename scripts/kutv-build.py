@@ -84,8 +84,9 @@ def parse_blocks(text):
                 i += 1
             name = line.rsplit(",", 1)[-1].strip() if "," in line else ""
             m = re.search(r'group-title="([^"]*)"', line)
+            grp = m.group(1) if m else "其它频道"
             for url in urls:
-                items.append({"inf": line, "url": url, "name": name, "group": m.group(1) if m else ""})
+                items.append({"inf": line, "url": url, "name": name, "group": grp})
             continue
         i += 1
     return items
@@ -181,13 +182,14 @@ def canon_group(group, name):
     if name.endswith("卫视"):
         return "卫视频道"
     g = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", group or "")
+    if g in ("", "其他", "其它", "其他频道", "其它频道"):
+        rg0 = region_group(name)
+        return rg0 or "其它频道"
     if is_platform(group or "", name):
         return g
     rg = region_group(name)
     if rg:
         return rg
-    if g in ("", "其他", "其它", "其他频道", "其它频道"):
-        return "其它频道"
     return g
 
 

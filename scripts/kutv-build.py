@@ -10,7 +10,8 @@ PLATFORM_SRC = ("https://raw.githubusercontent.com/iTCoffe/Collect-iTV/main/KuTV
                 "https://cdn.jsdelivr.net/gh/iTCoffe/Collect-iTV@main/KuTV.m3u")
 EXTRA_SRC = ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
              "https://cdn.jsdelivr.net/gh/zilong7728/Collect-IPTV@main/best_sorted.m3u")
-SELF_FILES = ["CCTV.m3u", "Weishi.m3u", "Local.m3u"]
+SELF_FILES = ["CCTV.m3u", "Weishi.m3u", "Local.m3u", "streams/cn.m3u"]
+PUBLIC_SRC = ("https://iptv-org.github.io/iptv/countries/cn.m3u",)
 PREV_FILE = "KuTV.m3u"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 12; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) "
                     "Chrome/122.0 Mobile Safari/537.36",
@@ -180,8 +181,11 @@ def canon_group(group, name):
     if name.endswith("卫视"):
         return "卫视频道"
     g = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", group or "")
+    rg = region_group(name)
+    if rg:
+        return rg
     if g in ("", "其他", "其它", "其他频道", "其它频道"):
-        return region_group(name) or "其它频道"
+        return "其它频道"
     return g
 
 
@@ -242,6 +246,9 @@ def collect():
         if p.exists():
             for it in parse_blocks(p.read_text(encoding="utf-8", errors="replace")):
                 add(it)
+    for url in PUBLIC_SRC:
+        for it in parse_blocks(fetch(url)):
+            add(it)
     for it in parse_blocks(fetch(EXTRA_SRC)):
         add(it)
     for it in parse_blocks(fetch(PLATFORM_SRC)):

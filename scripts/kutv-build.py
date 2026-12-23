@@ -232,7 +232,7 @@ def collect():
         cgroup = canon_group(group, name)
         cgroup = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", cgroup or "")
         if not cgroup:
-            cgroup = "其他频道"
+            cgroup = "其它频道"
         key = (group, cname) if cname in GENERIC_NAMES else cname
         entry = channels.setdefault(key, {"inf": item["inf"], "name": cname, "group": cgroup,
                                           "urls": [], "plat": is_platform(cgroup, cname)})

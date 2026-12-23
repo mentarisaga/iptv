@@ -181,6 +181,8 @@ def canon_group(group, name):
     if name.endswith("卫视"):
         return "卫视频道"
     g = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", group or "")
+    if is_platform(group or "", name):
+        return g
     rg = region_group(name)
     if rg:
         return rg
@@ -356,7 +358,7 @@ def main():
                 inf = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', src, count=1)
             else:
                 head, sep, tail = src.partition(",")
-                inf = f'{head} group-title="{grp}"' + (sep + tail if sep else "")
+                inf = f'{head} group-title="{grp}"' + ((sep + tail) if sep else f",{name}")
             inf = re.sub(r",[^,]*$", f",{name}", inf)
             parts.append(inf + "\n")
             key_urls = kept[key]

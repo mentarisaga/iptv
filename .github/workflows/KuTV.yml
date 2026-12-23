@@ -13,7 +13,10 @@ on:
   watch:
     types: [started]
   schedule:
+    # 每个 6 小时窗口给 3 次机会，抵消 GitHub 定时任务的延迟/漏跑
     - cron: "30 */6 * * *"
+    - cron: "15 2,8,14,20 * * *"
+    - cron: "0 4,10,16,22 * * *"
 
 permissions:
   contents: write

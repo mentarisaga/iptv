@@ -290,7 +290,7 @@ OVERSEAS_MAP = [
 ]
 FILM_KEYWORDS = ["影视", "电影", "影院", "剧场", "大片", "CHC", "家庭影院", "动作电影", "星河", "环球影院",
                  "美剧", "韩剧", "港剧", "泰剧", "日剧", "剧集", "重温经典", "龙门飞甲", "龙华", "天映",
-                 "名侦探柯南", "iQIYI", "爱奇艺", "连续剧", "电视剧", "经典剧", "影视剧"]
+                 "名侦探柯南", "iQIYI", "爱奇艺", "连续剧", "电视剧", "经典剧", "影视剧", "三国", "爱情公寓"]
 OVERSEAS_GROUPS = {g for g, _ in OVERSEAS_MAP} | {"影视"}
 
 
@@ -462,6 +462,8 @@ def collect():
             if cgroup == "其它频道" and looks_anchor(cname):
                 cgroup = "平台直播"          # 仅把其它频道里的平台主播/直播抽出单列
         cgroup = cgroup.replace("影视频道", "影视").replace("日本频道", "日韩频道").replace("韩国频道", "日韩频道")
+        if cgroup in ("其他频道", "其他", "其它"):
+            cgroup = "其它频道"
         cgroup = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", cgroup or "")
         if not cgroup:
             cgroup = "其它频道"

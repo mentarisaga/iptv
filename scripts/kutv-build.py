@@ -432,6 +432,8 @@ def collect():
         prev_text = prev.read_text(encoding="utf-8", errors="replace")
         prev_count = sum(1 for l in prev_text.splitlines() if l.startswith("#EXTINF") and TIP_GROUP not in l)
         for it in parse_blocks(prev_text):
+            if not is_platform(it.get("group") or "", it.get("name") or ""):
+                prev_nonplat += 1
             # 平台分组严格跟随上游：上游删了，本轮就不再回填，仅非平台频道沿用上轮兜底
             if is_platform(it.get("group") or "", it.get("name") or ""):
                 continue
@@ -478,11 +480,11 @@ def main():
     if prev_path.exists():
         prev_urls = sum(1 for l in prev_path.read_text(encoding="utf-8", errors="replace").splitlines()
                         if l.strip() and not l.startswith("#"))
-    ch_floor = max(MIN_CHANNELS, int(prev_count * MIN_RATIO))
-    url_floor = max(400, int(prev_urls * MIN_RATIO)) if prev_urls else 400
-    log(f"闸门：本轮 频道 {len(kept)} / 线路 {total_urls}；上一版 频道 {prev_count} / 线路 {prev_urls}；"
-        f"下限 频道 {ch_floor} / 线路 {url_floor}")
-    if len(kept) < ch_floor or total_urls < url_floor:
+    kept_nonplat = sum(1 for ch in kept if not ch.get("plat"))
+    ch_floor = max(600, int(prev_nonplat * MIN_RATIO)) if prev_nonplat else 600
+    log(f"闸门（按非平台频道，平台组随上游自然增减）：本轮 非平台 {kept_nonplat} / 总频道 {len(kept)} / 线路 {total_urls}；"
+        f"上一版 非平台 {prev_nonplat} / 总频道 {prev_count}；非平台下限 {ch_floor}")
+    if kept_nonplat < ch_floor or len(kept) < MIN_CHANNELS:
         log(f"::warning::低于闸门，丢弃本轮结果，保留上一版不覆盖")
         return 0
 

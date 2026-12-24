@@ -345,6 +345,9 @@ def collect():
         prev_text = prev.read_text(encoding="utf-8", errors="replace")
         prev_count = sum(1 for l in prev_text.splitlines() if l.startswith("#EXTINF") and TIP_GROUP not in l)
         for it in parse_blocks(prev_text):
+            # 平台分组严格跟随上游：上游删了，本轮就不再回填，仅非平台频道沿用上轮兜底
+            if is_platform(it.get("group") or "", it.get("name") or ""):
+                continue
             add(it)
     log(f"上游频道 {upstream_channels} 个；并入上轮 {prev_count} 个候选，去重后 {len(channels)} 个")
     return channels, prev_count
@@ -456,15 +459,19 @@ def main():
             if not ch_urls:
                 continue
             src = ch["inf"]
-            grp = ch["group"]
-            if 'group-title="' in src:
-                inf = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', src, count=1)
-            else:
-                # 用最后一个逗号切分：tvg-logo 等属性里可能含逗号
-                head, sep, tail = src.rpartition(",")
-                inf = (f'{head} group-title="{grp},"{name}"' if False else
-                       (f'{head} group-title="{grp}"' + sep + (tail if sep else name)))
-            inf = re.sub(r",[^,]*$", f",{name}", inf)
+
+            def _attr(key):
+                m = re.search(key + r'="([^"]*)"', src)
+                return m.group(1) if m else ""
+
+            fields = ["#EXTINF:-1"]
+            if _attr("tvg-id"):
+                fields.append(f'tvg-id="{_attr("tvg-id")}"')
+            fields.append(f'tvg-name="{_attr("tvg-name") or name}"')
+            if _attr("tvg-logo"):
+                fields.append(f'tvg-logo="{_attr("tvg-logo")}"')
+            fields.append(f'group-title="{ch["group"]}"')
+            inf = " ".join(fields) + "," + name
             parts.append(inf + "\n")
             for url in ch_urls:
                 emitted.add(url)

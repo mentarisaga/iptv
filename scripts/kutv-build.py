@@ -179,7 +179,55 @@ def quality_rank(url):
     return 9999
 
 
+OVERSEAS_MAP = [
+    ("香港频道", ["香港", "TVB", "无线", "亚视", "ViuTV", "HOY", "Now TV", "翡翠台", "明珠台", "J2", "Viu", "港台"]),
+    ("澳门频道", ["澳门", "澳视", "TDM", "澳门卫视"]),
+    ("台湾频道", ["台湾", "台视", "中视", "华视", "民视", "中天", "东森", "三立", "TVBS", "年代", "八大", "公视"]),
+    ("日本频道", ["日本", "NHK", "富士", "朝日", "TBS", "东京", "日テレ", "关西", "WOWOW"]),
+    ("韩国频道", ["韩国", "KBS", "MBC", "SBS", "YTN", "阿里郎", "Arirang", "JTBC", "TV朝鲜", "MBN"]),
+    ("美国频道", ["美国", "CNN", "NBC", "CBS", "ABC", "FOX", "HBO", "PBS", "CNBC"]),
+    ("新加坡频道", ["新加坡", "Mediacorp", "CNA", "Channel 5", "Channel 8", "Channel U", "938"]),
+    ("英国频道", ["英国", "BBC", "ITV", "Sky News", "Channel 4"]),
+    ("法国频道", ["法国", "France 24", "TF1", "TV5"]),
+    ("德国频道", ["德国", "DW", "ZDF", "ARD"]),
+    ("意大利频道", ["意大利", "RAI"]),
+    ("西班牙频道", ["西班牙", "TVE"]),
+    ("俄罗斯频道", ["俄罗斯", "RT ", "NTV"]),
+    ("印度频道", ["印度", "Zee", "Star Plus", "NDTV"]),
+    ("泰国频道", ["泰国", "Thai", "Channel 3", "Channel 7"]),
+    ("越南频道", ["越南", "VTV"]),
+    ("马来西亚频道", ["马来西亚", "Astro", "RTM", "TV3"]),
+    ("印尼频道", ["印尼", "Indonesia", "RCTI", "SCTV"]),
+    ("菲律宾频道", ["菲律宾", "ABS-CBN", "GMA"]),
+    ("澳大利亚频道", ["澳大利亚", "ABC News 24", "SBS Australia"]),
+    ("加拿大频道", ["加拿大", "CBC"]),
+    ("土耳其频道", ["土耳其", "TRT"]),
+    ("阿联酋频道", ["阿联酋", "迪拜", "Dubai"]),
+]
+FILM_KEYWORDS = ["影视", "电影", "影院", "剧场", "大片", "CHC", "家庭影院", "动作电影", "星河", "环球影院", "美剧", "韩剧", "港剧", "泰剧", "日剧", "剧集"]
+OVERSEAS_GROUPS = {g for g, _ in OVERSEAS_MAP} | {"影视"}
+
+
 def classify_by_name(name):
+    """按台名归类：央视/卫视/境外地区/国内省份/影视/其它，不再沿用上游分组。"""
+    if name.startswith("CCTV") or name.startswith("CGTN"):
+        return "央视频道"
+    if name.endswith("卫视"):
+        return "卫视频道"
+    low = name.lower()
+    for grp, keys in OVERSEAS_MAP:
+        for k in keys:
+            if k.lower() in low:
+                return grp
+    rg = region_group(name)
+    if rg:
+        return rg
+    if any(k.lower() in low for k in FILM_KEYWORDS):
+        return "影视"
+    return "其它频道"
+
+
+def classify_by_name_old(name):
     """采集来的频道只按台名归入 央视频道/卫视频道/地方频道/其它频道，不再沿用上游分组。"""
     if name.startswith("CCTV") or name.startswith("CGTN"):
         return "央视频道"
@@ -373,6 +421,8 @@ def main():
             return 9
         if any(p in g for p in PLATFORM_GROUPS) or g.endswith("直播"):
             return 5
+        if g in OVERSEAS_GROUPS:
+            return 4
         if g.endswith("频道"):
             return 3
         return 4

@@ -48,6 +48,14 @@ jobs:
             echo "::warning::频道数 ${total} < 200，本次不提交"
             exit 0
           fi
+          # 双保险：即使脚本闸门失效，也不允许用低量文件覆盖上一版
+          old=$(git show HEAD:KuTV.m3u 2>/dev/null | grep -c '^#EXTINF' || true)
+          old=${old:-0}
+          if [ "${old}" -ge 800 ] && [ "${total}" -lt $((old * 3 / 4)) ]; then
+            echo "::warning::新频道数 ${total} 低于上一版 ${old} 的 75%，拒绝提交，保留上一版"
+            exit 0
+          fi
+          echo "频道数：上一版 ${old} -> 本次 ${total}"
           git add KuTV.m3u KuTV.txt KuTV-README.md
           git add -A sources 2>/dev/null || true
           if git diff --cached --quiet; then

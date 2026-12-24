@@ -374,9 +374,18 @@ def main():
     total_urls = sum(len(v) for v in kept.values())
     log(f"探活后频道 {len(kept)} 个（原候选 {len(channels)}），可用线路 {total_urls} 条")
 
-    floor = max(MIN_CHANNELS, int(prev_count * MIN_RATIO))
-    if len(kept) < floor or total_urls < 400:
-        log(f"::warning::低于闸门（{len(kept)} < {floor} 或线路 {total_urls} < 400），保留上一版，不覆盖")
+    prev_path = pathlib.Path(PREV_FILE)
+    prev_count = prev_count if prev_count else 0
+    prev_urls = 0
+    if prev_path.exists():
+        prev_urls = sum(1 for l in prev_path.read_text(encoding="utf-8", errors="replace").splitlines()
+                        if l.strip() and not l.startswith("#"))
+    ch_floor = max(MIN_CHANNELS, int(prev_count * MIN_RATIO))
+    url_floor = max(400, int(prev_urls * MIN_RATIO)) if prev_urls else 400
+    log(f"闸门：本轮 频道 {len(kept)} / 线路 {total_urls}；上一版 频道 {prev_count} / 线路 {prev_urls}；"
+        f"下限 频道 {ch_floor} / 线路 {url_floor}")
+    if len(kept) < ch_floor or total_urls < url_floor:
+        log(f"::warning::低于闸门，丢弃本轮结果，保留上一版不覆盖")
         return 0
 
     buckets = {}

@@ -1,6 +1,4 @@
 央视频道,CCTV,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-央视频道,CCTV-1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-央视频道,CCTV-2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 央视频道,CCTV-3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 央视频道,CCTV-4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 央视频道,CCTV-5,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
@@ -20,6 +18,7 @@
 央视频道,CEC国际教育,http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
 央视频道,CEC国际旅游,http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
 央视频道,CEC汉语文化,http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+央视频道,CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 央视频道,CGNT 新闻频道,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 央视频道,CGN中文,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 央视频道,CGTN,https://0472.org/hls/cgtn.m3u8
@@ -66,7 +65,7 @@
 卫视频道,贵州卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 卫视频道,辽宁卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 卫视频道,重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
-卫视频道,陕西卫视,http://stream.snrtv.com/sxbc-star-aoCEW0.m3u8
+卫视频道,陕西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 卫视频道,青海卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 卫视频道,黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 上海频道,上海新纪实,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
@@ -460,9 +459,9 @@
 湖南频道,湖南娱乐,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNYLMPP360.m3u8
 湖南频道,湖南娱乐频道,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE3MTIyMCZ1dWlkPTcyOTBmYTc3MmJiMjRhMTQ5NTI2MDI3ZTVhMzFmNzczJnM9N2Y3NzAzNTY5NzMwZWY3MjlhNTYzMDQ2MDI2MDkxMzQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8
 湖南频道,湖南快乐购,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/KLGMPP360.m3u8
-湖南频道,湖南爱晚,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTcxMjA0JnV1aWQ9Y2FjYjJhMzM2NWY1NDEzNDg1N2ZjNmFiZDEwNGVlOGYmcz1lYjlkMGVlNzBjZTRiYjk1OWE4ZjQ1ZjE0NjZjNWI1MCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
-湖南频道,湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTcxMjI4JnV1aWQ9NTFlNzc0MGI2MDQ1NDJlYjhhZDVjNTIxMzBlZDQ2ZTEmcz00YjJkYjU2MTE2MTQ5MTE0Y2M3YjZjNDg5ZWU5NjVkNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
-湖南频道,湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE3MTIxMiZ1dWlkPTY5ZTQwMGZjMDBiYjRiMjFhYmJlODk4YTY1NzllN2Q1JnM9MDAwZDg2MjllZjA3NmVlMjk0MTdhOTRhMTg1YmFiMmQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
+湖南频道,湖南爱晚,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNGGMPP360.m3u8
+湖南频道,湖南经视,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNJSMPP360.m3u8
+湖南频道,湖南都市,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDSMPP360.m3u8
 湖南频道,长沙政法,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSZFMPP360.m3u8
 湖南频道,长沙新闻,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSXWMPP360.m3u8
 湖南频道,长沙新闻频道,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTcxMjY5JnV1aWQ9Y2RmZmYzMmVkNWIxNDg0YzhkNGI5MDFlMzc4YjcwNDImcz1kNmQ2NWQ4NjE4ZjRiNmE2Y2I1ZGU1NGE0ZmNhZTE0NSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
@@ -564,7 +563,7 @@
 影视,泰州影视娱乐,http://stream1.mytaizhou.net/ysylnew/playlist.m3u8
 影视,浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 影视,湖南电影,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDYMPP360.m3u8
-影视,湖南电视剧,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgxNzEyNjEmdXVpZD1lYzNhNDJhMTIyMzA0ZmViOWNhMTUyMGRkNzBhNmQ5OSZzPTY0OGZhNTA3MDE0MTFhOTNmOTNkYWE0NTYwOWM4ZWQ2JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+影视,湖南电视剧,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDSJMPP360.m3u8
 影视,爱情公寓（斗鱼）,https://live.metshop.top/douyu/4105989
 影视,经典剧集,http://www.goodiptv.club/douyu/6863367
 影视,翡翠剧集台,https://cdn.qd.je/163189/tvbd
@@ -720,15 +719,6 @@
 平台直播,摩洛超 拉贾竞技 vs 维达德 - 直播3,https://hello.ooo0ooo.top/live/4632909.m3u8
 平台直播,摩洛超 拉贾竞技 vs 维达德 - 高清3,https://hello.ooo0ooo.top/play/4632909.m3u8
 平台直播,熊猫直播,https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
-平台直播,牙买超 竞技联队 vs 普莱森特法山 - 原声4,https://pul-tenm.gkykp.com/live/sd-1-4680590.m3u8?txSecret=a49761a414140a1503768aaf80134db3&txTime=6B2EDEF0
-平台直播,牙买超 竞技联队 vs 普莱森特法山 - 直播6,https://hello.ooo0ooo.top/live/4680590.m3u8
-平台直播,牙买超 竞技联队 vs 普莱森特法山 - 高清6,https://hello.ooo0ooo.top/play/4680590.m3u8
-平台直播,牙买超 纯果FC vs 蒙特歌湾联 - 原声5,https://pul-tenm.gkykp.com/live/sd-1-4680591.m3u8?txSecret=58debb84e3541a44bde5321d07c51323&txTime=6B2EDEF0
-平台直播,牙买超 纯果FC vs 蒙特歌湾联 - 直播8,https://hello.ooo0ooo.top/live/4680591.m3u8
-平台直播,牙买超 纯果FC vs 蒙特歌湾联 - 高清8,https://hello.ooo0ooo.top/play/4680591.m3u8
-平台直播,牙买超 莫利尼斯联 vs 查珀尔顿 - 原声2,https://pul-tenm.gkykp.com/live/sd-1-4680592.m3u8?txSecret=a2a5692bc098611327d4d059195a5cdf&txTime=6B2EDEF0
-平台直播,牙买超 莫利尼斯联 vs 查珀尔顿 - 直播2,https://hello.ooo0ooo.top/live/4680592.m3u8
-平台直播,牙买超 莫利尼斯联 vs 查珀尔顿 - 高清2,https://hello.ooo0ooo.top/play/4680592.m3u8
 其它频道,NOW新闻台,https://cdn.qd.je/163189/now
 其它频道,that’s 70s (音楽),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
 其它频道,that’s 80s (音楽),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
@@ -798,7 +788,7 @@
 其它频道,酉阳综合,https://yypull.cbg.cn/applive/youytv01/playlist.m3u8
 其它频道,金川乡村,http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 其它频道,金川乡村频道,http://live.jinchuanrmt.com:90/live/jcxc.m3u8
-其它频道,金鹰卡通,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MTcxMjQ1JnV1aWQ9ZTRmNmI4NmRmOTk4NGE3MzgyMjJjNzc5NThjZjc3ZjMmcz1kMzFjMTE0NTZiOGY1MTNiNzMwZjViZjU2NjUxODZhYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8
+其它频道,金鹰卡通,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
 其它频道,金鹰纪实,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/JYJSMPP360.m3u8
 其它频道,金鹰纪实频道,https://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE1MzIzNiZ1dWlkPWNmZjgyMGExMjk2YjQ2M2Q4ZjQzNjlmZDJkMjcxOGY5JnM9NDdjOWQ5NGFlMjQ1NmE0YjBmZDRhZDFkMDBjZmIxMTQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYJSMPP360.m3u8
 其它频道,长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8

@@ -12,6 +12,10 @@ EXTRA_SRC = ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/bes
              "https://cdn.jsdelivr.net/gh/zilong7728/Collect-IPTV@main/best_sorted.m3u")
 SELF_FILES = ["CCTV.m3u", "Weishi.m3u", "Local.m3u", "streams/cn.m3u"]
 PUBLIC_SRC = ("https://iptv-org.github.io/iptv/countries/cn.m3u",)
+# 第三路上游：akiralereal/iptv；同时把内容落到仓库 sources/ 作为本地副本，上游删库仍可用
+AKIRA_SRC = (("https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u", "akira-iptv.m3u"),
+             ("https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u", "akira-overseas.m3u"))
+SRC_CACHE = "sources"
 PREV_FILE = "KuTV.m3u"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 12; Pixel 5) AppleWebKit/537.36 (KHTML, like Gecko) "
                     "Chrome/122.0 Mobile Safari/537.36",
@@ -175,6 +179,15 @@ def quality_rank(url):
     return 9999
 
 
+def classify_by_name(name):
+    """采集来的频道只按台名归入 央视频道/卫视频道/地方频道/其它频道，不再沿用上游分组。"""
+    if name.startswith("CCTV") or name.startswith("CGTN"):
+        return "央视频道"
+    if name.endswith("卫视"):
+        return "卫视频道"
+    return region_group(name) or "其它频道"
+
+
 def canon_group(group, name):
     """央视统一归「央视」；卫视统一归「卫视频道」；其它保留站点原始分类。"""
     if name.startswith("CCTV") or name.startswith("CGTN"):
@@ -231,7 +244,7 @@ def collect():
         if not name or is_sports(group, name) or TIP_GROUP in group:
             return
         cname = dedupe_name(name)
-        cgroup = canon_group(group, name)
+        cgroup = canon_group(group, cname) if is_platform(group or "", cname) else classify_by_name(cname)
         cgroup = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", cgroup or "")
         if not cgroup:
             cgroup = "其它频道"
@@ -252,6 +265,17 @@ def collect():
                 add(it)
     for url in PUBLIC_SRC:
         for it in parse_blocks(fetch(url)):
+            add(it)
+    pathlib.Path(SRC_CACHE).mkdir(exist_ok=True)
+    for url, fname in AKIRA_SRC:
+        text = fetch(url)
+        local = pathlib.Path(SRC_CACHE, fname)
+        if text.strip():
+            local.write_text(text, encoding="utf-8")
+        elif local.exists():
+            text = local.read_text(encoding="utf-8", errors="replace")
+            log(f"akiralereal 不可达，改用本地副本 {local}")
+        for it in parse_blocks(text):
             add(it)
     for it in parse_blocks(fetch(EXTRA_SRC)):
         add(it)
@@ -345,6 +369,8 @@ def main():
             return 1
         if g == "卫视频道":
             return 2
+        if g in ("其它频道", "其他频道", "其他", "其它"):
+            return 9
         if any(p in g for p in PLATFORM_GROUPS) or g.endswith("直播"):
             return 5
         if g.endswith("频道"):

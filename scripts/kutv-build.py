@@ -401,6 +401,7 @@ def main():
         if key in kept:
             buckets.setdefault(ch["group"] or "其他", []).append((ch["name"], key))
 
+    emitted = set()
     tip_urls = []
     for u in TIP_CANDIDATES:
         if u not in tip_urls and probe(u):
@@ -447,6 +448,12 @@ def main():
     for group in sorted(buckets, key=lambda g: (group_rank(g), natkey(g))):
         for name, key in sorted(buckets[group], key=lambda kv: (0 if "春晚" in kv[0] else 1, natkey(kv[0]))):
             ch = channels[key]
+            # 全局唯一：提示已占用的地址或更早频道已输出的地址，这里一律跳过
+            ch_urls = [u for u in kept[key] if u not in emitted]
+            if "春晚" in name:
+                ch_urls = sorted(ch_urls, key=quality_rank)
+            if not ch_urls:
+                continue
             src = ch["inf"]
             grp = ch["group"]
             if 'group-title="' in src:
@@ -458,14 +465,12 @@ def main():
                        (f'{head} group-title="{grp}"' + sep + (tail if sep else name)))
             inf = re.sub(r",[^,]*$", f",{name}", inf)
             parts.append(inf + "\n")
-            key_urls = kept[key]
-            if "春晚" in name:
-                key_urls = sorted(key_urls, key=quality_rank)
-            for url in key_urls:
+            for url in ch_urls:
+                emitted.add(url)
                 parts.append(url + "\n")
-            if len(kept[key]) > 1:
+            if len(ch_urls) > 1:
                 multi += 1
-            txt.append(f"{group},{name},{kept[key][0]}")
+            txt.append(f"{group},{name},{ch_urls[0]}")
 
     n = sum(len(v) for v in buckets.values())
     pathlib.Path("KuTV.m3u").write_text("".join(parts), encoding="utf-8")

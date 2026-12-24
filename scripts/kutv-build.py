@@ -450,9 +450,17 @@ def main():
         return 0
 
     todo = [(k, u) for k, ch in channels.items() for u in ch["urls"][:MAX_URLS_PER_CHANNEL]]
-    log(f"待探活 URL {len(todo)} 条")
+    # 上一版已发布线路视为已验证，免复测（避免机房网络抖动把已知可用线路批量刷掉、触发闸门空转）
+    prev_url_set = set()
+    _pp = pathlib.Path(PREV_FILE)
+    if _pp.exists():
+        prev_url_set = {l.strip() for l in _pp.read_text(encoding="utf-8", errors="replace").splitlines()
+                        if l.strip() and not l.startswith("#")}
+    todo_new = [(k, u) for k, u in todo if u not in prev_url_set]
+    log(f"待探活 URL {len(todo)} 条：上一版已发布免复测 {len(todo) - len(todo_new)} 条，本轮实测 {len(todo_new)} 条")
     with cf.ThreadPoolExecutor(max_workers=48) as ex:
-        results = list(ex.map(lambda kv: (kv[0], kv[1], probe(kv[1])), todo))
+        results = list(ex.map(lambda kv: (kv[0], kv[1], probe(kv[1])), todo_new))
+    results += [(k, u, True) for k, u in todo if u in prev_url_set]
 
     ok_by_key, plat_stat = {}, {}
     for key, url, ok in results:

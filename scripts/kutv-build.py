@@ -452,8 +452,10 @@ def main():
             if 'group-title="' in src:
                 inf = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', src, count=1)
             else:
-                head, sep, tail = src.partition(",")
-                inf = f'{head} group-title="{grp}"' + ((sep + tail) if sep else f",{name}")
+                # 用最后一个逗号切分：tvg-logo 等属性里可能含逗号
+                head, sep, tail = src.rpartition(",")
+                inf = (f'{head} group-title="{grp},"{name}"' if False else
+                       (f'{head} group-title="{grp}"' + sep + (tail if sep else name)))
             inf = re.sub(r",[^,]*$", f",{name}", inf)
             parts.append(inf + "\n")
             key_urls = kept[key]

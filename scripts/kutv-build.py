@@ -425,6 +425,7 @@ def main():
     for i, tip in enumerate(TIP_LINES):
         text = tip.format(stamp=stamp)
         url = tip_urls[i] if i < len(tip_urls) else tip_urls[0]
+        emitted.add(url)   # 提示占用的地址，频道不再重复使用
         parts.append(f'#EXTINF:-1 tvg-id="{text}" tvg-name="{text}" group-title="{TIP_GROUP}",{text}\n{url}\n')
 
     txt, multi = [], 0

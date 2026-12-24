@@ -1,6 +1,6 @@
 name: KuTV 6h Update
 
-# 每 6 小时重建 KuTV 播放列表：
+# 每日多时段重建 KuTV 播放列表（当天已更新则自动跳过，见 preflight）：
 #   1. 多源采集（基础源 + 本仓库自采央卫/地方 + Collect-iTV + Collect-IPTV）
 #   2. 五大平台（抖音/快手/虎牙/斗鱼/埋堆堆）随上游存在，无该分组即不生成
 #   3. 每条 URL 连续两次取流成功才发布，失效剔除；上游停更但实测可用则保留
@@ -13,8 +13,10 @@ on:
   watch:
     types: [started]
   schedule:
-    # 每日一次：北京时间 00:30（UTC 16:30），错开上游采集与同步
-    - cron: "30 16 * * *"
+    # 北京时间 00:30 / 03:30 / 06:30（UTC 16:30 / 19:30 / 22:30）
+    # GitHub 对 fork 仓库的 schedule 常有数小时延迟甚至丢槽，多时段互为兜底；
+    # 每轮由 preflight 先看线上文件是否已是当天，已更新则整轮跳过，不会重复重建。
+    - cron: "30 16,19,22 * * *"
 
 permissions:
   contents: write
@@ -27,7 +29,35 @@ env:
   TZ: Asia/Shanghai
 
 jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: 判断是否需要重建（当天已更新则跳过）
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "触发方式为 ${{ github.event_name }}（手动/外部唤醒），直接重建"
+            exit 0
+          fi
+          raw="https://raw.githubusercontent.com/mentarisaga/iptv/master/KuTV.m3u"
+          stamp=$(curl -s -m 40 "$raw?cb=$(date +%s)" | grep -m1 '更新时间：' | sed 's/.*更新时间：//' | tr -d '",' | cut -c1-8)
+          today=$(TZ=Asia/Shanghai date +%y/%m/%d)
+          echo "文件内更新时间：${stamp:-none} / 今天：${today}"
+          if [ "${stamp}" = "${today}" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "当天已更新，跳过本轮（兜底时段留空）"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "当天尚未更新，开始重建"
+          fi
+
   Update:
+    needs: preflight
+    if: needs.preflight.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

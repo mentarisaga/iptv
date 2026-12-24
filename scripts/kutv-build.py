@@ -267,8 +267,8 @@ OVERSEAS_MAP = [
     ("香港频道", ["香港", "TVB", "无线", "亚视", "ViuTV", "HOY", "Now TV", "翡翠台", "明珠台", "J2", "Viu", "港台"]),
     ("澳门频道", ["澳门", "澳视", "TDM", "澳门卫视"]),
     ("台湾频道", ["台湾", "台视", "中视", "华视", "民视", "中天", "东森", "三立", "TVBS", "年代", "八大", "公视"]),
-    ("日本频道", ["日本", "NHK", "富士", "朝日", "TBS", "东京", "日テレ", "关西", "WOWOW"]),
-    ("韩国频道", ["韩国", "KBS", "MBC", "SBS", "YTN", "阿里郎", "Arirang", "JTBC", "TV朝鲜", "MBN"]),
+    ("日韩频道", ["日本", "NHK", "富士", "朝日", "TBS", "东京", "日テレ", "关西", "WOWOW",
+                  "韩国", "KBS", "MBC", "SBS", "YTN", "阿里郎", "Arirang", "JTBC", "TV朝鲜", "MBN"]),
     ("美国频道", ["美国", "CNN", "NBC", "CBS", "ABC", "FOX", "HBO", "PBS", "CNBC"]),
     ("新加坡频道", ["新加坡", "Mediacorp", "CNA", "Channel 5", "Channel 8", "Channel U", "938"]),
     ("英国频道", ["英国", "BBC", "ITV", "Sky News", "Channel 4"]),
@@ -288,8 +288,70 @@ OVERSEAS_MAP = [
     ("土耳其频道", ["土耳其", "TRT"]),
     ("阿联酋频道", ["阿联酋", "迪拜", "Dubai"]),
 ]
-FILM_KEYWORDS = ["影视", "电影", "影院", "剧场", "大片", "CHC", "家庭影院", "动作电影", "星河", "环球影院", "美剧", "韩剧", "港剧", "泰剧", "日剧", "剧集"]
+FILM_KEYWORDS = ["影视", "电影", "影院", "剧场", "大片", "CHC", "家庭影院", "动作电影", "星河", "环球影院",
+                 "美剧", "韩剧", "港剧", "泰剧", "日剧", "剧集", "重温经典", "龙门飞甲", "龙华", "天映",
+                 "名侦探柯南", "iQIYI", "爱奇艺", "连续剧", "电视剧", "经典剧", "影视剧"]
 OVERSEAS_GROUPS = {g for g, _ in OVERSEAS_MAP} | {"影视"}
+
+
+CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
+JPKR_RE = re.compile(r"[\u3040-\u30ff\uac00-\ud7af]")
+_PY_INITIALS = ("zh", "ch", "sh", "b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h",
+                "j", "q", "x", "r", "z", "c", "s", "y", "w", "")
+_PY_FINALS = ("iang", "iong", "uang", "ueng", "ang", "eng", "ing", "ong", "ian", "iao", "uai", "uan",
+              "van", "ai", "ei", "ao", "ou", "an", "en", "er", "ia", "ie", "iu", "in", "ua", "uo",
+              "ui", "un", "ve", "a", "o", "e", "i", "u", "v", "ng", "n", "m")
+
+
+def film_match(name):
+    low = (name or "").lower()
+    return any(k.lower() in low for k in FILM_KEYWORDS)
+
+
+def _pinyin_word(word):
+    w = word.lower()
+    if len(w) < 2 or not w.isalpha():
+        return False
+    i = 0
+    while i < len(w):
+        for ini in _PY_INITIALS:
+            if not w.startswith(ini, i):
+                continue
+            for fin in _PY_FINALS:
+                seg = ini + fin
+                if seg and w.startswith(seg, i) and (ini or fin):
+                    i += len(seg)
+                    break
+            else:
+                continue
+            break
+        else:
+            return False
+    return True
+
+
+def is_pinyin_name(name):
+    words = re.findall(r"[A-Za-z]+", name or "")
+    return any(_pinyin_word(w) for w in words)
+
+
+ANCHOR_MARKS = (" - ", "直播", "主播", "开播", "房间号")
+
+
+def looks_anchor(name):
+    """其它频道里非电视台的平台主播/直播：标题式「 - 」或直播/主播等字样。"""
+    return any(k in (name or "") for k in ANCHOR_MARKS)
+
+
+def other_order(name):
+    """其它频道组内排序：中文 → 春晚 → 拼音 → 英文。"""
+    if "春晚" in name:
+        return 1
+    if CJK_RE.search(name or ""):
+        return 0
+    if is_pinyin_name(name):
+        return 2
+    return 3
 
 
 def classify_by_name(name):
@@ -303,6 +365,8 @@ def classify_by_name(name):
     if name.endswith("卫视"):
         return "卫视频道"
     low = name.lower()
+    if JPKR_RE.search(name):
+        return "日韩频道"
     for grp, keys in OVERSEAS_MAP:
         for k in keys:
             if k.lower() in low:
@@ -346,6 +410,10 @@ def canon_group(group, name):
 
 
 def is_platform(group, name):
+    if "平台直播" in (group or ""):
+        return True
+    if film_match(name):
+        return False
     return any(p in group or p in name for p in PLATFORM_GROUPS)
 
 
@@ -384,7 +452,16 @@ def collect():
         if not name or is_sports(group, name) or TIP_GROUP in group:
             return
         cname = dedupe_name(name)
-        cgroup = canon_group(group, cname) if is_platform(group or "", cname) else classify_by_name(cname)
+        g_in = (group or "").strip()
+        if film_match(cname):
+            cgroup = "影视"
+        elif is_platform(g_in, cname):
+            cgroup = g_in or "平台直播"     # 现有平台分组原样保留，不合并
+        else:
+            cgroup = classify_by_name(cname)
+            if cgroup == "其它频道" and looks_anchor(cname):
+                cgroup = "平台直播"          # 仅把其它频道里的平台主播/直播抽出单列
+        cgroup = cgroup.replace("影视频道", "影视").replace("日本频道", "日韩频道").replace("韩国频道", "日韩频道")
         cgroup = re.sub(r"[\s\u200b\u200c\u200d\ufeff]+", "", cgroup or "")
         if not cgroup:
             cgroup = "其它频道"
@@ -548,7 +625,9 @@ def main():
         return 4
 
     for group in sorted(buckets, key=lambda g: (group_rank(g), natkey(g))):
-        for name, key in sorted(buckets[group], key=lambda kv: (0 if "春晚" in kv[0] else 1, natkey(kv[0]))):
+        _is_other = group in ("其它频道", "其他频道", "其他", "其它")
+        for name, key in sorted(buckets[group],
+                                key=lambda kv: ((other_order(kv[0]) if _is_other else 0), natkey(kv[0]))):
             ch = channels[key]
             # 全局唯一：提示已占用的地址或更早频道已输出的地址，这里一律跳过
             ch_urls = [u for u in kept[key] if u not in emitted]

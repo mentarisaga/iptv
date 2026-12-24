@@ -1,0 +1,30 @@
+name: KuTV Watchdog
+
+# 每 30 分钟自检：当天 KuTV.m3u 未更新则触发主更新；已更新则停止检测
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检查更新时间，未更新则触发
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          raw="https://raw.githubusercontent.com/mentarisaga/iptv/master/KuTV.m3u"
+          stamp=$(curl -s -m 40 "$raw" | grep -m1 '更新时间：' | sed 's/.*更新时间：//' | tr -d '",' | cut -c1-8)
+          today=$(TZ=Asia/Shanghai date +%y/%m/%d)
+          echo "文件内更新时间: ${stamp:-none} / 今天: ${today}"
+          case "$stamp" in
+            "$today"*) echo "今日已更新，停止检测"; exit 0;;
+          esac
+          echo "今日尚未更新，触发 KuTV 更新"
+          gh workflow run KuTV.yml --repo "$GITHUB_REPOSITORY" --ref master

@@ -428,6 +428,7 @@ def collect():
     upstream_channels = len(channels)
     prev = pathlib.Path(PREV_FILE)
     prev_count = 0
+    prev_nonplat = 0
     if prev.exists():
         prev_text = prev.read_text(encoding="utf-8", errors="replace")
         prev_count = sum(1 for l in prev_text.splitlines() if l.startswith("#EXTINF") and TIP_GROUP not in l)
@@ -439,11 +440,11 @@ def collect():
                 continue
             add(it)
     log(f"上游频道 {upstream_channels} 个；并入上轮 {prev_count} 个候选，去重后 {len(channels)} 个")
-    return channels, prev_count
+    return channels, prev_count, prev_nonplat
 
 
 def main():
-    channels, prev_count = collect()
+    channels, prev_count, prev_nonplat = collect()
     if not channels:
         log("::warning::未采到任何频道，本次不写文件")
         return 0

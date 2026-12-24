@@ -481,7 +481,7 @@ def main():
     if prev_path.exists():
         prev_urls = sum(1 for l in prev_path.read_text(encoding="utf-8", errors="replace").splitlines()
                         if l.strip() and not l.startswith("#"))
-    kept_nonplat = sum(1 for ch in kept if not ch.get("plat"))
+    kept_nonplat = sum(1 for k in kept if not channels[k].get("plat"))
     ch_floor = max(600, int(prev_nonplat * MIN_RATIO)) if prev_nonplat else 600
     log(f"闸门（按非平台频道，平台组随上游自然增减）：本轮 非平台 {kept_nonplat} / 总频道 {len(kept)} / 线路 {total_urls}；"
         f"上一版 非平台 {prev_nonplat} / 总频道 {prev_count}；非平台下限 {ch_floor}")

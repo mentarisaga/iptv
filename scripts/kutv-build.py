@@ -212,6 +212,10 @@ def classify_by_name(name):
     """按台名归类：央视/卫视/境外地区/国内省份/影视/其它，不再沿用上游分组。"""
     if name.startswith("CCTV") or name.startswith("CGTN"):
         return "央视频道"
+    if any(k in name for k in ("中国教育", "CETV", "中国蓝", "CEC", "CGN")):
+        return "央视频道"
+    if "凤凰" in name:
+        return "香港频道"
     if name.endswith("卫视"):
         return "卫视频道"
     low = name.lower()
@@ -286,6 +290,7 @@ def probe(url):
 
 def collect():
     channels = {}
+    url_owner = {}
 
     def add(item):
         group, name = item["group"], cn_name(item["name"])
@@ -297,12 +302,15 @@ def collect():
         if not cgroup:
             cgroup = "其它频道"
         key = (group, cname) if cname in GENERIC_NAMES else cname
+        if item.get("url") in url_owner and url_owner[item["url"]] != key:
+            return
         entry = channels.setdefault(key, {"inf": item["inf"], "name": cname, "group": cgroup,
                                           "urls": [], "plat": is_platform(cgroup, cname)})
         if cgroup != entry["group"] and cgroup in ("央视频道", "卫视频道"):
             entry["group"] = cgroup
         if item["url"] not in entry["urls"]:
             entry["urls"].append(item["url"])
+        url_owner[item["url"]] = key
 
     for it in parse_blocks(fetch(BASE)):
         add(it)
@@ -365,8 +373,8 @@ def main():
     kept = {}
     for key, ch in channels.items():
         good = ok_by_key.get(key, [])
-        if ch["plat"] and not good and plat_stat.get(ch["group"], [0, 1])[0] == 0:
-            kept[key] = ch["urls"][:MAX_URLS_PER_CHANNEL]
+        if ch["plat"] and not good:
+            kept[key] = ch["urls"][:MAX_URLS_PER_CHANNEL]   # 平台分组豁免：探测不到也保留上游条目
         elif good:
             kept[key] = good[:MAX_URLS_PER_CHANNEL]
     for group, (ok, total) in plat_stat.items():

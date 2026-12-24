@@ -1,6 +1,7 @@
 import concurrent.futures as cf
 import pathlib
 import re
+import json
 import sys
 import time
 import urllib.request
@@ -160,6 +161,89 @@ REGION_MAP = {
 }
 
 
+
+ADMIN_SRC = ("https://cdn.jsdelivr.net/gh/modood/Administrative-divisions-of-China@master/dist/pcas-code.json",
+             "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/pcas-code.json")
+ADMIN_CACHE = "sources/admin-divisions.json"
+_ADMIN = {"ready": False, "keys": []}
+_ADMIN_SUFFIX = re.compile(r"(省|市|自治区|自治州|自治县|地区|盟|特别行政区|区|县|旗|林区|矿区|新区)$")
+_ADMIN_TAIL = ("综合", "新闻", "频道", "台", "卫视", "电视", "TV", "公共", "生活", "影视", "经济",
+               "都市", "少儿", "文旅", "广播", "一套", "二套", "三套", "国家公园")
+_ALIAS_CN = {"BRTV": "北京市", "BTV": "北京市", "SMG": "上海市", "YBTV": "吉林省"}
+_ALIAS_EN = {"anshun": "贵州省", "beijing": "北京市", "shanghai": "上海市", "guangdong": "广东省",
+             "sichuan": "四川省", "hunan": "湖南省", "jiangsu": "江苏省", "zhejiang": "浙江省",
+             "shandong": "山东省", "henan": "河南省", "hebei": "河北省", "fujian": "福建省",
+             "hubei": "湖北省", "anhui": "安徽省", "jiangxi": "江西省", "shanxi": "山西省",
+             "shaanxi": "陕西省", "liaoning": "辽宁省", "jilin": "吉林省", "yunnan": "云南省",
+             "guizhou": "贵州省", "guangxi": "广西壮族自治区", "hainan": "海南省", "gansu": "甘肃省",
+             "xinjiang": "新疆维吾尔自治区", "tianjin": "天津市", "chongqing": "重庆市"}
+
+
+def load_admin():
+    if _ADMIN["ready"]:
+        return
+    raw = ""
+    local = pathlib.Path(ADMIN_CACHE)
+    for url in ADMIN_SRC:
+        raw = fetch(url, timeout=60, tries=2)
+        if raw.strip():
+            local.parent.mkdir(exist_ok=True)
+            local.write_text(raw, encoding="utf-8")
+            break
+    if not raw.strip() and local.exists():
+        raw = local.read_text(encoding="utf-8", errors="replace")
+    try:
+        data = json.loads(raw or "[]")
+    except Exception:
+        data = []
+    pairs = {}
+    for prov in data:
+        pname = prov.get("name", "")
+        def put(n):
+            base = _ADMIN_SUFFIX.sub("", n)
+            for k in (n, base):
+                if len(k) >= 2 and k not in pairs:
+                    pairs[k] = pname
+        put(pname)
+        for city in prov.get("children", []):
+            put(city.get("name", ""))
+            for area in city.get("children", []):
+                put(area.get("name", ""))
+    _ADMIN["keys"] = sorted(pairs.items(), key=lambda kv: len(kv[0]), reverse=True)
+    _ADMIN["ready"] = True
+
+
+def admin_region(name):
+    """按行政区划名匹配：优先前缀+台名特征词，其次 >=3 字的非前缀命中。"""
+    load_admin()
+    for k, prov in _ADMIN["keys"]:
+        if name.startswith(k):
+            rest = name[len(k):]
+            if rest == "" or rest.startswith(_ADMIN_TAIL):
+                return prov
+    for k, prov in _ADMIN["keys"]:
+        if len(k) >= 3 and k in name:
+            return prov
+    low = name.lower()
+    for alias, prov in _ALIAS_CN.items():
+        # 词边界匹配，避免 YBTV 被 BTV 命中
+        if re.search(r"(?<![a-z])" + alias.lower() + r"(?![a-z])", low):
+            return prov
+    for alias, prov in _ALIAS_EN.items():
+        if re.search(r"\b" + alias + r"\b", low):
+            return prov
+    return ""
+
+
+def region_name_to_group(prov):
+    """浙江省 → 浙江频道 / 香港特别行政区 → 香港频道 / 广西壮族自治区 → 广西频道"""
+    if not prov:
+        return ""
+    n = re.sub(r"(省|市|自治区|特别行政区|自治州)$", "", prov)
+    n = n.replace("壮族", "").replace("回族", "").replace("维吾尔", "")
+    return f"{n}频道"
+
+
 def region_group(name):
     for prov, keys in REGION_MAP.items():
         for k in keys:
@@ -223,6 +307,9 @@ def classify_by_name(name):
         for k in keys:
             if k.lower() in low:
                 return grp
+    prov = admin_region(name)
+    if prov:
+        return region_name_to_group(prov)
     rg = region_group(name)
     if rg:
         return rg

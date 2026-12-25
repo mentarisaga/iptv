@@ -50,6 +50,16 @@ TIP_CANDIDATES = [
 ]
 
 # 每条提示必须绑定不同线路：壳端按 URL 去重，同 URL 的多条会被吞掉
+# 核心台保底线路：每台至少 2 条，避免单线路被提示条借走后整台消失
+# 2026-12-25 实测：四条均 200 + #EXTM3U
+CORE_FALLBACK = {
+    "CCTV-1": ["http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+               "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1/G_CCTV-1.m3u8"],
+    "CCTV-2": ["http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+               "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2/G_CCTV-2.m3u8"],
+}
+CORE_NEVER_BORROW = ("CCTV", "CCTV-1", "CCTV-2")
+
 TIP_LINES = [
     "更新时间：{stamp}",
     "本源为收集全网公开源，所有免费，遇收费请退款并差评（更新 {stamp}）",
@@ -429,7 +439,8 @@ def probe_once(url):
                 return False
             body = r.read(3000)
             low = body.lower()
-            return b"#extm3u" in low or b"#extinf" in low or body[:1] == b"\x47"
+            return (b"#extm3u" in low or b"#extinf" in low
+                    or body[:1] == b"\x47" or body[4:8] == b"ftyp")
     except Exception:
         return False
 
@@ -503,6 +514,15 @@ def collect():
         add(it)
     for it in parse_blocks(fetch(PLATFORM_SRC)):
         add(it)
+
+    # 核心台保底：保证 CCTV-1/CCTV-2 至少有 2 条可探线路
+    for _cname, _urls in CORE_FALLBACK.items():
+        ch = channels.setdefault(_cname, {
+            "inf": f'#EXTINF:-1 tvg-name="{_cname}" group-title="央视频道",{_cname}',
+            "name": _cname, "group": "央视频道", "urls": [], "plat": False})
+        for _u in _urls:
+            if _u not in ch["urls"]:
+                ch["urls"].append(_u)
 
     upstream_channels = len(channels)
     prev = pathlib.Path(PREV_FILE)
@@ -587,16 +607,23 @@ def main():
         if u not in tip_urls and probe(u):
             tip_urls.append(u)
     if len(tip_urls) < len(TIP_LINES):
+        # 只从「线路数 >= 2」的频道借（kept[k][:-1] 保证该台至少留一条）；核心台永不借用
         for k in kept:
-            for u in kept[k]:
+            if k in CORE_NEVER_BORROW:
+                continue
+            for u in kept[k][:-1]:
                 if u not in tip_urls:
                     tip_urls.append(u)
                 if len(tip_urls) >= len(TIP_LINES):
                     break
             if len(tip_urls) >= len(TIP_LINES):
                 break
+        log(f"提示条需从频道借线 {len(tip_urls)}/{len(TIP_LINES)} 条（仅多线路频道，核心台已排除）")
     if not tip_urls:
         tip_urls = [TIP_CANDIDATES[0]]
+    # 仅温馨提示允许复用：不足 3 条时重复最稳的那一条，绝不再去占用频道线路
+    while len(tip_urls) < len(TIP_LINES):
+        tip_urls.append(tip_urls[0])
     now = time.localtime()
     stamp = time.strftime("%y/%m/%d/%H:%M", now)
 

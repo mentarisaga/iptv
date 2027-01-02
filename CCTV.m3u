@@ -3,24 +3,34 @@
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn@SD",CCTV-1 (720p)
 http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-10.png" group-title="🇨🇳央卫视频道[4K]",CCTV-10
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fcctv-10%2Fcctv-10%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV10.cn@SD",CCTV-10 (720p)
 http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-11.png" group-title="🇨🇳央卫视频道[4K]",CCTV-11
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fn-cctv-11%2Fn-cctv-11%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV11.cn@SD",CCTV-11 (720p)
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-12.png" group-title="🇨🇳央卫视频道[4K]",CCTV-12
 https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fcctv-12%2Fcctv-12%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn@SD",CCTV-12 (720p)
 http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-13.png" group-title="🇨🇳央卫视频道[4K]",CCTV-13
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_CCTV-13-HQ%2FG_CCTV-13-HQ%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV13.cn@SD",CCTV-13 (720p)
 http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-14.png" group-title="🇨🇳央卫视频道[4K]",CCTV-14
 https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fcctv-14%2Fcctv-14%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV14.cn@HD",CCTV-14 (1080p)
 http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-15.png" group-title="🇨🇳央卫视频道[4K]",CCTV-15
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fn-cctv-15%2Fn-cctv-15%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn@SD",CCTV-15 (720p)
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-16.png" group-title="🇨🇳央卫视频道[4K]",CCTV-16
 https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2FHD-8000k-1080P-cctv16%2FHD-8000k-1080P-cctv16%2F1.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-17.png" group-title="🇨🇳央卫视频道[4K]",CCTV-17
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2FHD-4000k-1080P-cctv17%2FHD-4000k-1080P-cctv17%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV17.cn@HD",CCTV-17 (1080p)
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-2.png" group-title="🇨🇳央卫视频道❷",CCTV-2
@@ -33,16 +43,28 @@ https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fc
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-3%204K.png" group-title="🇨🇳央卫视频道[4K]",CCTV-3 4K
 https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_CCTV-3-AVS-4K264%2FG_CCTV-3-AVS-4K264%2F1.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4.png" group-title="🇨🇳央卫视频道[4K]",CCTV-4
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fcctv-4%2Fcctv-4%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV4Asia.cn@SD",CCTV-4 Asia (720p)
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn@SD",CCTV-4 Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-4K.png" group-title="🇨🇳央卫视频道[4K]",CCTV-4K
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_CCTV-4K-HD%2FG_CCTV-4K-HD%2F1.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-5.png" group-title="🇨🇳央卫视频道[4K]",CCTV-5
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fcctv-5%2Fcctv-5%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV5Plus.cn@SD",CCTV-5+ (1080p)
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-6.png" group-title="🇨🇳央卫视频道[4K]",CCTV-6
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_CCTV-6-AVS-4K264%2FG_CCTV-6-AVS-4K264%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD",CCTV-6 (1080p)
 http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-7.png" group-title="🇨🇳央卫视频道[4K]",CCTV-7
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fcctv-7%2Fcctv-7%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn@SD",CCTV-7 (720p)
 http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV-8.png" group-title="🇨🇳央卫视频道[4K]",CCTV-8
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_CCTV-8-AVS-4K264%2FG_CCTV-8-AVS-4K264%2F1.m3u8
 #EXTINF:-1 tvg-id="CCTV8.cn@SD",CCTV-8 (720p)
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8K.cn@HD",CCTV-8K (1080p)
@@ -83,6 +105,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV5.png" group-title="🇨🇳央卫视频道❶",CCTV5
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV5%2B.png" group-title="🇨🇳央卫视频道[4K]",CCTV5+
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2Fhdcctv05plus%2Fhdcctv05plus%2F1.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV6.png" group-title="🇨🇳央卫视频道❶",CCTV6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV7.png" group-title="🇨🇳央卫视频道❶",CCTV7
@@ -101,5 +125,7 @@ https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 http://45.186.106.147:8880/play/a06f/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CGTN%E6%B3%95%E8%AF%AD.png" group-title="🇨🇳央卫视频道❷",CGTN法语
 https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fcntv%2Flive1%2FSD-4000k-576P-CGTNFrench%2FSD-4000k-576P-CGTNFrench%2F1.m3u8
+#EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="🇨🇳央卫视频道❷",央视台球
+https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_TAIQIU-CQ%2FG_TAIQIU-CQ%2F1.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="🇨🇳央卫视频道❷",央视文化精品
 https://iptv.pino714.work:12222/stream?u=http%3A%2F%2F223.110.247.231%3A6610%2Fgitv%2Flive1%2FG_CCTV-WENHUA-CQ%2FG_CCTV-WENHUA-CQ%2F1.m3u8
